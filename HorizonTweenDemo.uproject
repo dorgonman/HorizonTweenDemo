@@ -24,6 +24,10 @@
 			"Enabled": false
 		},
 		{
+			"Name": "Bridge",
+			"Enabled": false
+		},
+		{
 			"Name": "EditorTests",
 			"Enabled": true
 		},
