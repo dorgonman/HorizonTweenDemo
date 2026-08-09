@@ -1,123 +1,83 @@
 # AGENTS.md — HorizonTweenDemo
 
-Unreal Engine 5.7 plugin demo project. Build/test via `Build/Script/` local overrides and `Build/Base/Script/` shared scripts.
+Unreal Engine 5.8 plugin demo project. Product-owned scripts live under `Build/Script/`; shared Unreal build infrastructure is pinned under `Build/Base/`.
 
 ## Quick Start
 
-From repo root (Git Bash on Windows):
+Initialize the dependency revisions recorded by the current checkout from Git Bash on Windows:
+
 ```sh
 ./git_submodule_update.sh
-./git_checkout_main.sh
 ```
+
+Do not use `git_checkout_main.sh` on a pinned validation or review branch: that legacy script force-switches the parent and every nested repository to `main`.
 
 ## Build Commands
 
-Run from Git Bash on Windows unless noted otherwise.
+Plugin Shipping:
 
-**Plugin (Shipping):**
 ```sh
 ./Build/Script/win64/plugin/shipping.sh
 ```
 
-**Standalone (Development):**
+Editor Development:
+
 ```sh
-./Build/Base/Script/win64/standalone/development.sh
+./Build/Base/Script/platform/win64/editor/build_development.sh
 ```
 
-## Test Commands
+Standalone Development:
 
-**Run full test suite:**
+```sh
+./Build/Base/Script/platform/win64/standalone/build_development.sh
+```
+
+## Automation Tests
+
+The product Gauntlet entrypoint is:
+
 ```sh
 ./Build/Script/win64/editor/test.sh
 ```
 
-**Run single automation test:**
+Shared semantic suite routing and zero-test enforcement are awaiting `HUP-BUG-0018`; do not treat the current shared aliases as the final smoke/unit contract.
+
+For direct UE 5.8 validation, set `UNREAL_ENGINE_ROOT` and run:
+
 ```sh
-export EXTRA_PARAMETERS='-ExecCmds="Automation RunTests Plugin.SmokeTest.HorizonTween.Success; Quit"'
-AUTOMATION_TEST_FILTER='Plugin.SmokeTest.HorizonTween.Success' ./Build/Script/win64/editor/test.sh
+"$UNREAL_ENGINE_ROOT/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" \
+  "$PWD/HorizonTweenDemo.uproject" \
+  -unattended -nop4 -nosplash -NullRHI -NoSound \
+  -stdout -FullStdOutLogOutput \
+  '-ExecCmds=Automation RunTests Plugin.SmokeTest.HorizonTween' \
+  '-TestExit=Automation Test Queue Empty'
 ```
 
-Available tests (from `Plugins/HorizonTweenPlugin/Source/HorizonTween/`):
-- `Plugin.SmokeTest.HorizonTween.Success`
-- `Plugin.UnitTests.HorizonTween`
+Verified automation prefixes at runtime `4e1475c`:
 
-## Code Style & Conventions
+- `Plugin.SmokeTest.HorizonTween`: 11 discovered, 11 passed.
+- `Plugin.UnitTests.HorizonTween`: 2 discovered, 2 passed.
 
-### Naming (Unreal Standard)
-- `U` prefix: UObject-derived classes
-- `A` prefix: AActor-derived classes
-- `S` prefix: Slate widgets
-- `F` prefix: structs
-- `E` prefix: enums
-- `T` prefix: template types
-- `b` prefix: bool variables (e.g., `bIsEnabled`)
+Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` and are guarded by `WITH_DEV_AUTOMATION_TESTS`.
 
-### Includes & Headers
-- Use `#pragma once` in all headers
-- Include generated header **last**: `#include "<File>.generated.h"`
-- In `.cpp`: include matching header first, then local module headers, then engine headers
-- Prefer forward declarations in headers
+## Runtime Contract
 
-### Types & Ownership
-- Prefer Unreal types: `int32`, `uint8`, `float`, `FString`, `FName`, `FText`, `FVector2D`
-- Use UE containers: `TArray`, `TMap`, `TOptional`
-- For UObjects:
-  - `TObjectPtr<T>` for owning UPROPERTY references (UE5)
-  - `TWeakObjectPtr<T>` for weak references
-  - `TSoftObjectPtr<T>` for soft asset references
+- Tween subsystem lookup, manager/event creation and mutation, target updates, and delegate execution are game-thread-only.
+- Do not add locks, worker-thread support, or automatic task dispatch without a separately proven requirement and work item.
+- Blueprint async-action event types are creation facades, not worker-thread APIs.
+- Preserve callback ordering, finite/infinite loop behavior, and manager pending-add/pending-removal semantics unless a focused lifecycle item changes them.
 
-### Error Handling & Logging
-- Use UE assertion macros: `check`, `checkf` (fatal), `ensure`, `ensureMsgf` (non-fatal)
-- Plugin logging category: `LogHorizonTween`
-- For editor warnings: `FMessageLog("HorizonTween")`
+## Code Style and Ownership
 
-### Threading & Constructor Safety
-- Avoid constructor-time asset loading
-- UWidget construction can happen off-game-thread in UE5
-- Defer asset loads to safe runtime points (e.g., NativeConstruct, NativeOnInitialized)
+- Follow Unreal naming and ownership conventions (`U`, `A`, `F`, `E`, `T`, `b`; `TObjectPtr`, `TWeakObjectPtr`, and `TSoftObjectPtr` as appropriate).
+- Keep generated headers last in Unreal headers and prefer forward declarations where practical.
+- Use `LogHorizonTween` for plugin logging.
+- Follow `.editorconfig`; avoid unrelated formatting rewrites.
+- Runtime module: `Plugins/HorizonTweenPlugin/Source/HorizonTween/`.
+- Plugin descriptor: `Plugins/HorizonTweenPlugin/HorizonTweenPlugin.uplugin`.
 
-### Formatting
-- **Indentation:** 4 spaces (UTF-8, max line 120 chars)
-- **YAML files:** 2 spaces
-- See `.editorconfig` for baseline
+## CI Boundaries
 
-## Module Structure
-
-**HorizonTween (Runtime)**
-- Location: `Plugins/HorizonTweenPlugin/Source/HorizonTween/`
-- Public headers: `Public/`
-- Private implementation: `Private/`
-
-**Key Components:**
-- `UHorizonTweenSubsystem`: Tween system instance management
-- `AHorizonTweenSystem`: Actor-based tween system
-- `UHorizonTweenEvent`: Core tween event with lerp modes and callbacks
-
-## Automation Tests
-
-Tests are guarded by `WITH_DEV_AUTOMATION_TESTS`. When adding tests:
-1. Follow existing pattern in `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Test/*.cpp`
-2. Use `FAutomationTestBase` or `FSimpleAutomationTestBase`
-3. Register with `IMPLEMENT_SIMPLE_AUTOMATION_TEST` macro
-4. Name format: `Plugin.Category.PluginName.TestName`
-
-## CI/CD
-
-- Azure Pipelines: `.azure-pipelines/`
-- Uses EpicGames templates (`verify-plugin-build.yml@templates`)
-- UAT invoked via `RunUAT.*` in `Build/Base/Script/common.sh`
-
-## Important Notes
-
-- Prefer `Build/Script/` overrides first, then `Build/Base/Script/` shared scripts
-- Shared scripts contain MSYS/Git-Bash conditionals (`OSTYPE == msys`)
-- On Windows, run scripts from **Git Bash**
-- No dedicated lint command; use IDE tooling for formatting
-- No Cursor/Copilot rules found (`.cursorrules`, `.github/copilot-instructions.md`)
-
-## Useful Paths
-
-- Plugin descriptor: `Plugins/HorizonTweenPlugin/HorizonTweenPlugin.uplugin`
-- Tests: `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/`
-- Build scripts: `Build/Script/` (overrides) and `Build/Base/Script/` (shared)
-- CI config: `.azure-pipelines/`
+- Product CI lives under `.azure-pipelines/` and `Build/Script/`.
+- Shared Build/Base suite routing, fail-closed zero-test evidence, and Gauntlet timeout fixtures are owned by `HUP-BUG-0018` until its final SHA and adoption paths are published.
+- Do not overwrite shared Gauntlet `ExecCmds`, filters, or timeout policy in an unrelated Tween change.

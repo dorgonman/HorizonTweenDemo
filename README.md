@@ -7,15 +7,18 @@ public feed: nuget.org
 
 [![nuget.org package in feed in ](https://img.shields.io/nuget/v/HorizonTweenDemo.svg)](https://www.nuget.org/packages/HorizonTweenDemo/)
 
-Note: 
+## Repository and release status
 
-master branch may be unstable since it is in development, please switch to tags, for example: editor/4.24.0.202
+Development uses the `main` branch. Release evidence is recorded under [`docs/releases/`](docs/releases/); use a published package or tag only when its artifact is explicitly available.
 
 
 ----------------------------------------------  
-How to Run Demo Project before purchase:(Only for Win64 editor build, no source code)
-1. Double click install_game_package_from_nuget_org.cmd, and check if UE4Editor-*.dll are installed to Binaries\Win64 and Plugins\HorizonTweenPlugin\Binaries\Win64\
-2. Double click HorizonTweenDemo.uproject  
+How to run the packaged demo before purchase (Win64 Editor, no source code):
+1. Run `install_game_package_from_nuget_org.cmd` and verify that the current Unreal Editor binaries are installed under `Binaries\Win64` and `Plugins\HorizonTweenPlugin\Binaries\Win64`.
+2. Open `HorizonTweenDemo.uproject`.
+
+Legacy `UE4Editor-*` filenames are not valid UE 5.8 installation evidence.
+
 ----------------------------------------------
 
  
@@ -33,11 +36,15 @@ The goal of this plugin is to provide on the fly tween animation for UnrealEngin
 
 
 
------------------------  
-System Requirements
------------------------  
+## Current compatibility evidence
 
-Supported UnrealEngine version: 4.12-5.8
+Repository metadata currently targets Unreal Engine 5.8:
+
+* `HorizonTweenDemo.uproject`: `EngineAssociation` 5.8
+* `HorizonTweenPlugin.uplugin`: `EngineVersion` and `VersionName` 5.8.0
+* Project version: 5.8.0.387
+
+Current validation covers a UE 5.8 Win64 Development Editor build, 11 smoke tests, and 2 unit tests. Historical support for older Unreal Engine versions remains in Version History, but it was not revalidated by this release audit.
 
 -----------------------
 Installation Guide
@@ -60,9 +67,9 @@ Technical Details
 
 List of Modules: HorizonTween (Runtime)  
 
-Intended Platform: All Platforms  
+Currently verified platform: Win64 Editor on Unreal Engine 5.8
 
-Platforms Tested: Windows, Android  
+Other platforms and older engine versions require release-specific evidence.
 
 Demo Project: https://github.com/dorgonman/HorizonTweenDemo 
 
@@ -78,7 +85,7 @@ The core feature in this plugin:
 
 * Blueprint only, no C++ code required. Of course, you can also use it in C++.  
 
-* Event Callback:OnTweenStart, OnTweenUpdate, OnTweenLoop OnTweenFinished, so you can fire your own custom event at any point.(Power by UE4 Delegate system).  
+* Event Callback:OnTweenStart, OnTweenUpdate, OnTweenLoop OnTweenFinished, so you can fire your own custom event at any point (powered by the Unreal Engine delegate system).
 
 * Collision detection support for Actor and SceneComponent, use flag bSweep, bTeleport, bCollideAndFinishEvent for tween event control. You can also check SweepHitResult in OnTweenUpdate callback to fire your own custom function if you want additional behavior.  
 
@@ -88,7 +95,7 @@ The core feature in this plugin:
 
 * TweenSystem event control method: StopTweenEventByName, PlayTweenEventByName, PauseTweenEventByName, ResumeTweenEventByName, RemoveTweenEventByName, StopAllTweenEvent, PlayAllTweenEvent, PauseAllTweenEvent, ResumeAllTweenEvent, RemoveAllTweenEvent.  
 
-* About 30 type of Lerp mode are implemented: Linear Lerp, BounceInOut, InterpSinInOut...you can also design custom curve in UE4 editor if default implemented lerp mode didn't meet required.  
+* About 30 type of Lerp mode are implemented: Linear Lerp, BounceInOut, InterpSinInOut...you can also design a custom curve in Unreal Editor if the default lerp modes do not meet the requirement.
 
 * Implemented PlayMode: Forward, Reverse and PingPong.  
 
