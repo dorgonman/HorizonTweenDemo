@@ -16,7 +16,7 @@ def projectConfig() {
         // Use these to route specific producer types to separate agent pools.
         // If unset, fall back to the base labels above.
         // Standalone producers:
-        win64StandaloneAgentLabel: 'windows && unreal && kano-workspace-primary',
+        win64StandaloneAgentLabel: 'windowsbuilder01 && windows && unreal',
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
@@ -31,7 +31,7 @@ def projectConfig() {
         scmCredentialId:    'dorgonman_azuredevops',
         macLoginKeychainCredentialId: 'MAC_LOGIN_USER',
         workspaceSlot:      'Package',
-        win64SharedWorkspaceRoot: 'C:/Mount/s/jenkins_ws/HorizonPlugin',
+        win64SharedWorkspaceRoot: 'C:/_agent/jenkins_ws/HorizonPlugin',
         macSharedWorkspaceRoot: '/Volumes/KanoJenkins/jenkins-agent/jenkins_ws/HorizonPlugin',
         linuxSharedWorkspaceRoot: '/var/jenkins/home/_ws/HorizonPlugin',
 
