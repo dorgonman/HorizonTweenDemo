@@ -19,9 +19,6 @@ namespace UnrealGame
 		[AutoParam]
 		public string AdditionalCommandLine2 = "-d3d12";
 		
-		[AutoParam]
-		public string ExecCmds = "automation RunTests StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests;Quit";
-        
 
         /// <summary>
         /// Applies these options to the provided app config
@@ -31,9 +28,9 @@ namespace UnrealGame
 		{
 			base.ApplyToConfig(AppConfig, ConfigRole, OtherRoles);
 
-			AppConfig.CommandLine += " -ExecCmds=\"" + ExecCmds + "\" -FORCELOGFLUSH";
-			AppConfig.CommandLine += AdditionalCommandLine;
-			AppConfig.CommandLine += AdditionalCommandLine2;
+			AppConfig.CommandLine += " -FORCELOGFLUSH";
+			AppConfig.CommandLine += " " + AdditionalCommandLine;
+			AppConfig.CommandLine += " " + AdditionalCommandLine2;
 			
 	
 		}
@@ -48,14 +45,9 @@ namespace UnrealGame
 		{
 			// just need a single client
 			HorizonTweenDemoTestConfig Config = base.GetConfiguration();
-			Config.MaxDuration = 5 * 600;		// 5min should be plenty
+			Config.MaxDuration = 300;		// 5min should be plenty
 			int ClientCount = Context.TestParams.ParseValue("numclients", 1);
 			bool WithServer = Context.TestParams.ParseParam("server");
-
-			// Set ExecCmds BEFORE RequireRole — RequireRole internally calls ApplyToConfig()
-			// which builds the client command line. If we set ExecCmds first, the value
-			// is already present when the command line is constructed.
-			Config.ExecCmds = "automation RunTests StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests;Quit";
 
 			if (ClientCount > 0)
 			{

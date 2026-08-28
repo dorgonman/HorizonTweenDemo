@@ -1,0 +1,11 @@
+[test.suites]
+smoke = "Plugin.SmokeTest.HorizonTween"
+unit = "Plugin.UnitTests.HorizonTween"
+
+[test.required]
+smoke = "Tween smoke is a required release lane"
+unit = "Tween unit tests protect interpolation behavior"
+
+[test.timeout_seconds]
+smoke = 300
+unit = 300
