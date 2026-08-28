@@ -34,29 +34,21 @@ Standalone Development:
 
 ## Automation Tests
 
-The product Gauntlet entrypoint is:
+The product Gauntlet entrypoint requires an explicit semantic suite:
 
 ```sh
-./Build/Script/win64/editor/test.sh
+KANOBUILD_GAUNTLET_TEST_SUITE=smoke ./Build/Script/win64/editor/test.sh
+KANOBUILD_GAUNTLET_TEST_SUITE=unit ./Build/Script/win64/editor/test.sh
 ```
 
-Shared semantic suite routing and zero-test enforcement are awaiting `HUP-BUG-0018`; do not treat the current shared aliases as the final smoke/unit contract.
+There is no `default` or `full` suite; positional arguments are rejected and unsupported.
 
-For direct UE 5.8 validation, set `UNREAL_ENGINE_ROOT` and run:
+The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `10c8a44d1d42614b69f8b500f3bfb954a9029f51`.
 
-```sh
-"$UNREAL_ENGINE_ROOT/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" \
-  "$PWD/HorizonTweenDemo.uproject" \
-  -unattended -nop4 -nosplash -NullRHI -NoSound \
-  -stdout -FullStdOutLogOutput \
-  '-ExecCmds=Automation RunTests Plugin.SmokeTest.HorizonTween' \
-  '-TestExit=Automation Test Queue Empty'
-```
+Verified automation results at runtime `4e1475c`:
 
-Verified automation prefixes at runtime `4e1475c`:
-
-- `Plugin.SmokeTest.HorizonTween`: 11 discovered, 11 passed.
-- `Plugin.UnitTests.HorizonTween`: 2 discovered, 2 passed.
+- Smoke: `11/11` passed.
+- Unit: `2/2` passed.
 
 Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` and are guarded by `WITH_DEV_AUTOMATION_TESTS`.
 
@@ -79,5 +71,5 @@ Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` 
 ## CI Boundaries
 
 - Product CI lives under `.azure-pipelines/` and `Build/Script/`.
-- Shared Build/Base suite routing, fail-closed zero-test evidence, and Gauntlet timeout fixtures are owned by `HUP-BUG-0018` until its final SHA and adoption paths are published.
-- Do not overwrite shared Gauntlet `ExecCmds`, filters, or timeout policy in an unrelated Tween change.
+- Build/Base SHA `10c8a44d1d42614b69f8b500f3bfb954a9029f51` owns shared suite routing, fail-closed zero-test evidence, and Gauntlet timeout policy.
+- Product wrappers must not overwrite the final Automation command, resolved test filter, or timeout policy.
