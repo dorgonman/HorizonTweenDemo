@@ -17,7 +17,6 @@ fail() {
 
 [[ -f "${CONFIG_PATH}" ]] || fail "project-local test profile is missing"
 
-CMP_BIN="$(command -v cmp)"
 GREP_BIN="$(command -v grep)"
 TR_BIN="$(command -v tr)"
 
@@ -105,8 +104,17 @@ expected_routing_config=$'[test.suites]\nsmoke = "Plugin.SmokeTest.HorizonTween"
 fixture_routing_config="$("${TR_BIN}" -d '\r' < "${FIXTURE_PATH}")"
 [[ "${fixture_routing_config}" == "${expected_routing_config}" ]] \
     || fail "canonical Tween routing fixture drifted"
-"${CMP_BIN}" -s "${CONFIG_PATH}" "${FIXTURE_PATH}" \
-    || fail "project-local test profile differs from the canonical Tween routing fixture"
+python - "${CONFIG_PATH}" "${FIXTURE_PATH}" <<'PY_BASELINE'
+import sys
+import tomllib
+from pathlib import Path
+project = tomllib.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+canonical = tomllib.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
+for section in ("suites", "required", "timeout_seconds"):
+    project["test"][section].pop("ci", None)
+assert project == canonical, "Existing smoke/unit routing differs from the canonical fixture"
+PY_BASELINE
+python "${SCRIPT_DIR}/ci_gauntlet_suite_contract_test.py" --base-root "${BASE_ROOT}"
 if "${GREP_BIN}" -Eq '^[[:space:]]*(default|full)[[:space:]]*=' "${CONFIG_PATH}"; then
     fail "project-local test profile defines a default or full suite"
 fi
@@ -194,7 +202,7 @@ assert_fixed_occurrences 1 'AppConfig.CommandLine += " " + AdditionalCommandLine
 assert_fixed_occurrences 1 'AppConfig.CommandLine += " " + AdditionalCommandLine2;' \
     "${NODE_PATH}" \
     "AdditionalCommandLine2 append cardinality"
-assert_fixed_occurrences 1 'Config.MaxDuration = 300;' "${NODE_PATH}" "300-second Gauntlet timeout"
+assert_fixed_occurrences 1 'Config.MaxDuration = GetAutomationBudgetSeconds();' "${NODE_PATH}" "resolved suite timeout"
 assert_fixed_occurrences 1 'Config.MaxDuration' "${NODE_PATH}" "Gauntlet timeout assignment cardinality"
 
 assert_fixed_text \
@@ -218,7 +226,7 @@ assert_regex_text \
     "${AGENTS_PATH}" \
     "AGENTS.md does not document shared routing ownership"
 assert_fixed_text \
-    '10c8a44d1d42614b69f8b500f3bfb954a9029f51' \
+    '130d65dba314282aa24946295f51e5c5b67aff00' \
     "${AGENTS_PATH}" \
     "AGENTS.md does not record the adopted Build/Base SHA"
 assert_fixed_text '11/11' "${AGENTS_PATH}" "AGENTS.md does not record 11/11 smoke evidence"

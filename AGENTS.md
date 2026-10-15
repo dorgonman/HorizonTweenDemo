@@ -39,11 +39,14 @@ The product Gauntlet entrypoint requires an explicit semantic suite:
 ```sh
 KANOBUILD_GAUNTLET_TEST_SUITE=smoke ./Build/Script/win64/editor/test.sh
 KANOBUILD_GAUNTLET_TEST_SUITE=unit ./Build/Script/win64/editor/test.sh
+KANOBUILD_GAUNTLET_TEST_SUITE=ci ./Build/Script/win64/editor/test.sh
 ```
 
 There is no `default` or `full` suite; positional arguments are rejected and unsupported.
+Jenkins explicitly selects `ci`, the union of every required suite, with a 600-second automation budget.
+The Gauntlet node consumes the shared suite timeout; absent suite timeout retains the 300-second budget.
 
-The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `10c8a44d1d42614b69f8b500f3bfb954a9029f51`.
+The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `130d65dba314282aa24946295f51e5c5b67aff00`.
 
 Verified automation results at runtime `4e1475c`:
 
@@ -71,5 +74,5 @@ Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` 
 ## CI Boundaries
 
 - Product CI lives under `.azure-pipelines/` and `Build/Script/`.
-- Build/Base SHA `10c8a44d1d42614b69f8b500f3bfb954a9029f51` owns shared suite routing, fail-closed zero-test evidence, and Gauntlet timeout policy.
+- Build/Base SHA `130d65dba314282aa24946295f51e5c5b67aff00` owns shared suite routing, fail-closed zero-test evidence, and Gauntlet timeout policy.
 - Product wrappers must not overwrite the final Automation command, resolved test filter, or timeout policy.

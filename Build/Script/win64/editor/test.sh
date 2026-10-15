@@ -8,14 +8,14 @@ if (( $# > 0 )); then
 fi
 
 case "${KANOBUILD_GAUNTLET_TEST_SUITE:-}" in
-    smoke|unit)
+    smoke|unit|ci)
         ;;
     "")
         printf 'error: KANOBUILD_GAUNTLET_TEST_SUITE is required; there is no default suite\n' >&2
         exit 64
         ;;
     *)
-        printf "error: rejected KANOBUILD_GAUNTLET_TEST_SUITE value '%s'; expected smoke or unit\n" "${KANOBUILD_GAUNTLET_TEST_SUITE}" >&2
+        printf "error: rejected KANOBUILD_GAUNTLET_TEST_SUITE value '%s'; expected smoke, unit, or ci\n" "${KANOBUILD_GAUNTLET_TEST_SUITE}" >&2
         exit 64
         ;;
 esac

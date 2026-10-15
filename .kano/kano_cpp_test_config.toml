@@ -1,11 +1,14 @@
 [test.suites]
+ci = "Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween"
 smoke = "Plugin.SmokeTest.HorizonTween"
 unit = "Plugin.UnitTests.HorizonTween"
 
 [test.required]
+ci = "Jenkins CI must execute every required product automation lane."
 smoke = "Tween smoke is a required release lane"
 unit = "Tween unit tests protect interpolation behavior"
 
 [test.timeout_seconds]
+ci = 600
 smoke = 300
 unit = 300

@@ -1,6 +1,9 @@
 // Copyright 1998-2019 Epic Games, Inc. All Rights Reserved.
 
+using System;
 using System.Collections.Generic;
+using System.Globalization;
+using AutomationTool;
 using Gauntlet;
 
 
@@ -37,6 +40,21 @@ namespace UnrealGame
 	}
 	public class HorizonTweenDemoTest : UnrealTestNode<HorizonTweenDemoTestConfig>
 	{
+		private static int GetAutomationBudgetSeconds()
+		{
+			string RawTimeout = Environment.GetEnvironmentVariable("KANOBUILD_GAUNTLET_TEST_TIMEOUT_SECONDS");
+			if (string.IsNullOrEmpty(RawTimeout))
+			{
+				return 300;
+			}
+			if (!int.TryParse(RawTimeout, NumberStyles.None, CultureInfo.InvariantCulture, out int TimeoutSeconds) ||
+				TimeoutSeconds < 1 || TimeoutSeconds > 3600)
+			{
+				throw new AutomationException("Invalid Gauntlet suite timeout; expected an integer from 1 to 3600 seconds.");
+			}
+			return TimeoutSeconds;
+		}
+
 		public HorizonTweenDemoTest(UnrealTestContext InContext) : base(InContext)
 		{
 		}
@@ -45,7 +63,7 @@ namespace UnrealGame
 		{
 			// just need a single client
 			HorizonTweenDemoTestConfig Config = base.GetConfiguration();
-			Config.MaxDuration = 300;		// 5min should be plenty
+			Config.MaxDuration = GetAutomationBudgetSeconds();
 			int ClientCount = Context.TestParams.ParseValue("numclients", 1);
 			bool WithServer = Context.TestParams.ParseParam("server");
 
