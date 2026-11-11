@@ -1,6 +1,6 @@
 # AGENTS.md — HorizonTweenDemo
 
-Unreal Engine 5.8 plugin demo project. Product-owned scripts live under `Build/Script/`; shared Unreal build infrastructure is pinned under `Build/Base/`.
+Unreal Engine 5.9 plugin demo project. Product-owned scripts live under `Build/Script/`; shared Unreal build infrastructure is pinned under `Build/Base/`.
 
 ## Quick Start
 
@@ -48,10 +48,7 @@ The Gauntlet node consumes the shared suite timeout; absent suite timeout retain
 
 The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `130d65dba314282aa24946295f51e5c5b67aff00`.
 
-Verified automation results at runtime `4e1475c`:
-
-- Smoke: `11/11` passed.
-- Unit: `2/2` passed.
+Verified UE 5.9 automation at runtime `d880577`: the `ci` suite passed `40/40` tests with no warnings, failures, or skipped tests on 2026-11-11. Evidence is under `Intermediate/q59/r1/Result/`.
 
 Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` and are guarded by `WITH_DEV_AUTOMATION_TESTS`.
 

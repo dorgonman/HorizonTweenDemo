@@ -9,7 +9,7 @@ public feed: nuget.org
 
 ## Repository and release status
 
-Development uses the `main` branch. Release evidence is recorded under [`docs/releases/`](docs/releases/); use a published package or tag only when its artifact is explicitly available.
+The Unreal Engine 5.9 upgrade uses the `dev/5.9` branch. Release evidence is recorded under [`docs/releases/`](docs/releases/); use a published package or tag only when its artifact is explicitly available.
 
 
 ----------------------------------------------  
@@ -17,7 +17,7 @@ How to run the packaged demo before purchase (Win64 Editor, no source code):
 1. Run `install_game_package_from_nuget_org.cmd` and verify that the current Unreal Editor binaries are installed under `Binaries\Win64` and `Plugins\HorizonTweenPlugin\Binaries\Win64`.
 2. Open `HorizonTweenDemo.uproject`.
 
-Legacy `UE4Editor-*` filenames are not valid UE 5.8 installation evidence.
+Legacy `UE4Editor-*` filenames are not valid UE 5.9 installation evidence.
 
 ----------------------------------------------
 
@@ -26,7 +26,7 @@ Legacy `UE4Editor-*` filenames are not valid UE 5.8 installation evidence.
 ----------------------------------------------  
 <h2 align="center">				
 			HorizonTweenPlugin<br>
-					5.8.0   <br>
+					5.9.0   <br>
 			http://dorgon.horizon-studio.net  <br>
 				dorgonman@hotmail.com  <br>
 </h2>
@@ -38,13 +38,50 @@ The goal of this plugin is to provide on the fly tween animation for UnrealEngin
 
 ## Current compatibility evidence
 
-Repository metadata currently targets Unreal Engine 5.8:
+Repository metadata currently targets Unreal Engine 5.9:
 
-* `HorizonTweenDemo.uproject`: `EngineAssociation` 5.8
-* `HorizonTweenPlugin.uplugin`: `EngineVersion` and `VersionName` 5.8.0
-* Project version: 5.8.0.387
+* `HorizonTweenDemo.uproject`: `EngineAssociation` 5.9
+* `HorizonTweenPlugin.uplugin`: `EngineVersion` and `VersionName` 5.9.0
+* Project version: 5.9.0.387
 
-Current validation covers a UE 5.8 Win64 Development Editor build, 11 smoke tests, and 2 unit tests. Historical support for older Unreal Engine versions remains in Version History, but it was not revalidated by this release audit.
+UE 5.9 Visual Studio generation, Win64 Development Editor and Game builds, all 40 CI automation tests, and Development cook, stage, pak, and archive passed on 2026-11-11. The CI run had no warnings, failures, or skipped tests. Historical support for older Unreal Engine versions remains in Version History.
+
+Visual Studio generation and Automation builds resolve the active engine from UBT's `EngineDir` or the generated `.csproj.props` before falling back to `UNREAL_ENGINE_ROOT`. Installed engines use prebuilt AutomationTool DLLs automatically. Regenerate Visual Studio project files after changing engines; `.sln`, `.slnx`, and `.props` are local generated outputs.
+
+## UE 5.9 local validation
+
+Run from `Build/Base` with process-local settings. Leave `KANOBUILD_UBT_ARGS` and `PROJECT_UBT_ARGS` unset so Unreal selects its preferred compiler.
+
+```powershell
+$env:UNREAL_ENGINE_ROOT = 'H:/EpicGames/Installed/UE_5.9'
+$env:PROJECT_BRANCH = 'dev/5.9'
+$env:KANOBUILD_SKIP_SUBST = '1'
+pixi run "$env:UNREAL_ENGINE_ROOT/Engine/Build/BatchFiles/Build.bat" -projectfiles -project=D:/_work/_Horizon/HorizonTweenDemo/HorizonTweenDemo.uproject -game -rocket -progress
+$env:BUILD_GRAPH_TARGET = 'CompileEditorOnly'
+pixi run build-win64-editor-development
+Remove-Item Env:BUILD_GRAPH_TARGET
+
+$qaProjectRoot = "$env:UNREAL_ENGINE_ROOT/HorizonTweenDemo"
+$env:KANOBUILD_QA_WORKSPACE = $qaProjectRoot
+$env:KANOBUILD_TEST_REPORT_ROOT_DIRECTORY = "$qaProjectRoot/Intermediate/q59/r1"
+$env:KANOBUILD_TEST_RESULT_REPORT_DIRECTORY = "$env:KANOBUILD_TEST_REPORT_ROOT_DIRECTORY/Result"
+$env:KANO_RENDER_REPORT_ROOT = $env:KANOBUILD_TEST_REPORT_ROOT_DIRECTORY
+$env:KANOBUILD_GAUNTLET_TEMP_DIR = "$qaProjectRoot/Intermediate/q59/t1"
+$env:KANOBUILD_GAUNTLET_TEST_SUITE = 'ci'
+$env:KANOBUILD_GAUNTLET_ADDITIONAL_COMMAND_LINE = '-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False'
+$env:KANOBUILD_SKIP_TAR = '1'
+pixi run run-win64-editor-gauntlet-test-no-coverage
+
+$env:KANOBUILD_SKIP_ARCHIVE_PLATFORM_CLEAN = '1'
+$env:KANOBUILD_EXTRA_BUILDCOOKRUN_ARGUMENTS = '-stagingdirectory=D:/_work/_Horizon/HorizonTweenDemo/Saved/StagedBuilds/UE59-20261111-b'
+pixi run build-win64-standalone-development
+```
+
+The shared wrapper certifies the project junction under the engine root. Keep report and temp paths on that junction and use fresh short paths when retaining earlier runs. The `ci` suite selects `Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween` with a 600-second budget.
+
+Local evidence is under `Intermediate/q59/`: `gen.log`, `editor.log`, `tests.log`, `package.log`, `package-final.log`, `r1/Result/index.json`, and `artifact-hashes.json`. The final package rerun passed after removing a cook-list entry for a map deleted in 2019. The missing-map warning is gone. Cook reported zero errors and nine warning entries: six existing asset warnings plus three incremental-replay duplicates. These cover three assets with empty engine versions, two enum display-name migrations, and an old skeleton serialization version. Existing assets were not resaved.
+
+The rebuilt, staged, and archived executables have matching SHA-256 hashes in `artifact-hashes.json`. The archive is under `Intermediate/BuildArtifacts/BuildPackage/Win64/dev-5.9/5.9.0.387.299/Development/Standalone`. Packaging also reports that the existing `../../Engine/Content/Automation` NonUFS staging directory is absent. Packaged-app launch, packaged automation reports, Shipping, and other target platforms remain unverified.
 
 -----------------------
 Installation Guide
@@ -67,7 +104,7 @@ Technical Details
 
 List of Modules: HorizonTween (Runtime)  
 
-Currently verified platform: Win64 Editor on Unreal Engine 5.8
+Currently verified platform: Win64 Editor and Development packaging on Unreal Engine 5.9
 
 Other platforms and older engine versions require release-specific evidence.
 
