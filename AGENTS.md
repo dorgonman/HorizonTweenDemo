@@ -46,9 +46,10 @@ There is no `default` or `full` suite; positional arguments are rejected and uns
 Jenkins explicitly selects `ci`, the union of every required suite, with a 600-second automation budget.
 The Gauntlet node consumes the shared suite timeout; absent suite timeout retains the 300-second budget.
 
-The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `130d65dba314282aa24946295f51e5c5b67aff00`.
+The shared Gauntlet router owns the final Automation command. HorizonTweenDemo adopts Build/Base SHA `910f03f13e50864f2432e3bfa2e3fca41b2201cf`.
 
 Verified UE 5.9 automation at runtime `d880577`: the `ci` suite passed `40/40` tests with no warnings, failures, or skipped tests on 2026-11-11. Evidence is under `Intermediate/q59/r1/Result/`.
+The required lanes split that union into `38/38` smoke cases (`Plugin.SmokeTest.HorizonTween`) and `2/2` unit cases (`Plugin.UnitTests.HorizonTween`).
 
 Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` and are guarded by `WITH_DEV_AUTOMATION_TESTS`.
 
@@ -71,5 +72,5 @@ Tests are under `Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/` 
 ## CI Boundaries
 
 - Product CI lives under `.azure-pipelines/` and `Build/Script/`.
-- Build/Base SHA `130d65dba314282aa24946295f51e5c5b67aff00` owns shared suite routing, fail-closed zero-test evidence, and Gauntlet timeout policy.
+- Build/Base SHA `910f03f13e50864f2432e3bfa2e3fca41b2201cf` owns shared suite routing, fail-closed zero-test evidence, and Gauntlet timeout policy.
 - Product wrappers must not overwrite the final Automation command, resolved test filter, or timeout policy.

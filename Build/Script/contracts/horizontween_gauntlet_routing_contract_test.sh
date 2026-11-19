@@ -225,12 +225,46 @@ assert_regex_text \
     '(shared (Gauntlet )?router|Build/Base).*(owns|owner of).*(routing|Automation command)' \
     "${AGENTS_PATH}" \
     "AGENTS.md does not document shared routing ownership"
+# The recorded evidence must follow the current sources instead of a constant
+# that silently rots: the adopted Build/Base revision is the pinned submodule
+# revision, and the lane case counts are the registered automation cases.
+ADOPTED_BASE_SHA="$(git -C "${BASE_ROOT}" rev-parse HEAD 2>/dev/null || true)"
+[[ -n "${ADOPTED_BASE_SHA}" ]] || fail "adopted Build/Base revision could not be resolved"
 assert_fixed_text \
-    '130d65dba314282aa24946295f51e5c5b67aff00' \
+    "${ADOPTED_BASE_SHA}" \
     "${AGENTS_PATH}" \
     "AGENTS.md does not record the adopted Build/Base SHA"
-assert_fixed_text '11/11' "${AGENTS_PATH}" "AGENTS.md does not record 11/11 smoke evidence"
-assert_fixed_text '2/2' "${AGENTS_PATH}" "AGENTS.md does not record 2/2 unit evidence"
+lane_evidence="$(python - "${PROJECT_ROOT}" <<'PY_LANE_EVIDENCE'
+import re
+import sys
+from pathlib import Path
+
+project_root = Path(sys.argv[1])
+tests_root = project_root / "Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests"
+pattern = re.compile(r'"(Plugin\.(?:SmokeTest|UnitTests)\.HorizonTween[^"]*)"')
+macro = re.compile(r'IMPLEMENT_(?:SIMPLE_)?AUTOMATION_TEST')
+smoke, unit = set(), set()
+for path in sorted(tests_root.glob("*.cpp")):
+    text = re.sub(r'(?m)^[ \t]*//.*$', '', path.read_text(encoding="utf-8", errors="replace"))
+    for block in re.split(r'\)\s*;', text):
+        if not macro.search(block):
+            continue
+        for match in pattern.finditer(block):
+            name = match.group(1)
+            (smoke if name.startswith("Plugin.SmokeTest.") else unit).add(name)
+if not smoke or not unit:
+    raise SystemExit("FAIL: the Tween plugin no longer registers both required lanes")
+print(f"{len(smoke)}/{len(smoke)} {len(unit)}/{len(unit)}")
+PY_LANE_EVIDENCE
+)" || fail "Tween lane evidence could not be derived from the plugin sources"
+read -r smoke_evidence unit_evidence <<< "${lane_evidence}"
+assert_fixed_text \
+    "${smoke_evidence}" "${AGENTS_PATH}" \
+    "AGENTS.md does not record the ${smoke_evidence} smoke evidence"
+assert_fixed_text \
+    "${unit_evidence}" "${AGENTS_PATH}" \
+    "AGENTS.md does not record the ${unit_evidence} unit evidence"
+
 if "${TR_BIN}" -d '\r' < "${AGENTS_PATH}" | "${GREP_BIN}" -Fqx './Build/Script/win64/editor/test.sh'; then
     fail "AGENTS.md still documents a bare wrapper default"
 fi
