@@ -152,6 +152,20 @@ email: dorgonman@hotmail.com
 ----------------------- 
 
 
+*5.9.0
+
+* Update to 5.9.0
+
+* Reject occupied typed event names before construction so a returned unfinished event is not silently discarded (HT-BUG-0007)
+
+* Document and assert the game-thread-only tween lifecycle contract (HT-TSK-0001)
+
+* Define and implement the Play replay and finite-completion contract (HT-TSK-0005)
+
+* Fix nonpositive-duration iterations, reentrant Finish recursion, per-iteration Loop emission, and the registered module accessor (HT-BUG-0001/0002/0003/0004)
+
+* Keep the reflected Finished observer visible in packaged builds (HT-BUG-0006)
+
 *5.8.0
 
 * Update to 5.8.0
