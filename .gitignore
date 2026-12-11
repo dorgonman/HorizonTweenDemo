@@ -74,3 +74,9 @@ EditorOpenOrder.log
 *.props
 /.kano/cache
 /.kano/tmp/
+
+# UAT build byproducts (BuildCookRun writes Build/Windows/{ChunkLayerInfo,FileOpenOrder})
+/Build/Windows/
+# Python bytecode from Build/Script utilities
+__pycache__/
+*.pyc
