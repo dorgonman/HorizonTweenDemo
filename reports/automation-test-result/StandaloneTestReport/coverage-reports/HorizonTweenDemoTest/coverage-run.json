@@ -1,0 +1,15 @@
+{
+  "outputs": {
+    "cobertura.xml": "f9955ca42f861c31da8bf92e4bc3a6c13b2a98e6d73b2c678fed772b15d1363c",
+    "coverage-usability.txt": "97fb4848f95f84fd6ea32a4599a78450da91190a4b15bde06d3cff10081a260f",
+    "report-html/index.html": "fbf9562b56edeb313abcd7fea8426df9b3975ce637616b15fc8d909c9c85f5cd",
+    "summary.txt": "a24ee80ff18407ad70b59e41824d408a9bd7d1b2f6707eaed089a5327aaed593"
+  },
+  "product": "HorizonTweenDemo",
+  "reason": "expected-coverage-present",
+  "revision": "444:f27d4cd",
+  "run_id": "cc7914410516415ca9ce323b021181e2",
+  "schema": "kanobuild.coverage-run.v1",
+  "started_ns": 1797062681833615800,
+  "status": "usable"
+}

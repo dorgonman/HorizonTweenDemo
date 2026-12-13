@@ -1,0 +1,12 @@
+{
+  "authoritativeSource": "index.json",
+  "automationFilter": "Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween",
+  "contractId": "kano-required-test-evidence-v1",
+  "discoveredTestCount": 39,
+  "executedTestCount": 39,
+  "matchedExecutedTestCount": 39,
+  "message": "Required suite reported 39 executed test case(s) (39 discovered), including 39 selected-filter match(es).",
+  "requiredReason": "Jenkins CI must execute every required product automation lane.",
+  "status": "passed",
+  "suiteKey": "ci"
+}

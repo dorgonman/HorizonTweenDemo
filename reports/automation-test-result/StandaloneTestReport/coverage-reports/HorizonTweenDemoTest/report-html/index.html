@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coverage Report</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #0b1020;
+  --panel: color-mix(in srgb, canvas 92%, #5b7fff 8%);
+  --panel-strong: color-mix(in srgb, canvas 84%, #5b7fff 16%);
+  --text: canvastext;
+  --muted: color-mix(in srgb, canvastext 68%, transparent);
+  --border: color-mix(in srgb, canvastext 12%, transparent);
+  --accent: #6a8cff;
+  --accent-soft: color-mix(in srgb, #6a8cff 20%, transparent);
+  --good: #1f8f4e;
+  --warn: #b98500;
+  --bad: #c13232;
+  --shadow: 0 18px 44px rgba(8, 12, 24, 0.14);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(106, 140, 255, 0.12), transparent 32%),
+    linear-gradient(180deg, color-mix(in srgb, canvas 97%, #0b1020 3%), canvas 20%);
+}
+
+a { color: var(--accent); }
+code, pre { font-family: Consolas, SFMono-Regular, monospace; }
+code {
+  font-size: 0.95em;
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px 24px 48px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.08;
+}
+
+.hero p {
+  margin: 12px 0 0;
+  max-width: 74ch;
+  color: var(--muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 90%, #6a8cff 10%);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.muted { color: var(--muted); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.card .label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card .value {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.card .value.compact {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.card .detail {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.link-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.link-card {
+  display: block;
+  padding: 16px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 88%, #6a8cff 12%);
+  transition: transform 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.link-card:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: color-mix(in srgb, canvas 84%, #6a8cff 16%);
+}
+
+.link-card strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.link-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.coverage-report-table {
+  table-layout: fixed;
+}
+
+.coverage-report-table col.file-col { width: 62%; }
+.coverage-report-table col.name-col { width: 26%; }
+.coverage-report-table col.line-col { width: 6%; }
+.coverage-report-table col.branch-col { width: 6%; }
+
+.coverage-report-table td code {
+  display: block;
+  max-width: 100%;
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead th {
+  background: color-mix(in srgb, canvas 82%, #6a8cff 18%);
+  font-size: 13px;
+}
+
+tbody tr:hover td {
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.metric-good { color: var(--good); }
+.metric-warn { color: var(--warn); }
+.metric-bad { color: var(--bad); }
+.metric-na { color: var(--muted); }
+
+.report-card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.report-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.report-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.report-card ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.footer {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.breadcrumbs a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs .sep {
+  opacity: 0.65;
+}
+
+@media (max-width: 720px) {
+  .page { padding: 24px 16px 36px; }
+  .section { padding: 16px; }
+  th, td { padding: 9px 10px; }
+}
+.commit-info { font-size: 12px; color: var(--muted); margin: 0 0 12px; } .commit-summary { color: var(--accent); }</style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Kano C++ Test Reports</p>
+        <h1>Coverage Report</h1>
+        <p>Repo-owned static coverage view for dogfooding before extraction into kano-cpp-test-skill.</p>
+      </div>
+      <div class="chip-row"><span class="chip">Files: 119</span><span class="chip">Line: 48.73%</span></div>
+    </header>
+    <div class="commit-info"><span>Report generated from commit <a href="http[redacted-path]" target="_blank" rel="noopener">f27d4cd</a> by Kano CI Bot on 2026-12-12</span><span class="commit-summary"> — [Build][Chore] Roll Build/Base for the plugin-release zip naming (HUI-TSK-0067)</span></div>
+<section class="section">
+  <h2>Summary</h2>
+  <div class="card-grid"><div class="card">
+  <span class="label">Line coverage</span>
+  <div class="value metric-bad">48.73%</div>
+  <div class="detail">1952/4006 lines covered</div>
+</div><div class="card">
+  <span class="label">Files</span>
+  <div class="value ">119</div>
+  <div class="detail">Files included after filtering</div>
+</div></div>
+</section>
+<section class="section">
+  <h2>Modules</h2>
+  <div class="link-list"><a class="link-card" href="modules/build-script-a2ba96b4e87d.html">
+  <strong>Build/Script</strong>
+  <span>2 files</span>
+</a><a class="link-card" href="modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">
+  <strong>Plugins/HorizonTweenPlugin/Source/HorizonTween</strong>
+  <span>114 files</span>
+</a><a class="link-card" href="modules/source-horizontweendemo-f38e820f942b.html">
+  <strong>Source/HorizonTweenDemo</strong>
+  <span>1 files</span>
+</a><a class="link-card" href="modules/source-horizontweendemo-target-cs-8adbe3a86814.html">
+  <strong>Source/HorizonTweenDemo.Target.cs</strong>
+  <span>1 files</span>
+</a><a class="link-card" href="modules/source-horizontweendemoeditor-target-cs-bacb7cbcd552.html">
+  <strong>Source/HorizonTweenDemoEditor.Target.cs</strong>
+  <span>1 files</span>
+</a></div>
+</section>
+<section class="section">
+  <h2>Files</h2>
+  <table class="coverage-report-table">
+    <colgroup>
+      <col class="file-col">
+      <col class="name-col">
+      <col class="line-col">
+      
+    </colgroup>
+    <thead>
+      <tr><th>File</th><th>Name</th><th>Line %</th></tr>
+    </thead>
+    <tbody><tr>
+  <td><a href="files/build-script-horizontweendemo-automation-horizon-7e6c33b5d474.html"><code>Build/Script/HorizonTweenDemo.Automation/HorizonTweenDemoTest.cs</code></a></td>
+  <td>UnrealGame.HorizonTweenDemoTestConfig</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/build-script-horizontweendemo-automation-horizon-7e6c33b5d474.html"><code>Build/Script/HorizonTweenDemo.Automation/HorizonTweenDemoTest.cs</code></a></td>
+  <td>UnrealGame.HorizonTweenDemoTest</td>
+  <td class="metric-warn">84.21%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-d647751e1910.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Actor/HorizonSpline.cpp</code></a></td>
+  <td>AHorizonSpline</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-f953280b22be.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Actor/HorizonTweenSystem.cpp</code></a></td>
+  <td>AHorizonTweenSystem</td>
+  <td class="metric-bad">25.10%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-70deb7ff28a3.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/AsyncActionBase/HorizonTweenSystemProxy.cpp</code></a></td>
+  <td>UHorizonTweenSystemProxy</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-e39bfd90a87c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenActorEvent.cpp</code></a></td>
+  <td>UHorizonTweenActorMoveSplinePathEvent</td>
+  <td class="metric-good">92.31%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-e39bfd90a87c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenActorEvent.cpp</code></a></td>
+  <td>UHorizonTweenActorScaleFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-e39bfd90a87c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenActorEvent.cpp</code></a></td>
+  <td>UHorizonTweenActorRotatorFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-e39bfd90a87c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenActorEvent.cpp</code></a></td>
+  <td>UHorizonTweenActorColorFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-e39bfd90a87c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenActorEvent.cpp</code></a></td>
+  <td>UHorizonTweenActorMoveFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenSplinePathEvent</td>
+  <td class="metric-bad">12.90%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenRotatorEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenLinearColorEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenVectorEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenVector2DEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-36655f237594.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenBaseTypeEvent.cpp</code></a></td>
+  <td>UHorizonTweenFloatEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-0f6a1004794f.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenEvent.cpp</code></a></td>
+  <td>UHorizonTweenEvent</td>
+  <td class="metric-warn">72.53%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3a8572aec02e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenSceneComponentEvent.cpp</code></a></td>
+  <td>UHorizonTweenSceneComponentRotatorFromToEvent</td>
+  <td class="metric-warn">81.25%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3a8572aec02e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenSceneComponentEvent.cpp</code></a></td>
+  <td>UHorizonTweenSceneComponentScaleFromToEvent</td>
+  <td class="metric-warn">75.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3a8572aec02e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenSceneComponentEvent.cpp</code></a></td>
+  <td>UHorizonTweenSceneComponentColorFromToEvent</td>
+  <td class="metric-good">94.12%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3a8572aec02e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenSceneComponentEvent.cpp</code></a></td>
+  <td>UHorizonTweenSceneComponentMoveFromToEvent</td>
+  <td class="metric-bad">60.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3a8572aec02e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenSceneComponentEvent.cpp</code></a></td>
+  <td>UHorizonTweenSceneComponentMoveSplinePathEvent</td>
+  <td class="metric-good">91.67%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetMoveFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetSheerFromToEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetColorFromToEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetMoveSplinePathEvent</td>
+  <td class="metric-good">91.67%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetScaleFromToEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetRotatorFromToEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fffcd0bfbd47.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp</code></a></td>
+  <td>UHorizonTweenWidgetEvent</td>
+  <td class="metric-warn">87.50%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-5c13a53bdd09.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/FunctionLibrary/HorizonTweenFunctionLibrary.cpp</code></a></td>
+  <td>UHorizonTweenFunctionLibrary</td>
+  <td class="metric-bad">34.55%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-5b1e62c3ec75.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/FunctionLibrary/HorizonTweenFunctionLibrary_EaseImpl.cpp</code></a></td>
+  <td>UHorizonTweenFunctionLibrary</td>
+  <td class="metric-bad">39.13%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-f32ae209416a.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/FunctionLibrary/HorizonTweenSystemLibrary.cpp</code></a></td>
+  <td>UHorizonTweenSystemLibrary</td>
+  <td class="metric-bad">4.34%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-beb03fbf7aa9.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/HorizonTweenModule.cpp</code></a></td>
+  <td></td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-de4898a42285.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/HorizonTweenPrivate.h</code></a></td>
+  <td>static void GHorizonTweenName</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-20defba1e884.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/HorizonTweenSubsystem.cpp</code></a></td>
+  <td>UHorizonTweenSubsystem</td>
+  <td class="metric-bad">66.67%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-71eb6b3d600e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenActorMoveFromToEventTests.cpp</code></a></td>
+  <td>FHorizonTweenActorMoveFromToCheckAlphaResultTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-71eb6b3d600e.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenActorMoveFromToEventTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-eb5131cad4d7.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenAutomationCommon.h</code></a></td>
+  <td></td>
+  <td class="metric-good">90.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenPositiveDurationLifecycleControlTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenInfiniteFinishedReplayResetsLoopCountTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenUpdateFinishWinsTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenCollisionFinishReentrancyTest</td>
+  <td class="metric-good">94.44%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenNonpositiveDurationFiniteTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenPositiveFiniteReachOrExceedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenLoopPauseResumeTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenNonFinishedPlayRearmTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenFinishedPlayFreshReplayTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenLoopNotificationInfiniteTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenFinishReentrancyTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenNonpositiveDurationInfiniteTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenLoopNotificationTimingTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenFinishedCallbackPlayAcrossModesTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-78c21fd4a9af.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenEventLifecycleTests.cpp</code></a></td>
+  <td>static class TStrongObjectPtr&lt;UHorizonTweenEvent,UEStrongObjectPtr_Private::FInternalReferenceCollectorReferencerNameProvider&gt; `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2832afcf4aed.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenFinishedTestObserver.h</code></a></td>
+  <td>UHorizonTweenFinishedTestObserver</td>
+  <td class="metric-warn">70.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3f8c41a9c9bd.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenFloatEventTests.cpp</code></a></td>
+  <td>FHorizonTweenFloatCheckAlphaResultTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-3f8c41a9c9bd.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenFloatEventTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenManagedFinishedCallbackReplayTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenManagedPreDrainReplayTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenEndPlayDoesNotSynthesizeFinishedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenFormerlyManagedReplayNoOpTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenPendingAddFinishedReplayRetainedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenFinishedCallbackCreatedEventStartsNextTickTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-2e07cf4ba192.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp</code></a></td>
+  <td>FHorizonTweenGameThreadLifecycleTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameReentrantSetterTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameDelayedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FMatrixProbe</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameFrozenTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameDrainedLiveTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameFinishedRetainedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FMatrixSystem</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNamePendingAddTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNamePausedTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameForwardingTest</td>
+  <td class="metric-good">96.15%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameNamespaceTest</td>
+  <td class="metric-good">98.51%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameActiveTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameWidgetAliasTest</td>
+  <td class="metric-good">97.56%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FMatrixSnapshot</td>
+  <td class="metric-good">97.92%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>FHorizonTweenNameSplineAliasTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static class TArray&lt;FWeakObjectPtr,TSizedDefaultAllocator&lt;32&gt; &gt; `anonymous namespace&#x27;</td>
+  <td class="metric-good">90.91%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static class USplineComponent * `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FMatrixWorld</td>
+  <td class="metric-good">96.67%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static class TArray&lt;bool,TSizedDefaultAllocator&lt;32&gt; &gt; `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FMatrixActor</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static bool `anonymous namespace&#x27;</td>
+  <td class="metric-good">98.46%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-15e11896284c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationMatrixTests.cpp</code></a></td>
+  <td>static struct FHorizonTweenEventParameters `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fdd3700a714b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FCreationEventProbe</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fdd3700a714b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationTests.cpp</code></a></td>
+  <td>FHorizonTweenTypedFinishedNameRejectionTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fdd3700a714b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fdd3700a714b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationTests.cpp</code></a></td>
+  <td>static class TArray&lt;FWeakObjectPtr,TSizedDefaultAllocator&lt;32&gt; &gt; `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-fdd3700a714b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenNamedCreationTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.TCreationEventRetention&lt;UHorizonTweenFloatEvent&gt;</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>FHorizonTweenCollectedManagerReplayTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>FHorizonTweenGenericSameNamePendingRemovalTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>FHorizonTweenTypedSameNamePendingRemovalProbe</td>
+  <td class="metric-bad">20.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>static bool `anonymous namespace&#x27;</td>
+  <td class="metric-good">91.67%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-a07c97e57736.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenOwnershipCharacterizationTests.cpp</code></a></td>
+  <td>`anonymous-namespace&#x27;.FOwnershipEventProbe</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-d491d473d741.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/SmokeTests.cpp</code></a></td>
+  <td>static void `anonymous namespace&#x27;</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-d491d473d741.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/SmokeTests.cpp</code></a></td>
+  <td>FHorizonTweenModuleAccessorTest</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-883e67d058e9.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Actor/HorizonSpline.h</code></a></td>
+  <td>AHorizonSpline</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-d5597a371115.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenActorEvent.h</code></a></td>
+  <td>UHorizonTweenActorEvent</td>
+  <td class="metric-good">90.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-d5597a371115.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenActorEvent.h</code></a></td>
+  <td>UHorizonTweenActorColorFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-278867ab2e3c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenBaseTypeEvent.h</code></a></td>
+  <td>UHorizonTweenLinearColorEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-278867ab2e3c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenBaseTypeEvent.h</code></a></td>
+  <td>UHorizonTweenFloatEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-278867ab2e3c.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenBaseTypeEvent.h</code></a></td>
+  <td>UHorizonTweenBaseTypeEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-0805c387db6b.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenEvent.h</code></a></td>
+  <td>UHorizonTweenEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-b44079414680.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenSceneComponentEvent.h</code></a></td>
+  <td>UHorizonTweenSceneComponentEvent</td>
+  <td class="metric-warn">88.89%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-b44079414680.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenSceneComponentEvent.h</code></a></td>
+  <td>UHorizonTweenSceneComponentColorFromToEvent</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-4b2ffa78e9b0.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenWidgetEvent.h</code></a></td>
+  <td>UHorizonTweenWidgetEvent</td>
+  <td class="metric-bad">10.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-4b2ffa78e9b0.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenWidgetEvent.h</code></a></td>
+  <td>UHorizonTweenWidgetColorFromToEvent</td>
+  <td class="metric-bad">0.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-751f1e34e615.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/FunctionLibrary/HorizonTweenFunctionLibrary.h</code></a></td>
+  <td>static struct UE::Math::TRotator&lt;double&gt; horizon_tween_plugin</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-751f1e34e615.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/FunctionLibrary/HorizonTweenFunctionLibrary.h</code></a></td>
+  <td>UHorizonTweenFunctionLibrary</td>
+  <td class="metric-bad">41.38%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-71e8d302381a.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Param/HorizonTweenEventParam.h</code></a></td>
+  <td>FHorizonTweenEventParameters</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/plugins-horizontweenplugin-source-horizontween-p-681bb423a1d9.html"><code>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Param/Implement/HorizonTweenEventImplementParam.h</code></a></td>
+  <td>FHorizonTweenEventFloatParameters</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/source-horizontweendemo-target-cs-8adbe3a86814.html"><code>Source/HorizonTweenDemo.Target.cs</code></a></td>
+  <td>HorizonTweenDemoTarget</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/source-horizontweendemo-horizontweendemo-cpp-7ed452438823.html"><code>Source/HorizonTweenDemo/HorizonTweenDemo.cpp</code></a></td>
+  <td></td>
+  <td class="metric-good">100.00%</td>
+  
+</tr><tr>
+  <td><a href="files/source-horizontweendemoeditor-target-cs-bacb7cbcd552.html"><code>Source/HorizonTweenDemoEditor.Target.cs</code></a></td>
+  <td>HorizonTweenDemoEditorTarget</td>
+  <td class="metric-good">100.00%</td>
+  
+</tr></tbody>
+  </table>
+</section>
+
+  </main>
+  
+</body>
+</html>

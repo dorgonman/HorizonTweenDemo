@@ -15,26 +15,1300 @@
 			"appInstanceLog": ""
 		}
 	],
-	"reportCreatedOn": "2026.06.17-15.20.35",
-	"succeeded": 16,
+	"reportCreatedOn": "2026.12.12-08.05.15",
+	"succeeded": 39,
 	"succeededWithWarnings": 0,
 	"failed": 0,
 	"notRun": 0,
 	"inProcess": 0,
-	"totalDuration": 27.954620361328125,
-	"comparisonExported": true,
+	"totalDuration": 12.456982612609863,
+	"comparisonExported": false,
 	"comparisonExportDirectory": "[redacted-path]",
 	"tests": [
+		{
+			"testDisplayName": "Accessor",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Module.Accessor",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.001663602888584137,
+			"dateTime": "2026.12.12-08.05.02",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "GameThreadLifecycle",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0114829540252686,
+			"dateTime": "2026.12.12-08.05.02",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "CollisionFinishReentrancy",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0024101994931697845,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishedCallbackPlayAcrossModes",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedCallbackPlayAcrossModes",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0017115995287895203,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishedPlayFreshReplay",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedPlayFreshReplay",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0021913014352321625,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishReentrancy",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.FinishReentrancy",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0027156025171279907,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "InfiniteFinishedReplayResetsLoopCount",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.InfiniteFinishedReplayResetsLoopCount",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0016244985163211823,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "LoopNotificationInfinite",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationInfinite",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0019600987434387207,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "LoopNotificationTiming",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationTiming",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.002010200172662735,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "LoopPauseResume",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.LoopPauseResume",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0028195008635520935,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "NonFinishedPlayRearms",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.NonFinishedPlayRearms",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0017343014478683472,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "NonpositiveDurationFiniteCompletes",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationFiniteCompletes",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.003852400928735733,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "NonpositiveDurationInfiniteAdvances",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationInfiniteAdvances",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0029877983033657074,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "PositiveDurationLifecycleControl",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveDurationLifecycleControl",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0017820000648498535,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "PositiveFiniteReachOrExceedCompletes",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveFiniteReachOrExceedCompletes",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0021681971848011017,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "UpdateFinishWins",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenEvent.UpdateFinishWins",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0017541013658046722,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FactoryNullForwarding",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FactoryNullForwarding",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.015950098633766174,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836F8000 index=38992 serial=2827 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatActive",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatActive",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.00534839928150177,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED83871900 index=39061 serial=2853 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatDelayed",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDelayed",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.00425579771399498,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836DDD80 index=39130 serial=2879 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatDrainedLive",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDrainedLive",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.005618501454591751,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=1/1 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatFinishedRetained",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFinishedRetained",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.032192397862672806,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836D0240 index=39268 serial=2931 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=2/2 Update=5/5 Loop=0/0 Finished=2/2",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatFrozen",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFrozen",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.004910897463560104,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836DD6C0 index=39337 serial=2957 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=6/6 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatPaused",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPaused",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.010144799947738647,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836DD480 index=39408 serial=2983 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.03"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatPendingAdd",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPendingAdd",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.004487399011850357,
+			"dateTime": "2026.12.12-08.05.03",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E5480 index=39477 serial=3009 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "NamespaceControls",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.NamespaceControls",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.0297015979886055,
+			"dateTime": "2026.12.12-08.05.04",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=2/2 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReentrantSetterPreservesIncumbent",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.ReentrantSetterPreservesIncumbent",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.004651300609111786,
+			"dateTime": "2026.12.12-08.05.04",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FED836F0B40 index=39645 serial=3091 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "SplineAdapterAliases",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.SplineAdapterAliases",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.005537301301956177,
+			"dateTime": "2026.12.12-08.05.04",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Base/Actor",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Base/Component",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Actor/Actor",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Actor/Component",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Scene/Actor",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Scene/Component",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Widget/Actor",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Spline adapter: Widget/Component",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "WidgetInputAndOutput",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.WidgetInputAndOutput",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 0.004715699702501297,
+			"dateTime": "2026.12.12-08.05.04",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.04"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "CollectedManagerFinishedReplayIsNoOp",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.CollectedManagerFinishedReplayIsNoOp",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0337212085723877,
+			"dateTime": "2026.12.12-08.05.04",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingAddTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.05"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingKillTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.05"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "After Destroy, before GC: weakValid=0 collectedIdentity=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.05"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingAddTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.05"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingKillTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.05"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "EndPlayDoesNotSynthesizeFinished",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.034423589706421,
+			"dateTime": "2026.12.12-08.05.05",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FinishedCallbackCreatedEventStartsNextTick",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0486985445022583,
+			"dateTime": "2026.12.12-08.05.06",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FormerlyManagedReplayIsNoOp",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.024821400642395,
+			"dateTime": "2026.12.12-08.05.07",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "GenericSameLogicalNamePendingRemoval",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.GenericSameLogicalNamePendingRemoval",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0134596824645996,
+			"dateTime": "2026.12.12-08.05.08",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingKillTweenEvenList count=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingAddTweenEvenList count=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingKillTweenEvenList count=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Generic accepted distinct B: A=00007FEC8377D5C0 weakHash=38754 name=HorizonTweenEvent_2147481258 B=00007FEC837508A0 weakHash=38754 name=HorizonTweenEvent_2147481256",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingAddTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Pending snapshot: PendingKillTweenEvenList count=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.09"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ManagedFinishedCallbackReplayRetained",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0101126432418823,
+			"dateTime": "2026.12.12-08.05.09",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ManagedPreDrainReplayCancelsRemoval",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0127358436584473,
+			"dateTime": "2026.12.12-08.05.10",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "PendingAddFinishedReplayRetained",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0081833600997925,
+			"dateTime": "2026.12.12-08.05.11",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "TypedSameNameFinishedRemovalRejected",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"19C6593A4075A29285893485372BBC8E"
+			],
+			"duration": 1.0095144510269165,
+			"dateTime": "2026.12.12-08.05.12",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Before: A=00007FED836236C0 index=39584 serial=3194 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.13"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "After: returned=0000000000000000 A Start=1 Update=0 Loop=0 nativeFinished=1 dynamicFinished=1; B Start=0 Update=0 Loop=0 Finished=0; Add=1/1 active=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.12-08.05.13"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
 		{
 			"testDisplayName": "CheckAlphaResult",
 			"fullTestPath": "Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult",
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
+				"19C6593A4075A29285893485372BBC8E"
 			],
-			"duration": 1.0280033349990845,
-			"dateTime": "2026.06.17-15.20.04",
+			"duration": 1.072258710861206,
+			"dateTime": "2026.12.12-08.05.13",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -46,546 +1320,14 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
+				"19C6593A4075A29285893485372BBC8E"
 			],
-			"duration": 1.0281004905700684,
-			"dateTime": "2026.06.17-15.20.05",
+			"duration": 1.0166703462600708,
+			"dateTime": "2026.12.12-08.05.14",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": []
-		},
-		{
-			"testDisplayName": "BP_BasicMoveLocal_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_BasicMoveLocal_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 2.2944746017456055,
-			"dateTime": "2026.06.17-15.20.06",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_BasicMoveLocal_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000004, Max Local Difference = 0.000434",
-						"context": "",
-						"artifact": "F16AD5E547140A51E7FF33BE25AF7996"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.09"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "F16AD5E547140A51E7FF33BE25AF7996",
-					"name": "HorizonTweenDemo/BP_BasicMoveLocal_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveLocal_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveLocal_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveLocal_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_BasicMoveWorld_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_BasicMoveWorld_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.6732732057571411,
-			"dateTime": "2026.06.17-15.20.09",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_BasicMoveWorld_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "2781338340AF7DDE66B13AB4E564D218"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.11"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "2781338340AF7DDE66B13AB4E564D218",
-					"name": "HorizonTweenDemo/BP_BasicMoveWorld_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveWorld_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveWorld_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_BasicMoveWorld_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_CustomCurve_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_CustomCurve_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 2.2697677612304688,
-			"dateTime": "2026.06.17-15.20.11",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_CustomCurve_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "FB95D95D4CC6CD62909F7DA852D88445"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.13"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "FB95D95D4CC6CD62909F7DA852D88445",
-					"name": "HorizonTweenDemo/BP_CustomCurve_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_CustomCurve_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_CustomCurve_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_CustomCurve_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_EventCallback_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_EventCallback_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.9712520837783813,
-			"dateTime": "2026.06.17-15.20.13",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_EventCallback_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "F80658F5443D0F23F7D9588A0F40F087"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.15"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "F80658F5443D0F23F7D9588A0F40F087",
-					"name": "HorizonTweenDemo/BP_EventCallback_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_EventCallback_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_EventCallback_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_EventCallback_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.974034309387207,
-			"dateTime": "2026.06.17-15.20.15",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest' was similar!  Global Difference = 0.008324, Max Local Difference = 0.136622",
-						"context": "",
-						"artifact": "9B53F9E444359A1D6428B2A5860AC38C"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.17"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "9B53F9E444359A1D6428B2A5860AC38C",
-					"name": "HorizonTweenDemo/BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveScaleRotationAndColor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MoveWithLerpMode_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MoveWithLerpMode_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.061028242111206,
-			"dateTime": "2026.06.17-15.20.18",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MoveWithLerpMode_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "752920114FF10C8768BF29A2D6CA7AB0"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.19"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "752920114FF10C8768BF29A2D6CA7AB0",
-					"name": "HorizonTweenDemo/BP_MoveWithLerpMode_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithLerpMode_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithLerpMode_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithLerpMode_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 2.1763179302215576,
-			"dateTime": "2026.06.17-15.20.19",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "153D584D4E030175DFC879844D0923B9"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.21"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "153D584D4E030175DFC879844D0923B9",
-					"name": "HorizonTweenDemo/BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithMultiStartEnd_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MoveWithSpline_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MoveWithSpline_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.1191575527191162,
-			"dateTime": "2026.06.17-15.20.21",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MoveWithSpline_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "0FA56709404A5FCEF0857C8CFD73F601"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.22"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "0FA56709404A5FCEF0857C8CFD73F601",
-					"name": "HorizonTweenDemo/BP_MoveWithSpline_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithSpline_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithSpline_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MoveWithSpline_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MultiTweenActor_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MultiTweenActor_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.6238974332809448,
-			"dateTime": "2026.06.17-15.20.22",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MultiTweenActor_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "D63B2C97494B496AFEE6C78D878B3E46"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.24"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "D63B2C97494B496AFEE6C78D878B3E46",
-					"name": "HorizonTweenDemo/BP_MultiTweenActor_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenActor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenActor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenActor_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MultiTweenComponent_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MultiTweenComponent_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.3720533847808838,
-			"dateTime": "2026.06.17-15.20.24",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MultiTweenComponent_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "93D973E04AFEE525DFA19B9A1329098C"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.26"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "93D973E04AFEE525DFA19B9A1329098C",
-					"name": "HorizonTweenDemo/BP_MultiTweenComponent_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_MultiTweenWidget_UIScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_MultiTweenWidget_UIScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 2.7721476554870605,
-			"dateTime": "2026.06.17-15.20.26",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_MultiTweenWidget_UIScreenshotFunctionalTest' was similar!  Global Difference = 0.024195, Max Local Difference = 0.491898",
-						"context": "",
-						"artifact": "9B377048485709553DFDACA383CB843B"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.28"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "9B377048485709553DFDACA383CB843B",
-					"name": "HorizonTweenDemo/BP_MultiTweenWidget_UIScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenWidget_UIScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenWidget_UIScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_MultiTweenWidget_UIScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_TransfromParam_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_TransfromParam_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.8549977540969849,
-			"dateTime": "2026.06.17-15.20.29",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_TransfromParam_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "44D4BB9A48C3DB52257E808CEF873921"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.30"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "44D4BB9A48C3DB52257E808CEF873921",
-					"name": "HorizonTweenDemo/BP_TransfromParam_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_TransfromParam_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_TransfromParam_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_TransfromParam_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_TweenSceneComponent_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_TweenSceneComponent_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 1.4313079118728638,
-			"dateTime": "2026.06.17-15.20.31",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_TweenSceneComponent_ScreenshotFunctionalTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "FF4DD5F74B8FBEFBCBC23286C3188AA6"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.32"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "FF4DD5F74B8FBEFBCBC23286C3188AA6",
-					"name": "HorizonTweenDemo/BP_TweenSceneComponent_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_TweenSceneComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_TweenSceneComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_TweenSceneComponent_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
-		},
-		{
-			"testDisplayName": "BP_TweenWidget_ScreenshotFunctionalTest",
-			"fullTestPath": "Project.Functional Tests.Maps.HorizonTweenDemo.BP_TweenWidget_ScreenshotFunctionalTest",
-			"tags": [],
-			"state": "Success",
-			"deviceInstance": [
-				"5D0F5A7A45EDCF682FCD1B85CD592663"
-			],
-			"duration": 2.3048064708709717,
-			"dateTime": "2026.06.17-15.20.32",
-			"entries": [
-				{
-					"event": {
-						"type": "Info",
-						"message": "Screenshot 'HorizonTweenDemo/BP_TweenWidget_ScreenshotFunctionalTest' was similar!  Global Difference = 0.027717, Max Local Difference = 0.538725",
-						"context": "",
-						"artifact": "213F0E4A4C5580D57C6916BB957CE2D6"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.06.17-15.20.35"
-				}
-			],
-			"warnings": 0,
-			"errors": 0,
-			"artifacts": [
-				{
-					"iD": "213F0E4A4C5580D57C6916BB957CE2D6",
-					"name": "HorizonTweenDemo/BP_TweenWidget_ScreenshotFunctionalTest",
-					"type": "Comparison",
-					"files": {
-						"unapproved": "imageCompare/51494982/HorizonTweenDemo/BP_TweenWidget_ScreenshotFunctionalTest/Windows/D3D12_SM5/Incoming.png",
-						"difference": "imageCompare/51494982/HorizonTweenDemo/BP_TweenWidget_ScreenshotFunctionalTest/Windows/D3D12_SM5/Delta.png",
-						"approved": "imageCompare/51494982/HorizonTweenDemo/BP_TweenWidget_ScreenshotFunctionalTest/Windows/D3D12_SM5/Approved.png"
-					}
-				}
-			]
 		}
 	]
 }

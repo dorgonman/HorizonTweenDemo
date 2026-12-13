@@ -1,0 +1,13 @@
+classes=119
+expected_modules=
+expected_sources=
+line_elements=8912
+lines_covered=1952
+lines_valid=4006
+methods=835
+missing_modules=
+missing_sources=
+packages=3
+path=E:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.444\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\cobertura.xml
+reason=expected-coverage-present
+status=usable

@@ -1,0 +1,8 @@
+{
+  "automationFilter": "Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween",
+  "contractId": "kano-gauntlet-suite-route-v1",
+  "reason": "Jenkins CI must execute every required product automation lane.",
+  "state": "required",
+  "suiteKey": "ci",
+  "timeoutSeconds": 600
+}

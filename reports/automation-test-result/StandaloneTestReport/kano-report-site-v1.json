@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "contractId": "kano-report-site-v1",
   "title": "Win64-Standalone Development Standalone Report",
-  "generatedAt": "2026-06-17T15:33:43Z",
+  "generatedAt": "2026-12-12T08:09:46Z",
   "reportRoot": "StandaloneTestReport",
   "cards": [
     {
@@ -58,17 +58,16 @@
       "id": "native-coverage-html",
       "title": "Native OpenCppCoverage HTML",
       "kind": "native-html",
-      "status": "present",
+      "status": "missing",
       "required": false,
-      "sourcePath": "Coverage/HorizonTweenDemoTest/native-html/index.html",
+      "sourcePath": "Coverage/<TestName>/native-html/index.html",
       "sourceFormat": "html",
       "evidenceRole": "supporting-report",
       "linkPolicy": {
         "relative": true,
-        "targetExists": true,
+        "targetExists": false,
         "publishWhenMissing": false
-      },
-      "href": "Coverage/HorizonTweenDemoTest/native-html/index.html"
+      }
     },
     {
       "id": "raw-gauntlet-report",
@@ -90,17 +89,16 @@
       "id": "screenshots",
       "title": "Screenshot comparison artifacts",
       "kind": "screenshots",
-      "status": "present",
+      "status": "missing",
       "required": false,
       "sourcePath": "Result/imageCompare",
       "sourceFormat": "png",
       "evidenceRole": "visual-diff-evidence",
       "linkPolicy": {
         "relative": true,
-        "targetExists": true,
+        "targetExists": false,
         "publishWhenMissing": false
-      },
-      "href": "Result/imageCompare/"
+      }
     },
     {
       "id": "client-log",
