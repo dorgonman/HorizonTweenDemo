@@ -1,8 +1,99 @@
 // .jenkins/Release/Publish.Jenkinsfile — release publish entrypoint.
 // Consumes upstream artifacts, syncs public GitHub mirror, publishes NuGet,
 // and builds/publishes the public GitHub Pages site.
+// Non-UI consumers must supply an explicit generic release profile; a CNAME
+// override alone fails closed in the shared library (ReleaseProfileResolver).
 @Library('kano-jenkins-unreal-pipeline-library') _
 
 unrealReleaseDeployPipeline(
-  githubPagesCname: 'ue-horizontweenplugin.kanohorizonia.com'
+  releaseProfile: [
+    name: 'generic',
+    projectName: 'HorizonTweenDemo',
+    upstreamJob: 'HorizonPlugin/HorizonTweenDemo/Build/Development',
+    ugsBuildJob: 'HorizonPlugin/HorizonTweenDemo/Build/UGSBuild',
+    defaults: [
+      UPSTREAM_JOB_TYPE: 'Development',
+      MARKETPLACE_UPLOAD_ACTION: 'DRY_RUN',
+      GITHUB_RELEASE_ACTION: 'SKIP',
+      bUseSpecificUpstreamBuild: false,
+      UPSTREAM_BUILD_NUMBER: '',
+      NUGET_FEED_URL: 'https://api.nuget.org/v3/index.json',
+      NUGET_CREDENTIAL_ID: 'NUGET_ORG_API_KEY',
+      bDeployNuGetPackage: true,
+      bPublishGitHubPages: true,
+      bSyncToGitHub: true,
+      bCreateGitHubRelease: false,
+      bGitHubReleaseNotesOnly: true,
+      bStageMarketplacePluginPackage: true,
+      bUploadMarketplacePluginPackage: false,
+      bMarketplacePluginUploadDryRun: true,
+      bConfirmMarketplacePluginUpload: false,
+      MARKETPLACE_PLUGIN_NAME: 'HorizonTweenPlugin',
+      MARKETPLACE_RCLONE_REMOTE: '',
+      MARKETPLACE_RCLONE_BASE_FOLDER: '',
+      MARKETPLACE_RCLONE_NODE_LABEL: '',
+      RELEASE_VERSION: '',
+      RELEASE_TAG: '',
+      EXPECTED_UNREAL_ENGINE_VERSION: '5.9.0',
+      RELEASE_NOTES_FILE: 'docs/releases/5.9.0.md',
+      GITHUB_RELEASE_REPOSITORY: 'dorgonman/HorizonTweenDemo',
+      GITHUB_RELEASE_CREDENTIAL_ID: 'GITHUB_PAGES_TOKEN',
+      bReleaseDraft: true,
+      bReleasePrerelease: false,
+      bForceUpdateReleaseTag: false,
+      bReplaceExistingGitHubRelease: false,
+      PUBLIC_RELEASE_ASSET_SUFFIXES: '.tar,.tar.gz,.tgz,.zip,.nupkg,.msi,.pkg,.dmg',
+      GITHUB_SYNC_REPO_URL: 'https://github.com/dorgonman/HorizonTweenDemo.git',
+      GITHUB_SYNC_CREDENTIAL_ID: 'GITHUB_PAGES_TOKEN',
+      GITHUB_PAGES_REPO_URL: 'https://github.com/dorgonman/HorizonTweenDemo.git',
+      QUARTZ_REPO_URL: 'https://github.com/jackyzha0/quartz.git',
+      QUARTZ_VERSION: 'v4.4.0',
+      GITHUB_PAGES_BRANCH: 'gh-pages',
+      GITHUB_PAGES_CNAME: 'ue-horizontweenplugin.kanohorizonia.com',
+      GITHUB_PAGES_SITE_DIR: '.',
+      GITHUB_PAGES_CREDENTIAL_ID: 'GITHUB_PAGES_TOKEN',
+    ],
+    site: [
+      reportDirName: 'automation-test-result',
+      resultStaticFolder: 'HorizonTweenDemoTest',
+      title: 'HorizonTweenDemo Technical Release',
+      heading: 'HorizonTweenDemo Technical Release',
+      description: 'HorizonTween is an Unreal Engine tween animation plugin for Actors, SceneComponents, and UMG widgets, with Blueprint-first event control and no C++ required.',
+      packageUrl: 'https://www.nuget.org/packages/HorizonTweenDemo/',
+      repoUrl: 'https://github.com/dorgonman/HorizonTweenDemo',
+      engineVersion: '5.9',
+      featuresColumnHeading: 'What this demo validates',
+      packageLinkDescription: 'Public package feed for the demo release.',
+      features: [
+        [
+          area: 'Tween targets',
+          description: 'Tween Actor, SceneComponent, and UMG Widget transforms and colors: MoveFromTo, RotationFromTo, ScaleFromTo, ColorFromTo, and MoveSplinePath.',
+        ],
+        [
+          area: 'Event callbacks',
+          description: 'OnTweenStart, OnTweenUpdate, OnTweenLoop, and OnTweenFinished callbacks powered by Unreal delegates.',
+        ],
+        [
+          area: 'Collision-aware motion',
+          description: 'bSweep, bTeleport, and bCollideAndFinishEvent flags with SweepHitResult available in OnTweenUpdate.',
+        ],
+        [
+          area: 'Easing and play modes',
+          description: 'About 30 lerp modes (Linear, BounceInOut, InterpSinInOut, and more), custom curves, Forward/Reverse/PingPong play modes, and loop control.',
+        ],
+        [
+          area: 'Release automation',
+          description: 'Jenkins publishes docs, tests, coverage, NuGet, GitHub mirror, and GitHub Pages in one release pipeline.',
+        ],
+      ],
+      integrationCode: 'PublicDependencyModuleNames.AddRange(new string[] { "HorizonTween" });',
+      integrationHint: 'Drag HorizonTweenSystem into your level to start creating tween animation; see the README for the full event and callback reference.',
+      reportPublicBaseUrl: 'https://ue-horizontweenplugin.kanohorizonia.com',
+      quartzPageTitle: 'HorizonTweenDemo Release',
+      quartzBaseUrl: 'dorgonman.github.io/HorizonTweenDemo',
+      pagesCommitAuthorName: 'Kano Horizon CI',
+      pagesCommitAuthorEmail: 'ci@horizon-studio.net',
+      pagesCommitMessage: 'docs: publish HorizonTweenDemo release reports',
+    ],
+  ]
 )

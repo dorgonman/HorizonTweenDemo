@@ -1,3 +1,9 @@
+## Get it on Fab
+
+[Horizon Tween Plugin on Fab](https://www.unrealengine.com/marketplace/en-US/horizontween-plugin) — USD 19.99 (price checked 2026-12-13; see the Fab page for current pricing and licensing).
+
+Try before you buy: this demo project plus the free NuGet editor build ([nuget.org/packages/HorizonTweenDemo](https://www.nuget.org/packages/HorizonTweenDemo/)) let you run the packaged demo before purchase. See "How to Run Demo Project before purchase" below.
+
 [Marketplace](https://www.unrealengine.com/marketplace/en-US/horizontween-plugin) 
 
 
