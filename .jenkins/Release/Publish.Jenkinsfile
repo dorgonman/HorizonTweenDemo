@@ -112,6 +112,13 @@ unrealReleaseDeployPipeline(
       changelogUrl: 'https://github.com/dorgonman/HorizonTweenDemo/blob/main/docs/releases/5.9.0.md',
       accent: 'cyan',
       featuresHeading: 'Animation that reads the way you timed it',
+      heroImage: 'assets/horizon-tween-hero.jpg',
+      heroImageAlt: 'Wide view of the Horizon Tween demo gallery entrance with successive motion exhibits in Unreal Engine',
+      screenshots: [
+        [src: 'assets/horizon-tween-feature-local-movement.jpg', alt: 'Local-space tween movement exhibit with trigger prompt and start and end markers', caption: 'Local-space movement with start/end markers in the demo gallery.'],
+        [src: 'assets/horizon-tween-feature-world-movement.jpg', alt: 'Sphere between world-space tween start and end points in the Horizon Tween demo', caption: 'World-space movement between explicit start and end points.'],
+        [src: 'assets/horizon-tween-feature-spline-motion.jpg', alt: 'Chair on the Horizon Tween spline path exhibit with rotation and scale options', caption: 'Spline-path motion with rotation and scale options.'],
+      ],
       pagesCommitAuthorName: 'Kano Horizon CI',
       pagesCommitAuthorEmail: 'ci@horizon-studio.net',
       pagesCommitMessage: 'docs: publish HorizonTweenDemo release reports',
