@@ -32,7 +32,7 @@ Legacy `UE4Editor-*` filenames are not valid UE 5.9 installation evidence.
 ----------------------------------------------  
 <h2 align="center">				
 			HorizonTweenPlugin<br>
-					5.9.0   <br>
+					5.9.1   <br>
 			http://dorgon.horizon-studio.net  <br>
 				dorgonman@hotmail.com  <br>
 </h2>
@@ -47,10 +47,10 @@ The goal of this plugin is to provide on the fly tween animation for UnrealEngin
 Repository metadata currently targets Unreal Engine 5.9:
 
 * `HorizonTweenDemo.uproject`: `EngineAssociation` 5.9
-* `HorizonTweenPlugin.uplugin`: `EngineVersion` and `VersionName` 5.9.0
-* Project version: 5.9.0.387
+* `HorizonTweenPlugin.uplugin`: `EngineVersion` 5.9.0 and `VersionName` 5.9.1
+* Project version: 5.9.1.387
 
-UE 5.9 Visual Studio generation, Win64 Development Editor and Game builds, all 40 CI automation tests, and Development cook, stage, pak, and archive passed on 2026-11-11. The CI run had no warnings, failures, or skipped tests. Historical support for older Unreal Engine versions remains in Version History.
+The 5.9.0 baseline validation (runtime `d880577`) passed Visual Studio generation, Win64 Development Editor and Game builds, all 40 CI automation tests, and Development cook, stage, pak, and archive on 2026-11-11. The CI run had no warnings, failures, or skipped tests. Historical support for older Unreal Engine versions remains in Version History.
 
 Visual Studio generation and Automation builds resolve the active engine from UBT's `EngineDir` or the generated `.csproj.props` before falling back to `UNREAL_ENGINE_ROOT`. Installed engines use prebuilt AutomationTool DLLs automatically. Regenerate Visual Studio project files after changing engines; `.sln`, `.slnx`, and `.props` are local generated outputs.
 
@@ -157,6 +157,14 @@ email: dorgonman@hotmail.com
  Version History
 ----------------------- 
 
+
+*5.9.1
+
+  Update to 5.9.1
+
+  Added retargetable float and widget-translation tween channels with lifecycle IDs, outcome notifications, admission and reentrancy guards (HT-TSK-0011).
+
+  See docs/releases/5.9.1.md for details.
 
 *5.9.0
 
