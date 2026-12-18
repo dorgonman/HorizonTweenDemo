@@ -1,9 +1,9 @@
-line-rate=0.4873
+line-rate=0.5424
 branch-rate=0.0000
-lines-covered=1952
-lines-valid=4006
+lines-covered=2464
+lines-valid=4543
 branches-covered=0
 branches-valid=0
 
-line-coverage-percent=48.73
+line-coverage-percent=54.24
 branch-coverage-percent=0.00

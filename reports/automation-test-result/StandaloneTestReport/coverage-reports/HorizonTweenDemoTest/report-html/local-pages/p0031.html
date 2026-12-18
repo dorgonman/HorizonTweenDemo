@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AHorizonSpline Coverage</title>
+  <title>FHorizonTweenGameThreadLifecycleTest Coverage</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -301,19 +301,19 @@ tbody tr:hover td {
     <header class="hero">
       <div>
         <p class="eyebrow">Kano C++ Test Reports</p>
-        <h1>AHorizonSpline</h1>
-        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Actor/HorizonSpline.h · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+        <h1>FHorizonTweenGameThreadLifecycleTest</h1>
+        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/HorizonTweenGameThreadLifecycleTests.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 0.00%</span></div>
+      <div class="chip-row"><span class="chip">Line: 100.00%</span></div>
     </header>
     
-<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>AHorizonSpline</span></nav>
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>FHorizonTweenGameThreadLifecycleTest</span></nav>
 
 <section class="section">
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonTweenPlugin/Source/HorizonTween</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">0.00%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-good">100.00%</div></div>
     
   </div>
 </section>
@@ -326,97 +326,97 @@ tbody tr:hover td {
   <td>1</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Created by dorgon, All Rights Reserved.</pre></td>
+  <td><pre>#include &quot;Tests/HorizonTweenAutomationCommon.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>2</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Date of intended publication: 2019/08/01</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>3</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// email: dorgonman@hotmail.com</pre></td>
+  <td><pre>#if WITH_DEV_AUTOMATION_TESTS</pre></td>
 </tr><tr class="source-neutral">
   <td>4</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// blog: dorgon.horizon-studio.net</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>5</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;Event/HorizonTweenEvent.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>6</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#pragma once</pre></td>
+  <td><pre>#include &quot;HorizonTweenSubsystem.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>7</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;UObject/StrongObjectPtr.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>8</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;GameFramework/Actor.h&quot;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>9</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;Components/SplineComponent.h&quot;</pre></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
 </tr><tr class="source-neutral">
   <td>10</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;HorizonSpline.generated.h&quot;</pre></td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
 </tr><tr class="source-neutral">
   <td>11</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	FHorizonTweenGameThreadLifecycleTest,</pre></td>
 </tr><tr class="source-neutral">
   <td>12</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>/**</pre></td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle&quot;,</pre></td>
 </tr><tr class="source-neutral">
   <td>13</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre> * </pre></td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
 </tr><tr class="source-neutral">
   <td>14</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre> */</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>#else</pre></td>
+</tr><tr class="source-covered">
   <td>15</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
 </tr><tr class="source-neutral">
   <td>16</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>class AHorizonSpline : public AActor</pre></td>
+  <td><pre>	FHorizonTweenGameThreadLifecycleTest,</pre></td>
 </tr><tr class="source-neutral">
   <td>17</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle&quot;,</pre></td>
+</tr><tr class="source-covered">
   <td>18</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
 </tr><tr class="source-neutral">
   <td>19</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	AHorizonSpline();</pre></td>
+  <td><pre>#endif</pre></td>
 </tr><tr class="source-neutral">
   <td>20</td>
   <td class="blame-cell no-blame"></td>
@@ -426,22 +426,4237 @@ tbody tr:hover td {
   <td>21</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>bool FHorizonTweenGameThreadLifecycleTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-covered">
   <td>22</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = &quot;HorizonPlugin|Tween&quot;)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>23</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TObjectPtr&lt;USplineComponent&gt; SplineComponent = nullptr; </pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	TestTrue(TEXT(&quot;Automation starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-covered">
   <td>24</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>25</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>26</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>27</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>28</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Latent lifecycle work runs on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>29</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>30</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>31</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>32</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>33</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>35</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenSubsystem* Subsystem = World-&gt;GetSubsystem&lt;UHorizonTweenSubsystem&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>37</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;The world owns a HorizonTween subsystem&quot;), Subsystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>38</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>39</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>40</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>41</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>42</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;GameThreadLifecycle_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>44</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			static_cast&lt;uint64&gt;(FPlatformTime::Cycles64())));</pre></td>
+</tr><tr class="source-neutral">
+  <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>46</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>47</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A named tween system is created&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>48</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>49</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>50</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>51</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>52</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The named tween system is reused&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>53</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem == Subsystem-&gt;GetOrCreateTweenSystemWithName(SystemName));</pre></td>
+</tr><tr class="source-neutral">
+  <td>54</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>55</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 AddCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>56</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>57</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bCallbacksStayedOnGameThread = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>59</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>60</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;AddCallbackCount, &amp;bCallbacksStayedOnGameThread](UHorizonTweenEvent*)</pre></td>
+</tr><tr class="source-neutral">
+  <td>61</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>62</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				AddCallbackCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>63</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>64</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>65</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>67</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 1.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>68</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>69</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = TEXT(&quot;GameThreadLifecycleEvent&quot;);</pre></td>
+</tr><tr class="source-neutral">
+  <td>70</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* TweenEvent = TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>71</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A managed tween event is created&quot;), TweenEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>73</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>74</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>75</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>77</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>78</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;StartCallbackCount, &amp;bCallbacksStayedOnGameThread](UHorizonTweenEvent*)</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>80</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				StartCallbackCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>81</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>84</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;FinishedCallbackCount, &amp;bCallbacksStayedOnGameThread](UHorizonTweenEvent*)</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FinishedCallbackCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>87</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>88</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>89</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>90</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;A newly created event is pending&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>91</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(1.0f / 60.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pending event is added once&quot;), AddCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The event starts once&quot;), StartCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>95</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The active map contains the event&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>96</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().Contains(TweenEvent-&gt;GetFName()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>97</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>98</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>99</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Finish reaches the Finished state&quot;), TweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>100</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Finished is broadcast once&quot;), FinishedCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>101</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Pending removal is excluded from the managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>102</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>103</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>104</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pending removal drains from the active map&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>105</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;An idle manager disables ticking&quot;), TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>106</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;All observed callbacks ran on the game thread&quot;), bCallbacksStayedOnGameThread);</pre></td>
+</tr><tr class="source-neutral">
+  <td>107</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>108</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>109</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>110</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>111</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The named test manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>112</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>113</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>114</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>115</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-covered">
+  <td>116</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>117</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>118</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>119</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>120</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenManagedFinishedCallbackReplayTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>121</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>122</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>123</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>124</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>125</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenManagedFinishedCallbackReplayTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>126</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>127</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>128</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>129</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>130</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenManagedFinishedCallbackReplayTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>131</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>132</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;Managed Finished-callback replay starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>133</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>134</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>135</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>136</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>137</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>138</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available for managed Finished-callback replay&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>139</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>140</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>141</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>142</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>143</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>144</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>145</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_FinishedCallbackReplaySystem_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>146</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>147</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>148</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>149</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique manager is created for Finished-callback replay&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>150</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>151</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>152</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>153</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>154</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 AddCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>155</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>156</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>157</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bReplayEmittedSynchronousStart = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>158</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>159</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;AddCallbackCount](UHorizonTweenEvent*) { AddCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>160</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>161</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>162</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 0.25f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>163</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>164</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.DelayInit = 0.25f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>165</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = FName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>166</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_FinishedCallbackReplayEvent_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>167</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>168</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* TweenEvent = TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>169</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A managed event is created for Finished-callback replay&quot;), TweenEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>170</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>171</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>172</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>173</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>174</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>175</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>176</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>177</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;StartCallbackCount](UHorizonTweenEvent*) { StartCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>178</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>179</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;FinishedCallbackCount, &amp;StartCallbackCount, &amp;bReplayEmittedSynchronousStart](</pre></td>
+</tr><tr class="source-neutral">
+  <td>180</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				UHorizonTweenEvent* InTweenEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>181</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>182</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FinishedCallbackCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>183</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				if (FinishedCallbackCount == 1)</pre></td>
+</tr><tr class="source-neutral">
+  <td>184</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				{</pre></td>
+</tr><tr class="source-neutral">
+  <td>185</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					const int32 StartCountBeforePlay = StartCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>186</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					InTweenEvent-&gt;Play();</pre></td>
+</tr><tr class="source-neutral">
+  <td>187</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					bReplayEmittedSynchronousStart |= StartCallbackCount != StartCountBeforePlay;</pre></td>
+</tr><tr class="source-neutral">
+  <td>188</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				}</pre></td>
+</tr><tr class="source-neutral">
+  <td>189</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>190</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>191</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.25f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>192</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (int32 TickIndex = 0; TickIndex &lt; 4 &amp;&amp; FinishedCallbackCount == 0; ++TickIndex)</pre></td>
+</tr><tr class="source-neutral">
+  <td>193</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>194</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Tick(0.5f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>195</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>196</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>197</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The first managed lifecycle is added once&quot;), AddCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>198</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The first managed lifecycle starts once&quot;), StartCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>199</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The first managed lifecycle reaches Finished once&quot;), FinishedCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>200</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>201</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Play inside Finished emits no synchronous Start&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>202</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			bReplayEmittedSynchronousStart);</pre></td>
+</tr><tr class="source-neutral">
+  <td>203</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>204</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Finished-callback replay remains included in the managed count after the tick drains&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>205</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetNumTweenEvent(),</pre></td>
+</tr><tr class="source-neutral">
+  <td>206</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>207</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>208</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Finished-callback replay retains the exact active event identity&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>209</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(TweenEvent-&gt;GetFName()) == TweenEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>210</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>211</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Retained Finished-callback replay does not emit a second Add&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>212</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			AddCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>213</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>214</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>215</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (int32 TickIndex = 0; TickIndex &lt; 6 &amp;&amp; FinishedCallbackCount &lt; 2; ++TickIndex)</pre></td>
+</tr><tr class="source-neutral">
+  <td>216</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>217</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Tick(0.5f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>218</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>219</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>220</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>221</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks start the replayed lifecycle normally&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>222</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>223</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			2);</pre></td>
+</tr><tr class="source-neutral">
+  <td>224</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>225</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks complete the replayed lifecycle normally&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>226</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			FinishedCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>227</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			2);</pre></td>
+</tr><tr class="source-neutral">
+  <td>228</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>229</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Completing the replayed lifecycle still does not emit a second Add&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>230</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			AddCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>231</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>232</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>233</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The manager drains the event after the second lifecycle&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>234</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().Num(),</pre></td>
+</tr><tr class="source-neutral">
+  <td>235</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>236</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>237</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The manager becomes idle after the second lifecycle drains&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>238</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>239</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>240</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>241</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>242</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>243</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The Finished-callback replay manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>244</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>245</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>246</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>247</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>248</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>249</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>250</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>251</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>252</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenManagedPreDrainReplayTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>253</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>254</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>255</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>256</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>257</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenManagedPreDrainReplayTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>258</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>259</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>260</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>261</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>262</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenManagedPreDrainReplayTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>263</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>264</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;Managed pre-drain replay starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>265</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>266</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>267</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>268</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>269</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>270</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available for managed pre-drain replay&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>271</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>272</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>273</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>274</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>275</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>276</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>277</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_PreDrainReplaySystem_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>278</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>279</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>280</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>281</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique manager is created for pre-drain replay&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>282</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>283</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>284</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>285</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>286</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 AddCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>287</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>288</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>289</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>290</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;AddCallbackCount](UHorizonTweenEvent*) { AddCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>291</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>292</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>293</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 1.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>294</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>295</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.DelayInit = 0.25f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>296</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = FName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>297</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_PreDrainReplayEvent_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>298</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>299</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* TweenEvent = TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>300</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A managed event is created for pre-drain replay&quot;), TweenEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>301</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>302</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>303</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>304</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>305</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>306</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>307</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>308</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;StartCallbackCount](UHorizonTweenEvent*) { StartCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>309</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>310</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;FinishedCallbackCount](UHorizonTweenEvent*) { FinishedCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>311</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>312</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.25f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>313</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pre-drain event is added once&quot;), AddCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>314</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pre-drain event starts its first lifecycle&quot;), StartCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>315</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>316</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The pre-drain setup retains the exact active event identity&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>317</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(TweenEvent-&gt;GetFName()) == TweenEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>318</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>319</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>320</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Explicit Finish reaches Finished before manager drain&quot;), TweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>321</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Explicit Finish broadcasts once before manager drain&quot;), FinishedCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>322</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>323</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Pending removal is excluded until pre-drain Play cancels it&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>324</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetNumTweenEvent(),</pre></td>
+</tr><tr class="source-neutral">
+  <td>325</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>326</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>327</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 StartCountBeforePlay = StartCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>328</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;Play();</pre></td>
+</tr><tr class="source-neutral">
+  <td>329</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;Pre-drain Play begins a fresh managed lifecycle&quot;), TweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>330</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>331</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Pre-drain Play emits no synchronous Start&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>332</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>333</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>334</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>335</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Pre-drain Play cancels pending removal in the managed count&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>336</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetNumTweenEvent(),</pre></td>
+</tr><tr class="source-neutral">
+  <td>337</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>338</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>339</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Pre-drain Play preserves the exact active event identity&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>340</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(TweenEvent-&gt;GetFName()) == TweenEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>341</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Pre-drain Play does not emit a second Add&quot;), AddCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>342</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>343</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.1f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>344</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>345</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The first post-Play tick does not drain the retained event&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>346</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(TweenEvent-&gt;GetFName()) == TweenEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>347</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>348</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The retained event remains managed while replay DelayInit is pending&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>349</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetNumTweenEvent(),</pre></td>
+</tr><tr class="source-neutral">
+  <td>350</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>351</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>352</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Replay DelayInit prevents an early Start&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>353</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>354</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>355</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>356</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.15f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>357</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>358</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks start the retained replay normally&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>359</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>360</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			StartCountBeforePlay + 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>361</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.1f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>362</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>363</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks advance the retained replay duration&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>364</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenEvent-&gt;GetCurrentDuration() &gt; 0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>365</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>366</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Retained replay never emits a second Add callback&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>367</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			AddCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>368</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>369</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>370</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>371</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>372</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>373</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>374</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>375</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The pre-drain replay manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>376</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>377</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>378</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>379</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>380</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>381</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>382</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>383</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>384</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenFormerlyManagedReplayNoOpTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>385</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>386</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>387</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>388</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>389</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenFormerlyManagedReplayNoOpTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>390</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>391</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>392</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>393</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>394</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenFormerlyManagedReplayNoOpTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>395</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>396</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;Formerly-managed replay starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>397</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>398</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>399</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>400</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>401</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>402</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available for formerly-managed replay&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>403</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>404</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>405</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>406</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>407</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>408</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>409</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_FormerlyManagedReplaySystem_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>410</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>411</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>412</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>413</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique manager is created for formerly-managed replay&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>414</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>415</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>416</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>417</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>418</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 AddCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>419</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>420</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 UpdateCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>421</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 LoopCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>422</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCallbackCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>423</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>424</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;AddCallbackCount](UHorizonTweenEvent*) { AddCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>425</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>426</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>427</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 1.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>428</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>429</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = FName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>430</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0005_FormerlyManagedReplayEvent_%llu&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>431</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>432</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* TweenEvent = TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>433</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A managed event is created for formerly-managed replay&quot;), TweenEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>434</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>435</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>436</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>437</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>438</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>439</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TStrongObjectPtr&lt;UHorizonTweenEvent&gt; HeldTweenEvent(TweenEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>440</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>441</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>442</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;StartCallbackCount](UHorizonTweenEvent*) { StartCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>443</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenUpdateNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>444</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;UpdateCallbackCount](UHorizonTweenEvent*) { UpdateCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>445</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenLoopNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>446</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;LoopCallbackCount](UHorizonTweenEvent*) { LoopCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>447</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>448</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;FinishedCallbackCount](UHorizonTweenEvent*) { FinishedCallbackCount += 1; });</pre></td>
+</tr><tr class="source-neutral">
+  <td>449</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>450</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(1.0f / 60.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>451</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>452</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>453</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>454</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The held event reached Finished before removal drained&quot;), HeldTweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>455</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The held event broadcast Finished once&quot;), FinishedCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>456</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The held event was added only once&quot;), AddCallbackCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>457</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The removal drain leaves no managed events&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>458</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>459</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;The removal drain removes the held event from active storage&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>460</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().Contains(HeldTweenEvent-&gt;GetFName()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>461</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;The drained manager disables ticking&quot;), TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>462</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>463</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 AddCountBeforePlay = AddCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>464</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 StartCountBeforePlay = StartCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>465</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 UpdateCountBeforePlay = UpdateCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>466</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 LoopCountBeforePlay = LoopCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>467</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const int32 FinishedCountBeforePlay = FinishedCallbackCount;</pre></td>
+</tr><tr class="source-neutral">
+  <td>468</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldTweenEvent-&gt;Play();</pre></td>
+</tr><tr class="source-neutral">
+  <td>469</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>470</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(</pre></td>
+</tr><tr class="source-neutral">
+  <td>471</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Play on a held formerly-managed event is a no-op and remains Finished&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>472</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			HeldTweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>473</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Formerly-managed Play emits no Add callback&quot;), AddCallbackCount, AddCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>474</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Formerly-managed Play emits no Start callback&quot;), StartCallbackCount, StartCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>475</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Formerly-managed Play emits no Update callback&quot;), UpdateCallbackCount, UpdateCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>476</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Formerly-managed Play emits no Loop callback&quot;), LoopCallbackCount, LoopCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>477</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>478</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Formerly-managed Play emits no Finished callback&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>479</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			FinishedCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>480</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			FinishedCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>481</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Formerly-managed Play does not restore managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>482</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>483</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Formerly-managed Play does not re-register the held event&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>484</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().Contains(HeldTweenEvent-&gt;GetFName()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>485</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>486</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Formerly-managed Play does not enable manager ticking&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>487</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>488</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>489</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (int32 TickIndex = 0; TickIndex &lt; 3; ++TickIndex)</pre></td>
+</tr><tr class="source-neutral">
+  <td>490</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>491</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Tick(0.5f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>492</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>493</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>494</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Later manager ticks leave the held event Finished&quot;), HeldTweenEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>495</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Later manager ticks leave the held event absent&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>496</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(</pre></td>
+</tr><tr class="source-neutral">
+  <td>497</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks never re-register the held event&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>498</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().Contains(HeldTweenEvent-&gt;GetFName()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>499</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Later manager ticks emit no Add callback&quot;), AddCallbackCount, AddCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>500</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Later manager ticks emit no Start callback&quot;), StartCallbackCount, StartCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>501</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Later manager ticks emit no Update callback&quot;), UpdateCallbackCount, UpdateCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>502</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Later manager ticks emit no Loop callback&quot;), LoopCallbackCount, LoopCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>503</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(</pre></td>
+</tr><tr class="source-neutral">
+  <td>504</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;Later manager ticks emit no Finished callback&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>505</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			FinishedCallbackCount,</pre></td>
+</tr><tr class="source-neutral">
+  <td>506</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			FinishedCountBeforePlay);</pre></td>
+</tr><tr class="source-neutral">
+  <td>507</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;Later manager ticks keep the idle manager disabled&quot;), TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>508</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>509</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldTweenEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>510</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldTweenEvent-&gt;OnTweenUpdateNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>511</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldTweenEvent-&gt;OnTweenLoopNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>512</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldTweenEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>513</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>514</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The formerly-managed replay manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>515</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>516</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>517</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>518</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>519</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>520</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>521</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>522</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>523</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenFinishedCallbackCreatedEventStartsNextTickTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>524</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>525</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>526</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>527</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>528</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenFinishedCallbackCreatedEventStartsNextTickTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>529</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>530</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>531</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>532</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>533</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenFinishedCallbackCreatedEventStartsNextTickTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>534</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>535</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;Finished callback creation starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>536</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>537</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>538</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>539</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>540</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>541</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>542</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>543</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>544</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>545</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>546</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>547</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(TEXT(&quot;FinishedCallbackSystem_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>548</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>549</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>550</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique tween system is created&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>551</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>552</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>553</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>554</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>555</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters ParentParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>556</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ParentParameters.Duration = 1.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>557</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ParentParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>558</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ParentParameters.TweenEventName = FName(*FString::Printf(TEXT(&quot;FinishedParent_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>559</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* ParentEvent = TweenSystem-&gt;CreateTweenEventWithParameter(ParentParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>560</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A parent event is created&quot;), ParentEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>561</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>562</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>563</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>564</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>565</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>566</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters ChildParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>567</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ChildParameters.Duration = 1.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>568</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ChildParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>569</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ChildParameters.TweenEventName = FName(*FString::Printf(TEXT(&quot;FinishedChild_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>570</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* ChildEvent = nullptr;</pre></td>
+</tr><tr class="source-neutral">
+  <td>571</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 ParentAddCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>572</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 ChildAddCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>573</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 ParentFinishedCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>574</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 ChildStartCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>575</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bCallbacksStayedOnGameThread = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>576</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>577</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* AddedEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>578</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>579</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>580</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				ParentAddCount += AddedEvent == ParentEvent ? 1 : 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>581</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				ChildAddCount += AddedEvent == ChildEvent ? 1 : 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>582</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>583</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ParentEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>584</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* FinishedEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>585</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>586</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>587</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				if (FinishedEvent == ParentEvent &amp;&amp; ++ParentFinishedCount == 1)</pre></td>
+</tr><tr class="source-neutral">
+  <td>588</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				{</pre></td>
+</tr><tr class="source-neutral">
+  <td>589</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					ChildEvent = TweenSystem-&gt;CreateTweenEventWithParameter(ChildParameters);</pre></td>
+</tr><tr class="source-neutral">
+  <td>590</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					if (ChildEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>591</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					{</pre></td>
+</tr><tr class="source-neutral">
+  <td>592</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>						ChildEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>593</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>							[&amp;](UHorizonTweenEvent* StartedEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>594</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>							{</pre></td>
+</tr><tr class="source-neutral">
+  <td>595</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>								bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>596</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>								ChildStartCount += StartedEvent == ChildEvent ? 1 : 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>597</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>							});</pre></td>
+</tr><tr class="source-neutral">
+  <td>598</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>					}</pre></td>
+</tr><tr class="source-neutral">
+  <td>599</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				}</pre></td>
+</tr><tr class="source-neutral">
+  <td>600</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>601</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>602</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>603</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Parent is added once&quot;), ParentAddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>604</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(2.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>605</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Overshoot tick does not finish parent&quot;), ParentFinishedCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>606</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>607</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Parent Finished fires once&quot;), ParentFinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>608</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;Parent Finished creates a child&quot;), ChildEvent))</pre></td>
+</tr><tr class="source-neutral">
+  <td>609</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>610</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			ParentEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>611</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>612</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>613</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>614</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>615</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>616</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Child is pending during parent completion&quot;), ChildAddCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>617</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Child does not start during parent completion&quot;), ChildStartCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>618</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Parent is removed during the completion tick&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>619</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Pending child remains managed&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>620</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>621</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Child is added once on the next tick&quot;), ChildAddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>622</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Child starts once on the next tick&quot;), ChildStartCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>623</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The exact child is active&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>624</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(ChildEvent-&gt;GetFName()) == ChildEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>625</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Parent is not re-added&quot;), ParentAddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>626</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Parent Finished remains once&quot;), ParentFinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>627</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>628</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ChildEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>629</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ChildEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>630</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>631</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ParentEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>632</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>633</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Cleanup drains the child&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>634</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Cleanup empties the active map&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>635</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;Cleanup disables idle manager ticking&quot;), TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>636</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Callbacks stay on the game thread&quot;), bCallbacksStayedOnGameThread);</pre></td>
+</tr><tr class="source-neutral">
+  <td>637</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The test manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>638</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>639</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>640</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>641</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>642</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>643</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>644</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>645</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>646</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenEndPlayDoesNotSynthesizeFinishedTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>647</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>648</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>649</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>650</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>651</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenEndPlayDoesNotSynthesizeFinishedTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>652</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>653</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>654</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>655</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>656</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenEndPlayDoesNotSynthesizeFinishedTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>657</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>658</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;EndPlay automation starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>659</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>660</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>661</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>662</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>663</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>664</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>665</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>666</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>667</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>668</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>669</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>670</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(TEXT(&quot;EndPlaySystem_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>671</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>672</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>673</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique tween system is created&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>674</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>675</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>676</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>677</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>678</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>679</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 60.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>680</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>681</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = FName(*FString::Printf(TEXT(&quot;EndPlayEvent_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>682</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TStrongObjectPtr&lt;UHorizonTweenEvent&gt; HeldEvent(</pre></td>
+</tr><tr class="source-neutral">
+  <td>683</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters));</pre></td>
+</tr><tr class="source-neutral">
+  <td>684</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A finite event is created&quot;), HeldEvent.Get()))</pre></td>
+</tr><tr class="source-neutral">
+  <td>685</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>686</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>687</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>688</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>689</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>690</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>691</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>692</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bCallbacksStayedOnGameThread = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>693</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>694</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* StartedEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>695</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>696</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>697</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				StartCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>698</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				TestTrue(TEXT(&quot;Start preserves held event identity&quot;), StartedEvent == HeldEvent.Get());</pre></td>
+</tr><tr class="source-neutral">
+  <td>699</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>700</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>701</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* FinishedEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>702</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>703</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>704</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FinishedCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>705</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				TestTrue(TEXT(&quot;Finished preserves held event identity&quot;), FinishedEvent == HeldEvent.Get());</pre></td>
+</tr><tr class="source-neutral">
+  <td>706</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>707</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>708</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>709</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Active event starts once&quot;), StartCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>710</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Active event has no Finished callback&quot;), FinishedCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>711</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;Active event remains unfinished&quot;), HeldEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>712</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Active event is managed&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>713</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The exact held event is active&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>714</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(HeldEvent-&gt;GetFName()) == HeldEvent.Get());</pre></td>
+</tr><tr class="source-neutral">
+  <td>715</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>716</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Destroying the manager succeeds&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>717</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;EndPlay clears the active map&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>718</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;EndPlay clears the managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>719</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;EndPlay leaves the held event unfinished&quot;), HeldEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>720</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;EndPlay does not synthesize Finished&quot;), FinishedCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>721</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;EndPlay does not restart the event&quot;), StartCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>722</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Callbacks stay on the game thread&quot;), bCallbacksStayedOnGameThread);</pre></td>
+</tr><tr class="source-neutral">
+  <td>723</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>724</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>725</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		HeldEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>726</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>727</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>728</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>729</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>730</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>731</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>732</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>733</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>734</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenPendingAddFinishedReplayRetainedTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>735</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>736</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>737</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>738</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>739</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenPendingAddFinishedReplayRetainedTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>740</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained&quot;,</pre></td>
+</tr><tr class="source-neutral">
+  <td>741</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>742</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>743</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>744</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool FHorizonTweenPendingAddFinishedReplayRetainedTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>745</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>746</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TestTrue(TEXT(&quot;Pending-add replay starts on the game thread&quot;), IsInGameThread());</pre></td>
+</tr><tr class="source-neutral">
+  <td>747</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitTest();</pre></td>
+</tr><tr class="source-neutral">
+  <td>748</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>749</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this]</pre></td>
+</tr><tr class="source-neutral">
+  <td>750</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>751</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UWorld* World = GetAnyGameWorld();</pre></td>
+</tr><tr class="source-neutral">
+  <td>752</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A game world is available for pending-add replay&quot;), World))</pre></td>
+</tr><tr class="source-neutral">
+  <td>753</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>754</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>755</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>756</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>757</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const uint64 TestId = static_cast&lt;uint64&gt;(FPlatformTime::Cycles64());</pre></td>
+</tr><tr class="source-neutral">
+  <td>758</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const FName SystemName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>759</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0006_PendingAddReplaySystem_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>760</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		AHorizonTweenSystem* TweenSystem =</pre></td>
+</tr><tr class="source-neutral">
+  <td>761</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenSystemLibrary::GetTweenSystemWithName(World, SystemName);</pre></td>
+</tr><tr class="source-neutral">
+  <td>762</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A unique manager is created for pending-add replay&quot;), TweenSystem))</pre></td>
+</tr><tr class="source-neutral">
+  <td>763</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>764</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>765</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>766</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>767</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 AddCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>768</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 StartCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>769</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 FinishedCount = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>770</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* AddedEvent = nullptr;</pre></td>
+</tr><tr class="source-neutral">
+  <td>771</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bCallbacksStayedOnGameThread = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>772</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bool bCallbackPointersMatch = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>773</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>774</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* InEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>775</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>776</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				AddCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>777</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				AddedEvent = InEvent;</pre></td>
+</tr><tr class="source-neutral">
+  <td>778</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>779</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>780</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>781</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		FHorizonTweenEventParameters EventParameters;</pre></td>
+</tr><tr class="source-neutral">
+  <td>782</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.Duration = 0.25f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>783</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.NumOfLoop = 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>784</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.DelayInit = 0.25f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>785</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		EventParameters.TweenEventName = FName(*FString::Printf(</pre></td>
+</tr><tr class="source-neutral">
+  <td>786</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TEXT(&quot;HT_TSK_0006_PendingAddReplayEvent_%llu&quot;), TestId));</pre></td>
+</tr><tr class="source-neutral">
+  <td>787</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TStrongObjectPtr&lt;UHorizonTweenEvent&gt; PendingEvent(</pre></td>
+</tr><tr class="source-neutral">
+  <td>788</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;CreateTweenEventWithParameter(EventParameters));</pre></td>
+</tr><tr class="source-neutral">
+  <td>789</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TestNotNull(TEXT(&quot;A finite pending event is created&quot;), PendingEvent.Get()))</pre></td>
+</tr><tr class="source-neutral">
+  <td>790</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>791</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>792</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;Destroy();</pre></td>
+</tr><tr class="source-neutral">
+  <td>793</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>794</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>795</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>796</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UHorizonTweenEvent* const ReplayEvent = PendingEvent.Get();</pre></td>
+</tr><tr class="source-neutral">
+  <td>797</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;OnTweenStartNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>798</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* InEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>799</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>800</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				StartCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>801</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbackPointersMatch &amp;= InEvent == ReplayEvent;</pre></td>
+</tr><tr class="source-neutral">
+  <td>802</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>803</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>804</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;OnTweenFinishedNative.AddLambda(</pre></td>
+</tr><tr class="source-neutral">
+  <td>805</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			[&amp;](UHorizonTweenEvent* InEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>806</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>807</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FinishedCount += 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>808</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbackPointersMatch &amp;= InEvent == ReplayEvent;</pre></td>
+</tr><tr class="source-neutral">
+  <td>809</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bCallbacksStayedOnGameThread &amp;= IsInGameThread();</pre></td>
+</tr><tr class="source-neutral">
+  <td>810</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			});</pre></td>
+</tr><tr class="source-neutral">
+  <td>811</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>812</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Before the first tick the event is pending-only&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>813</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pending event is managed&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>814</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Creation emits no synchronous Add&quot;), AddCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>815</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pending event has not started&quot;), StartCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>816</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;Finish(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>817</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Pending-only Finish reaches Finished&quot;), PendingEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>818</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Pending-only Finish broadcasts once&quot;), FinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>819</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Pending removal excludes the event from the managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>820</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>821</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;Play();</pre></td>
+</tr><tr class="source-neutral">
+  <td>822</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Play retains the same pending event pointer&quot;), PendingEvent.Get() == ReplayEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>823</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;Pending-only Play starts a fresh lifecycle&quot;), PendingEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>824</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play cancels pending removal and restores the managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>825</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play keeps the event outside the active map&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>826</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play emits no synchronous Add&quot;), AddCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>827</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play emits no synchronous Start&quot;), StartCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>828</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play emits no extra Finished&quot;), FinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>829</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play resets replay duration&quot;), PendingEvent-&gt;GetCurrentDuration(), 0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>830</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Play resets replay loop count&quot;), PendingEvent-&gt;GetCurrentNumOfLoop(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>831</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>832</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.125f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>833</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The pending event is promoted and added once&quot;), AddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>834</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Add receives the same replay event&quot;), AddedEvent == ReplayEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>835</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Promotion retains the exact active pointer&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>836</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TweenSystem-&gt;GetTweenEventMap().FindRef(ReplayEvent-&gt;GetFName()) == ReplayEvent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>837</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Promotion preserves the restored managed count&quot;), TweenSystem-&gt;GetNumTweenEvent(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>838</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Replay DelayInit prevents early Start&quot;), StartCount, 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>839</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Promotion emits no extra Finished&quot;), FinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>840</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.125f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>841</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Replay starts after DelayInit&quot;), StartCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>842</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Replay never emits a second Add&quot;), AddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>843</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Start emits no extra Finished&quot;), FinishedCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>844</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(2.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>845</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;Tick(0.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>846</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The replay naturally finishes&quot;), PendingEvent-&gt;IsFinished());</pre></td>
+</tr><tr class="source-neutral">
+  <td>847</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;The finite replay completes one loop&quot;), PendingEvent-&gt;GetCurrentNumOfLoop(), 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>848</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Manual Finish and replay completion each broadcast once&quot;), FinishedCount, 2);</pre></td>
+</tr><tr class="source-neutral">
+  <td>849</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Replay completes with one Add&quot;), AddCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>850</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Replay completes with one Start&quot;), StartCount, 1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>851</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Completion drains the active map&quot;), TweenSystem-&gt;GetTweenEventMap().Num(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>852</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestEqual(TEXT(&quot;Completion drains all managed storage&quot;), TweenSystem-&gt;GetNumTweenEvent(), 0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>853</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestFalse(TEXT(&quot;The drained manager disables idle ticking&quot;), TweenSystem-&gt;IsActorTickEnabled());</pre></td>
+</tr><tr class="source-neutral">
+  <td>854</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Event callbacks preserve the replay pointer&quot;), bCallbackPointersMatch);</pre></td>
+</tr><tr class="source-neutral">
+  <td>855</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;Callbacks stay on the game thread&quot;), bCallbacksStayedOnGameThread);</pre></td>
+</tr><tr class="source-neutral">
+  <td>856</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>857</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;OnTweenStartNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>858</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		PendingEvent-&gt;OnTweenFinishedNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>859</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystem-&gt;OnAddTweenEventNative.Clear();</pre></td>
+</tr><tr class="source-neutral">
+  <td>860</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TestTrue(TEXT(&quot;The pending-add replay manager is destroyed&quot;), TweenSystem-&gt;Destroy());</pre></td>
+</tr><tr class="source-neutral">
+  <td>861</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>862</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}));</pre></td>
+</tr><tr class="source-neutral">
+  <td>863</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>864</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>865</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>866</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>867</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif // WITH_DEV_AUTOMATION_TESTS</pre></td>
 </tr></tbody>
   </table>
 </section>
@@ -449,8 +4664,8 @@ tbody tr:hover td {
 <section class="section">
   <h2>Source lookup</h2>
   <p>Status: <strong>embedded</strong></p>
-  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Public\Actor\HorizonSpline.h</code></p>
-  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Public\Actor\HorizonSpline.h</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Public\Actor\HorizonSpline.h</code></li></ul></details>
+  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Tests\HorizonTweenGameThreadLifecycleTests.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Tests\HorizonTweenGameThreadLifecycleTests.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\Tests\HorizonTweenGameThreadLifecycleTests.cpp</code></li></ul></details>
 </section>
 <p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Back to module</a></p>
 

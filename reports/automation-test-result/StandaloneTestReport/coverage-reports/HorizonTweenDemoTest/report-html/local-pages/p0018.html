@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title> Coverage</title>
+  <title>UHorizonTweenFunctionLibrary Coverage</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -301,19 +301,19 @@ tbody tr:hover td {
     <header class="hero">
       <div>
         <p class="eyebrow">Kano C++ Test Reports</p>
-        <h1> Coverage</h1>
-        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/HorizonTweenModule.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+        <h1>UHorizonTweenFunctionLibrary</h1>
+        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/FunctionLibrary/HorizonTweenFunctionLibrary.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 100.00%</span></div>
+      <div class="chip-row"><span class="chip">Line: 34.55%</span></div>
     </header>
     
-<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span></span></nav>
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>UHorizonTweenFunctionLibrary</span></nav>
 
 <section class="section">
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonTweenPlugin/Source/HorizonTween</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-good">100.00%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">34.55%</div></div>
     
   </div>
 </section>
@@ -351,7 +351,7 @@ tbody tr:hover td {
   <td>6</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;HorizonTweenModule.h&quot;</pre></td>
+  <td><pre>#include &quot;FunctionLibrary/HorizonTweenFunctionLibrary.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>7</td>
   <td class="blame-cell no-blame"></td>
@@ -361,7 +361,7 @@ tbody tr:hover td {
   <td>8</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;Event/HorizonTweenEvent.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>9</td>
   <td class="blame-cell no-blame"></td>
@@ -371,57 +371,57 @@ tbody tr:hover td {
   <td>10</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>class FHorizonTweenModule : public IHorizonTweenModule</pre></td>
+  <td><pre>#include UE_INLINE_GENERATED_CPP_BY_NAME(HorizonTweenFunctionLibrary)</pre></td>
 </tr><tr class="source-neutral">
   <td>11</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>12</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
+  <td><pre>FVector UHorizonTweenFunctionLibrary::VLerp(EHorizonTweenLerpMode::Type InLerpType,</pre></td>
 </tr><tr class="source-neutral">
   <td>13</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	/** IModuleInterface implementation */</pre></td>
+  <td><pre>	const FVector&amp; InStart,</pre></td>
 </tr><tr class="source-neutral">
   <td>14</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void StartupModule() override;</pre></td>
+  <td><pre>	const FVector&amp; InEnd, </pre></td>
 </tr><tr class="source-neutral">
   <td>15</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void ShutdownModule() override;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	float InAlpha, TArray&lt;float&gt; InExtraParameterList)</pre></td>
+</tr><tr class="source-uncovered">
   <td>16</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>17</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	FVector result = UHorizonTweenFunctionLibrary::Lerp&lt;FVector&gt;(InLerpType, </pre></td>
 </tr><tr class="source-neutral">
   <td>18</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>						InStart, InEnd, InAlpha, InExtraParameterList);</pre></td>
+</tr><tr class="source-uncovered">
   <td>19</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void FHorizonTweenModule::StartupModule()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-uncovered">
   <td>20</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>21</td>
   <td class="blame-cell no-blame"></td>
@@ -431,52 +431,52 @@ tbody tr:hover td {
   <td>22</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>FVector2D UHorizonTweenFunctionLibrary::V2DLerp(EHorizonTweenLerpMode::Type InLerpType,</pre></td>
 </tr><tr class="source-neutral">
   <td>23</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	const FVector2D&amp; InStart,</pre></td>
 </tr><tr class="source-neutral">
   <td>24</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void FHorizonTweenModule::ShutdownModule()</pre></td>
+  <td><pre>	const FVector2D&amp; InEnd, </pre></td>
 </tr><tr class="source-neutral">
   <td>25</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	float InAlpha, TArray&lt;float&gt; InExtraParameterList)</pre></td>
+</tr><tr class="source-uncovered">
   <td>26</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	// This function may be called during shutdown to clean up your module.  For modules that support dynamic reloading,</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>27</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	// we call this function before unloading the module.</pre></td>
+  <td><pre>	FVector2D result = UHorizonTweenFunctionLibrary::Lerp&lt;FVector2D&gt;(InLerpType, </pre></td>
 </tr><tr class="source-neutral">
   <td>28</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>								InStart, InEnd, InAlpha, InExtraParameterList);</pre></td>
+</tr><tr class="source-uncovered">
   <td>29</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>30</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>30</td>
+  <td>31</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>31</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>DEFINE_LOG_CATEGORY(LogHorizonTween);</pre></td>
 </tr><tr class="source-neutral">
   <td>32</td>
   <td class="blame-cell no-blame"></td>
@@ -486,22 +486,1742 @@ tbody tr:hover td {
   <td>33</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>FRotator UHorizonTweenFunctionLibrary::RLerp(EHorizonTweenLerpMode::Type InLerpType,</pre></td>
+</tr><tr class="source-neutral">
   <td>34</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>IMPLEMENT_MODULE(FHorizonTweenModule, HorizonTween)</pre></td>
+  <td><pre>	const FRotator&amp; InStart,</pre></td>
 </tr><tr class="source-neutral">
   <td>35</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	const FRotator&amp; InEnd,</pre></td>
 </tr><tr class="source-neutral">
   <td>36</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
+  <td><pre>	float InAlpha, TArray&lt;float&gt; InExtraParameterList)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>37</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>38</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FRotator result = UHorizonTweenFunctionLibrary::Lerp&lt;FRotator&gt;(InLerpType, </pre></td>
+</tr><tr class="source-neutral">
+  <td>39</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>								InStart, InEnd, InAlpha, InExtraParameterList);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>40</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>41</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>42</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>44</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>46</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>FLinearColor UHorizonTweenFunctionLibrary::LinearColorLerp(EHorizonTweenLerpMode::Type InLerpType,</pre></td>
+</tr><tr class="source-neutral">
+  <td>47</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FLinearColor&amp; InStart,</pre></td>
+</tr><tr class="source-neutral">
+  <td>48</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FLinearColor&amp; InEnd,</pre></td>
+</tr><tr class="source-neutral">
+  <td>49</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	float InAlpha, TArray&lt;float&gt; InExtraParameterList)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>50</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>51</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FLinearColor result = UHorizonTweenFunctionLibrary::Lerp&lt;FLinearColor&gt;(InLerpType, </pre></td>
+</tr><tr class="source-neutral">
+  <td>52</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>								InStart, InEnd, InAlpha, InExtraParameterList);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>53</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>54</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>55</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>56</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>57</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>float UHorizonTweenFunctionLibrary::FloatLerp(EHorizonTweenLerpMode::Type InLerpType,</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const float InStart,</pre></td>
+</tr><tr class="source-neutral">
+  <td>59</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const float InEnd,</pre></td>
+</tr><tr class="source-neutral">
+  <td>60</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	float InAlpha, TArray&lt;float&gt; InExtraParameterList)</pre></td>
+</tr><tr class="source-covered">
+  <td>61</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>62</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	float result = UHorizonTweenFunctionLibrary::Lerp&lt;float&gt;(InLerpType, </pre></td>
+</tr><tr class="source-neutral">
+  <td>63</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>							InStart, InEnd, InAlpha, InExtraParameterList);</pre></td>
+</tr><tr class="source-covered">
+  <td>64</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-covered">
+  <td>65</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>67</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>68</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>69</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>70</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>71</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>73</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>74</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>75</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>//=============================Spline===================================</pre></td>
+</tr><tr class="source-neutral">
+  <td>77</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenActorSplineComponentByActor(</pre></td>
+</tr><tr class="source-neutral">
+  <td>78</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FHorizonTweenEventActorMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	AActor* InActor)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>80</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>81</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByActor&lt;FHorizonTweenEventActorMoveSplinePathParameters&gt;(InParamImpl, InActor);</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>84</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenActorSplineComponentByComponent(</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UPARAM(ref) FHorizonTweenEventActorMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	USplineComponent* InSplineComponent)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>87</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>88</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByComponent&lt;FHorizonTweenEventActorMoveSplinePathParameters&gt;(InParamImpl, InSplineComponent);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>89</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>90</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>91</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenSceneComponentSplineComponentByActor(</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UPARAM(ref) FHorizonTweenEventSceneComponentMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	AActor* InActor)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>95</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>96</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByActor&lt;FHorizonTweenEventSceneComponentMoveSplinePathParameters&gt;(InParamImpl, InActor);</pre></td>
+</tr><tr class="source-neutral">
+  <td>97</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>98</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>99</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>100</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenSceneComponentSplineComponentByComponent(</pre></td>
+</tr><tr class="source-neutral">
+  <td>101</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UPARAM(ref) FHorizonTweenEventSceneComponentMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>102</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	USplineComponent* InSplineComponent)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>103</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>104</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByComponent&lt;FHorizonTweenEventSceneComponentMoveSplinePathParameters&gt;(InParamImpl, InSplineComponent);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>105</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>106</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>107</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>108</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>109</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>110</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenWidgetSplineComponentByActor(</pre></td>
+</tr><tr class="source-neutral">
+  <td>111</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UPARAM(ref) FHorizonTweenEventWidgetMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>112</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	AActor* InActor)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>113</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>114</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByActor&lt;FHorizonTweenEventWidgetMoveSplinePathParameters&gt;(InParamImpl, InActor);</pre></td>
+</tr><tr class="source-neutral">
+  <td>115</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>116</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>117</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>118</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::SetTweenWidgetSplineComponentByComponent(</pre></td>
+</tr><tr class="source-neutral">
+  <td>119</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UPARAM(ref) FHorizonTweenEventWidgetMoveSplinePathParameters&amp; InParamImpl,</pre></td>
+</tr><tr class="source-neutral">
+  <td>120</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	USplineComponent* InSplineComponent)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>121</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>122</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return SetTweenSplineComponentByComponent&lt;FHorizonTweenEventWidgetMoveSplinePathParameters&gt;(InParamImpl, InSplineComponent);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>123</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>124</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>125</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>126</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>127</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>128</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>129</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>//===========================Constrains============================</pre></td>
+</tr><tr class="source-neutral">
+  <td>130</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenFunctionLibrary::ConstrainsVector(EHorizonTweenVectorConstraints::Type eType,</pre></td>
+</tr><tr class="source-neutral">
+  <td>131</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FVector&amp; originVec, FVector&amp; replacedVec)</pre></td>
+</tr><tr class="source-covered">
+  <td>132</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>133</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	switch (eType) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>134</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::None:</pre></td>
+</tr><tr class="source-neutral">
+  <td>135</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>136</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::XOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>137</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>138</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.X = originVec.X;</pre></td>
+</tr><tr class="source-neutral">
+  <td>139</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>140</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>141</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::YOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>142</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>143</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Y = originVec.Y;</pre></td>
+</tr><tr class="source-neutral">
+  <td>144</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>145</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>146</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::ZOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>147</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>148</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Z = originVec.Z;</pre></td>
+</tr><tr class="source-neutral">
+  <td>149</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>150</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>151</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::XYPlane:</pre></td>
+</tr><tr class="source-neutral">
+  <td>152</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>153</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.X = originVec.X;</pre></td>
+</tr><tr class="source-neutral">
+  <td>154</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Y = originVec.Y;</pre></td>
+</tr><tr class="source-neutral">
+  <td>155</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>156</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>157</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::YZPlane:</pre></td>
+</tr><tr class="source-neutral">
+  <td>158</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>159</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Y = originVec.Y;</pre></td>
+</tr><tr class="source-neutral">
+  <td>160</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Z = originVec.Z;</pre></td>
+</tr><tr class="source-neutral">
+  <td>161</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>162</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>163</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVectorConstraints::XZPlane:</pre></td>
+</tr><tr class="source-neutral">
+  <td>164</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>165</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.X = originVec.X;</pre></td>
+</tr><tr class="source-neutral">
+  <td>166</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Z = originVec.Z;</pre></td>
+</tr><tr class="source-neutral">
+  <td>167</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>168</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>169</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>170</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>171</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>172</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>173</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenFunctionLibrary::ConstrainsVector2D(EHorizonTweenVector2DConstraints::Type eType,</pre></td>
+</tr><tr class="source-neutral">
+  <td>174</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FVector2D&amp; originVec, FVector2D&amp; replacedVec)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>175</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>176</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	switch (eType) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>177</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVector2DConstraints::None:</pre></td>
+</tr><tr class="source-neutral">
+  <td>178</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>179</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVector2DConstraints::XOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>180</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>181</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.X = originVec.X;</pre></td>
+</tr><tr class="source-neutral">
+  <td>182</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>183</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>184</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenVector2DConstraints::YOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>185</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>186</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedVec.Y = originVec.Y;</pre></td>
+</tr><tr class="source-neutral">
+  <td>187</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>188</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>189</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
+  <td>190</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>191</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>192</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>193</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>194</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenFunctionLibrary::ConstrainsRotator(EHorizonTweenRotatorConstraints::Type eType,</pre></td>
+</tr><tr class="source-neutral">
+  <td>195</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FRotator&amp; originRotator, FRotator&amp; replacedRotator)</pre></td>
+</tr><tr class="source-covered">
+  <td>196</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>197</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	switch (eType) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>198</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::None:</pre></td>
+</tr><tr class="source-neutral">
+  <td>199</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>200</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::RollOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>201</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>202</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Roll = originRotator.Roll;</pre></td>
+</tr><tr class="source-neutral">
+  <td>203</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>204</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>205</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::PitchOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>206</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>207</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Pitch = originRotator.Pitch;</pre></td>
+</tr><tr class="source-neutral">
+  <td>208</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>209</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>210</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::YawOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>211</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>212</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Yaw = originRotator.Yaw;</pre></td>
+</tr><tr class="source-neutral">
+  <td>213</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>214</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>215</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>216</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::RollAndPitchOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>217</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>218</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Roll = originRotator.Roll;</pre></td>
+</tr><tr class="source-neutral">
+  <td>219</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Pitch = originRotator.Pitch;</pre></td>
+</tr><tr class="source-neutral">
+  <td>220</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>221</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>222</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>223</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::PitchAndYawOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>224</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>225</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Pitch = originRotator.Pitch;</pre></td>
+</tr><tr class="source-neutral">
+  <td>226</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Yaw = originRotator.Yaw;</pre></td>
+</tr><tr class="source-neutral">
+  <td>227</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>228</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>229</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTweenRotatorConstraints::RollAndYawOnly:</pre></td>
+</tr><tr class="source-neutral">
+  <td>230</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>231</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Roll = originRotator.Roll;</pre></td>
+</tr><tr class="source-neutral">
+  <td>232</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		replacedRotator.Yaw = originRotator.Yaw;</pre></td>
+</tr><tr class="source-neutral">
+  <td>233</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>234</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>235</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>236</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>237</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>238</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>239</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>240</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>241</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>242</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>243</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>244</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>USceneComponent* UHorizonTweenFunctionLibrary::GetChildComponentByName(USceneComponent* pParent, FName name, bool bIncludeAllDescendants) </pre></td>
+</tr><tr class="source-uncovered">
+  <td>245</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>246</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	USceneComponent* pResult = nullptr;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>247</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (pParent) {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>248</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TArray&lt;USceneComponent*&gt; outArray;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>249</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		pParent-&gt;GetChildrenComponents(bIncludeAllDescendants, outArray);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>250</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (auto&amp; it : outArray) {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>251</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			if (name == it-&gt;GetFName()) {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>252</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				pResult = it;</pre></td>
+</tr><tr class="source-neutral">
+  <td>253</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>254</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>255</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>256</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>257</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>258</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>259</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>260</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return pResult;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>261</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>262</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>263</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>264</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>265</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenFunctionLibrary::ProcessCollision(UHorizonTweenEvent* pTweenEvent, const FHorizonTweenEventTransformParam&amp; transformParam) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>266</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	bool bResult = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>267</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>268</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>269</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (transformParam.SweepHitResult.bBlockingHit) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>270</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bResult = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>271</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>272</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>273</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (transformParam.bCollideAndFinishEvent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>274</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>275</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (bResult) {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>276</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			pTweenEvent-&gt;Finish(transformParam.bCollideAndFinishEventTweenToEnd);</pre></td>
+</tr><tr class="source-neutral">
+  <td>277</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>278</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>279</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	else {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>280</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!transformParam.bTeleport) {</pre></td>
+</tr><tr class="source-neutral">
+  <td>281</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			//only handle this if it is playing</pre></td>
+</tr><tr class="source-neutral">
+  <td>282</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>283</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			if (bResult) {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>284</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				pTweenEvent-&gt;SetFreeze(true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>285</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>286</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			else {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>287</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				pTweenEvent-&gt;SetFreeze(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>288</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>289</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>290</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>291</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>292</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>293</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>294</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>295</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return bResult;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>296</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>297</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>298</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>299</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>FLinearColor UHorizonTweenFunctionLibrary::GetActorLinearColor(AActor* InActor)</pre></td>
+</tr><tr class="source-covered">
+  <td>300</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>301</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FLinearColor result = FLinearColor::White;</pre></td>
+</tr><tr class="source-covered">
+  <td>302</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (InActor)</pre></td>
+</tr><tr class="source-neutral">
+  <td>303</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>304</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto componentList = InActor-&gt;GetComponents();</pre></td>
+</tr><tr class="source-covered">
+  <td>305</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (auto&amp; it : componentList)</pre></td>
+</tr><tr class="source-neutral">
+  <td>306</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
+  <td>307</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			result = GetSceneComponentLinearColor(Cast&lt;USceneComponent&gt;(it));</pre></td>
+</tr><tr class="source-neutral">
+  <td>308</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-covered">
+  <td>309</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>310</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-covered">
+  <td>311</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>312</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>313</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenFunctionLibrary::SetActorLinearColor(AActor* InActor, const FLinearColor&amp; InColor, bool bSRGB /*= false*/)</pre></td>
+</tr><tr class="source-covered">
+  <td>314</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>315</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (InActor)</pre></td>
+</tr><tr class="source-neutral">
+  <td>316</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>317</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto componentList = InActor-&gt;GetComponents();</pre></td>
+</tr><tr class="source-covered">
+  <td>318</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		for (auto&amp; it : componentList)</pre></td>
+</tr><tr class="source-neutral">
+  <td>319</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
+  <td>320</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			SetSceneComponentLinearColor(Cast&lt;USceneComponent&gt;(it), InColor, bSRGB);</pre></td>
+</tr><tr class="source-neutral">
+  <td>321</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-covered">
+  <td>322</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>323</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>324</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>325</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>FLinearColor UHorizonTweenFunctionLibrary::GetSceneComponentLinearColor(USceneComponent* InSceneComponent)</pre></td>
+</tr><tr class="source-covered">
+  <td>326</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>327</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	FLinearColor result = FLinearColor::White;</pre></td>
+</tr><tr class="source-covered">
+  <td>328</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto pTextComponent = Cast&lt;UTextRenderComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>329</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (pTextComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>330</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>331</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		result = pTextComponent-&gt;TextRenderColor;</pre></td>
+</tr><tr class="source-neutral">
+  <td>332</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>333</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>334</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto pSpriteComponent = Cast&lt;UPaperSpriteComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>335</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (pSpriteComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>336</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>337</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		result = pSpriteComponent-&gt;GetSpriteColor();</pre></td>
+</tr><tr class="source-neutral">
+  <td>338</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>339</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>340</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>341</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto pWidgetComponent = Cast&lt;UWidgetComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>342</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (pWidgetComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>343</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>344</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto pUserWidget = pWidgetComponent-&gt;GetUserWidgetObject();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>345</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (pUserWidget)</pre></td>
+</tr><tr class="source-neutral">
+  <td>346</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>347</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>348</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			result = pUserWidget-&gt;ColorAndOpacity;</pre></td>
+</tr><tr class="source-neutral">
+  <td>349</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-uncovered">
+  <td>350</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			result = pUserWidget-&gt;GetColorAndOpacity();</pre></td>
+</tr><tr class="source-neutral">
+  <td>351</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif		</pre></td>
+</tr><tr class="source-neutral">
+  <td>352</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>353</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>354</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>355</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return result;</pre></td>
+</tr><tr class="source-neutral">
+  <td>356</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>357</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>358</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>359</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenFunctionLibrary::SetSceneComponentLinearColor(USceneComponent* InSceneComponent, const FLinearColor&amp; InColor, bool bSRGB /*= false*/)</pre></td>
+</tr><tr class="source-covered">
+  <td>360</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>361</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto textComponent = Cast&lt;UTextRenderComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>362</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (textComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>363</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>364</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		textComponent-&gt;SetTextRenderColor(InColor.ToFColor(bSRGB));</pre></td>
+</tr><tr class="source-neutral">
+  <td>365</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>366</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto spriteComponent = Cast&lt;UPaperSpriteComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>367</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (spriteComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>368</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>369</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		spriteComponent-&gt;SetSpriteColor(InColor);</pre></td>
+</tr><tr class="source-neutral">
+  <td>370</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>371</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	auto pWidgetComponent = Cast&lt;UWidgetComponent&gt;(InSceneComponent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>372</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (pWidgetComponent)</pre></td>
+</tr><tr class="source-neutral">
+  <td>373</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>374</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto pUserWidget = pWidgetComponent-&gt;GetUserWidgetObject();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>375</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (pUserWidget)</pre></td>
+</tr><tr class="source-neutral">
+  <td>376</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>377</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			pUserWidget-&gt;SetColorAndOpacity(InColor);</pre></td>
+</tr><tr class="source-neutral">
+  <td>378</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>379</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>380</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
 </tr></tbody>
   </table>
 </section>
@@ -509,8 +2229,8 @@ tbody tr:hover td {
 <section class="section">
   <h2>Source lookup</h2>
   <p>Status: <strong>embedded</strong></p>
-  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\HorizonTweenModule.cpp</code></p>
-  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\HorizonTweenModule.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\HorizonTweenModule.cpp</code></li></ul></details>
+  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\FunctionLibrary\HorizonTweenFunctionLibrary.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\FunctionLibrary\HorizonTweenFunctionLibrary.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\FunctionLibrary\HorizonTweenFunctionLibrary.cpp</code></li></ul></details>
 </section>
 <p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Back to module</a></p>
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UHorizonTweenWidgetEvent Coverage</title>
+  <title>UHorizonTweenEvent Coverage</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -301,19 +301,19 @@ tbody tr:hover td {
     <header class="hero">
       <div>
         <p class="eyebrow">Kano C++ Test Reports</p>
-        <h1>UHorizonTweenWidgetEvent</h1>
-        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenWidgetEvent.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+        <h1>UHorizonTweenEvent</h1>
+        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenChannelLifecycle.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 87.50%</span></div>
+      <div class="chip-row"><span class="chip">Line: 57.39%</span></div>
     </header>
     
-<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>UHorizonTweenWidgetEvent</span></nav>
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>UHorizonTweenEvent</span></nav>
 
 <section class="section">
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonTweenPlugin/Source/HorizonTween</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-warn">87.50%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">57.39%</div></div>
     
   </div>
 </section>
@@ -326,27 +326,27 @@ tbody tr:hover td {
   <td>1</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Created by dorgon, All Rights Reserved.</pre></td>
+  <td><pre>#include &quot;Event/HorizonTweenEvent.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>2</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Date of intended publication: 2019/08/01</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>3</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// email: dorgonman@hotmail.com</pre></td>
+  <td><pre>#include &quot;Actor/HorizonTweenSystem.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>4</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// blog: dorgon.horizon-studio.net</pre></td>
+  <td><pre>#include &quot;Event/HorizonTweenChannelRuntime.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>5</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;UObject/StrongObjectPtr.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>6</td>
   <td class="blame-cell no-blame"></td>
@@ -356,152 +356,152 @@ tbody tr:hover td {
   <td>7</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;Event/HorizonTweenWidgetEvent.h&quot;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>FVector2D UHorizonTweenEvent::GetCommittedChannelValue() const</pre></td>
+</tr><tr class="source-uncovered">
   <td>8</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;HorizonTweenPrivate.h&quot;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>9</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;FunctionLibrary/HorizonTweenFunctionLibrary.h&quot;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return ChannelState ? ChannelState-&gt;Committed : FVector2D::ZeroVector;</pre></td>
+</tr><tr class="source-uncovered">
   <td>10</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>11</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include UE_INLINE_GENERATED_CPP_BY_NAME(HorizonTweenWidgetEvent)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>12</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>int64 UHorizonTweenEvent::GetChannelLifecycleId() const</pre></td>
+</tr><tr class="source-uncovered">
   <td>13</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>UCanvasPanelSlot* UHorizonTweenWidgetEvent::GetParentCanvasPanelSlot(UWidget* pWidget) {</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>14</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UCanvasPanelSlot* pPanelSlot = nullptr;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return ChannelState ? ChannelState-&gt;LifecycleId : 0;</pre></td>
+</tr><tr class="source-uncovered">
   <td>15</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	//try to find out UCanvasPanelSlot, search from current widget</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>16</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UWidget* pTargetWidget = pWidget;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>17</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>AHorizonTweenSystem* UHorizonTweenEvent::FindCurrentChannelManager()</pre></td>
+</tr><tr class="source-covered">
   <td>18</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	do {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>19</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	AHorizonTweenSystem* Manager = GetTweenSystem();</pre></td>
 </tr><tr class="source-covered">
   <td>20</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (pTargetWidget) {</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	if (!Manager || !Manager-&gt;IsChannelAdmissionOpen() || !Manager-&gt;OwnsChannel(*this))</pre></td>
+</tr><tr class="source-neutral">
   <td>21</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			pPanelSlot = Cast&lt;UCanvasPanelSlot&gt;(pTargetWidget-&gt;Slot);</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>22</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-uncovered">
-  <td>23</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (pPanelSlot) {</pre></td>
+  <td><pre>		return nullptr;</pre></td>
 </tr><tr class="source-neutral">
-  <td>24</td>
+  <td>23</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>24</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (!Manager-&gt;IsValidChannelTarget(ChannelState-&gt;Target.Get()))</pre></td>
 </tr><tr class="source-neutral">
   <td>25</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>26</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		else {</pre></td>
+  <td><pre>		Manager-&gt;RetireChannel(*this, EHorizonTweenChannelOutcome::TargetLost);</pre></td>
 </tr><tr class="source-neutral">
   <td>27</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (pTargetWidget) {</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		return nullptr;</pre></td>
+</tr><tr class="source-neutral">
   <td>28</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>29</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				pTargetWidget = pTargetWidget-&gt;GetParent();</pre></td>
-</tr><tr class="source-neutral">
-  <td>29</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				//verifyf(pTargetWidget, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return Manager;</pre></td>
+</tr><tr class="source-covered">
   <td>30</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>31</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			else {</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>32</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>bool UHorizonTweenEvent::IsCurrentChannelRevision(int64 LifecycleId, uint64 Revision)</pre></td>
+</tr><tr class="source-covered">
   <td>33</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>34</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>	return ChannelState-&gt;LifecycleId == LifecycleId &amp;&amp; ChannelState-&gt;Revision == Revision</pre></td>
 </tr><tr class="source-neutral">
   <td>35</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		&amp;&amp; FindCurrentChannelManager() != nullptr;</pre></td>
 </tr><tr class="source-covered">
   <td>36</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	} while (pPanelSlot == nullptr &amp;&amp; pTargetWidget != nullptr);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>37</td>
   <td class="blame-cell no-blame"></td>
@@ -511,77 +511,77 @@ tbody tr:hover td {
   <td>38</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>39</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	return pPanelSlot;</pre></td>
-</tr><tr class="source-neutral">
-  <td>40</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>bool UHorizonTweenEvent::ValidateChannelPlayback(AHorizonTweenSystem&amp; Manager)</pre></td>
 </tr><tr class="source-covered">
-  <td>41</td>
+  <td>39</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>40</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
+</tr><tr class="source-neutral">
+  <td>41</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const FHorizonTweenChannelTransition&amp; Transition = State.Segment.Transition;</pre></td>
 </tr><tr class="source-neutral">
   <td>42</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//============================UHorizonTweenWidgetMoveFromToEvent==================</pre></td>
+  <td><pre>	if (TweenEventParam.PlayMode != EHorizonTweenPlayMode::Forward || TweenEventParam.NumOfLoop != 1</pre></td>
 </tr><tr class="source-neutral">
   <td>43</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		|| TweenEventParam.DelayLoop != 0.0f || TweenEventParam.bPauseOnTweenLoop</pre></td>
 </tr><tr class="source-neutral">
   <td>44</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		|| TweenEventParam.DelayInit != State.InitialDelay || TweenEventParam.Duration != Transition.Duration</pre></td>
 </tr><tr class="source-neutral">
   <td>45</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>FVector2D UHorizonTweenWidgetMoveFromToEvent::GetCurrentLerp()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		|| TweenEventParam.LerpMode != Transition.LerpMode</pre></td>
+</tr><tr class="source-covered">
   <td>46</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>		|| TweenEventParam.LerpModeExtraParameterList != Transition.LerpModeExtraParameterList)</pre></td>
 </tr><tr class="source-neutral">
   <td>47</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>48</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre>		Manager.RetireChannel(*this, EHorizonTweenChannelOutcome::InvalidOutput);</pre></td>
 </tr><tr class="source-neutral">
   <td>49</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto getDefaultValue = [this, &amp;paramImpl]() -&gt; FVector2D {</pre></td>
+  <td><pre>		return false;</pre></td>
 </tr><tr class="source-neutral">
   <td>50</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return DefaultValue.GetValue();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>51</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	};</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-covered">
   <td>52</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto result = GetTweenLerpValue&lt;decltype(paramImpl), FVector2D&gt;(paramImpl, getDefaultValue);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>53</td>
   <td class="blame-cell no-blame"></td>
@@ -591,207 +591,207 @@ tbody tr:hover td {
   <td>54</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UHorizonTweenFunctionLibrary::ConstrainsVector2D(paramImpl.ConstraintType, GetWidgetLocation(paramImpl), result);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>bool UHorizonTweenEvent::PublishChannelValue(UObject* Target, FVector2D Value)</pre></td>
+</tr><tr class="source-covered">
   <td>55</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>56</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
 </tr><tr class="source-neutral">
   <td>57</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	if (!FMath::IsFinite(Value.X) || !FMath::IsFinite(Value.Y)</pre></td>
+</tr><tr class="source-covered">
   <td>58</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		|| (State.bScalar &amp;&amp; FMath::Abs(Value.X) &gt; TNumericLimits&lt;float&gt;::Max()))</pre></td>
 </tr><tr class="source-neutral">
   <td>59</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>60</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetMoveFromToEvent::TweenStart()</pre></td>
+  <td><pre>		if (AHorizonTweenSystem* Manager = GetTweenSystem())</pre></td>
 </tr><tr class="source-neutral">
   <td>61</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>62</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
+  <td><pre>			Manager-&gt;RetireChannel(*this, EHorizonTweenChannelOutcome::InvalidOutput);</pre></td>
 </tr><tr class="source-neutral">
   <td>63</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>64</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return false;</pre></td>
 </tr><tr class="source-neutral">
   <td>65</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>66</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (!DefaultValue.IsSet()) {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>67</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		DefaultValue = GetWidgetLocation(paramImpl);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	ApplyChannelValue(Target, Value);</pre></td>
+</tr><tr class="source-covered">
   <td>68</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	State.Committed = State.bScalar ? FVector2D(float(Value.X), 0) : Value;</pre></td>
+</tr><tr class="source-covered">
   <td>69</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	UHorizonTweenEvent::TweenUpdate();</pre></td>
+</tr><tr class="source-covered">
+  <td>70</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-covered">
+  <td>71</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>70</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetMoveFromToEvent::TweenUpdate()</pre></td>
-</tr><tr class="source-neutral">
-  <td>71</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>72</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>73</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::ProcessChannel(float DeltaTime)</pre></td>
+</tr><tr class="source-covered">
   <td>74</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>75</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
+</tr><tr class="source-covered">
   <td>76</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto newLocation = GetCurrentLerp();</pre></td>
+  <td><pre>	if (State.bPendingAdd || State.bProcessing)</pre></td>
 </tr><tr class="source-neutral">
   <td>77</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetWidgetLocation(paramImpl, newLocation);</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>78</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>79</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-neutral">
-  <td>80</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
+  <td>80</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const TStrongObjectPtr&lt;UHorizonTweenEvent&gt; Retained(this);</pre></td>
+</tr><tr class="source-covered">
   <td>81</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	TGuardValue&lt;bool&gt; ProcessingGuard(State.bProcessing, true);</pre></td>
+</tr><tr class="source-covered">
   <td>82</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	AHorizonTweenSystem* Manager = FindCurrentChannelManager();</pre></td>
 </tr><tr class="source-neutral">
   <td>83</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	if (!Manager || bPause || EventStatus == ETweenEvent::Finished || State.bReservedForceFinish</pre></td>
+</tr><tr class="source-covered">
   <td>84</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		|| !ValidateChannelPlayback(*Manager))</pre></td>
 </tr><tr class="source-neutral">
   <td>85</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//============================UHorizonTweenWidgetRotatorFromToEvent==================</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>86</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>87</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>88</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>float UHorizonTweenWidgetRotatorFromToEvent::GetCurrentLerp()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>89</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	UObject* Target = State.Target.Get();</pre></td>
+</tr><tr class="source-covered">
   <td>90</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre>	if (bFreeze)</pre></td>
 </tr><tr class="source-neutral">
   <td>91</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto getDefaultValue = [this, &amp;paramImpl]() -&gt; float {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>92</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return DefaultValue.GetValue();</pre></td>
+  <td><pre>		PublishChannelValue(Target, State.Committed);</pre></td>
 </tr><tr class="source-neutral">
   <td>93</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	};</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>94</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto result = GetTweenLerpValue&lt;decltype(paramImpl), float&gt;(paramImpl, getDefaultValue);</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>95</td>
   <td class="blame-cell no-blame"></td>
@@ -801,432 +801,432 @@ tbody tr:hover td {
   <td>96</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	const int64 LifecycleId = State.LifecycleId;</pre></td>
 </tr><tr class="source-neutral">
   <td>97</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const uint64 Revision = State.Revision;</pre></td>
+</tr><tr class="source-covered">
   <td>98</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const float Advance = FMath::Max(DeltaTime, 0.0f);</pre></td>
+</tr><tr class="source-covered">
   <td>99</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (EventStatus == ETweenEvent::InitProcess)</pre></td>
 </tr><tr class="source-neutral">
   <td>100</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>101</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetRotatorFromToEvent::TweenStart()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		DelayCurrentDuration += Advance;</pre></td>
+</tr><tr class="source-covered">
   <td>102</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>		if (DelayCurrentDuration &lt; State.InitialDelay)</pre></td>
 </tr><tr class="source-neutral">
   <td>103</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>104</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre>			return;</pre></td>
 </tr><tr class="source-neutral">
   <td>105</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-covered">
   <td>106</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		if (!State.bStartNotified)</pre></td>
 </tr><tr class="source-neutral">
   <td>107</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (!DefaultValue.IsSet()) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>108</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		DefaultValue = GetWidgetRotation(paramImpl);</pre></td>
-</tr><tr class="source-neutral">
-  <td>109</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (paramImpl.bShortestPath) </pre></td>
-</tr><tr class="source-neutral">
-  <td>110</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
   <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
+  <td>108</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			State.bStartNotified = true;</pre></td>
+</tr><tr class="source-covered">
+  <td>109</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			TGuardValue&lt;bool&gt; StartGuard(State.bNotifyingStart, true);</pre></td>
+</tr><tr class="source-covered">
+  <td>110</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UHorizonTweenEvent::TweenStart();</pre></td>
+</tr><tr class="source-covered">
   <td>111</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			TArray&lt;float&gt; tweenStartList;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-covered">
   <td>112</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			Algo::Transform(paramImpl.TweenStartList, tweenStartList, [](float InCurrentValue)</pre></td>
+  <td><pre>		if (IsCurrentChannelRevision(LifecycleId, Revision))</pre></td>
 </tr><tr class="source-neutral">
   <td>113</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>114</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				return (float)((int32)InCurrentValue % 360);</pre></td>
+  <td><pre>			EventStatus = ETweenEvent::Processing;</pre></td>
 </tr><tr class="source-neutral">
   <td>115</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			});</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>116</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			paramImpl.TweenStartList = MoveTemp(tweenStartList);</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>117</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>118</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			TArray&lt;float&gt; tweenEndList;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>119</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			Algo::Transform(paramImpl.TweenEndList, tweenEndList, [](float InCurrentValue)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	CurrentDuration = FMath::Min(CurrentDuration + Advance, State.Segment.Transition.Duration);</pre></td>
+</tr><tr class="source-covered">
   <td>120</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	CurrentAlpha = CurrentDuration / State.Segment.Transition.Duration;</pre></td>
+</tr><tr class="source-covered">
   <td>121</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				return (float)((int32)InCurrentValue % 360);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const bool bFinalSample = CurrentAlpha &gt;= 1.0f;</pre></td>
+</tr><tr class="source-covered">
   <td>122</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			});</pre></td>
+  <td><pre>	const FVector2D Value = bFinalSample ? State.Goal : CurrentAlpha &lt;= 0.0f ? State.Start</pre></td>
 </tr><tr class="source-neutral">
   <td>123</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			paramImpl.TweenEndList = MoveTemp(tweenEndList); ;</pre></td>
+  <td><pre>		: FMath::LerpStable(State.Start, State.Goal, State.Segment.GetWeight(CurrentAlpha));</pre></td>
 </tr><tr class="source-neutral">
   <td>124</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	if (PublishChannelValue(Target, Value) &amp;&amp; bFinalSample &amp;&amp; IsCurrentChannelRevision(LifecycleId, Revision)</pre></td>
+</tr><tr class="source-covered">
   <td>125</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		&amp;&amp; EventStatus == ETweenEvent::Processing)</pre></td>
 </tr><tr class="source-neutral">
   <td>126</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>127</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		CurrentNumOfLoop = 1;</pre></td>
+</tr><tr class="source-covered">
   <td>128</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetRotatorFromToEvent::TweenUpdate()</pre></td>
+  <td><pre>		EndChannel(LifecycleId, Revision, EHorizonTweenChannelOutcome::Completed, State.Committed, State.bEnded);</pre></td>
 </tr><tr class="source-neutral">
   <td>129</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>130</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>131</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>132</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::PlayChannel()</pre></td>
+</tr><tr class="source-uncovered">
   <td>133</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto newRotation = GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>134</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetWidgetRotation(paramImpl, newRotation);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	AHorizonTweenSystem* Manager = FindCurrentChannelManager();</pre></td>
+</tr><tr class="source-uncovered">
   <td>135</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>	if (!Manager || ChannelState-&gt;bReservedForceFinish)</pre></td>
 </tr><tr class="source-neutral">
   <td>136</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>137</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>138</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//============================UHorizonTweenWidgetScaleFromToEvent==================</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>139</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-uncovered">
   <td>140</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>FVector2D UHorizonTweenWidgetScaleFromToEvent::GetCurrentLerp()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
+</tr><tr class="source-uncovered">
   <td>141</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	if (EventStatus == ETweenEvent::Finished)</pre></td>
 </tr><tr class="source-neutral">
   <td>142</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>143</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		Manager-&gt;CancelChannelRemoval(*this);</pre></td>
+</tr><tr class="source-uncovered">
   <td>144</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		++State.LifecycleId;</pre></td>
+</tr><tr class="source-uncovered">
   <td>145</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto getDefaultValue = [this, &amp;paramImpl]() -&gt; FVector2D {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		State.bEnded = false;</pre></td>
+</tr><tr class="source-uncovered">
   <td>146</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return DefaultValue.GetValue();</pre></td>
+  <td><pre>		CurrentAlpha = 0.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>147</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	};</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		CurrentDuration = 0.0f;</pre></td>
+</tr><tr class="source-uncovered">
   <td>148</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto result = GetTweenLerpValue&lt;decltype(paramImpl), FVector2D&gt;(paramImpl, getDefaultValue);</pre></td>
+  <td><pre>		CurrentNumOfLoop = 0;</pre></td>
 </tr><tr class="source-neutral">
   <td>149</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>150</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UHorizonTweenFunctionLibrary::ConstrainsVector2D(paramImpl.ConstraintType, GetWidgetScale(paramImpl), result);</pre></td>
+  <td><pre>	++State.Revision;</pre></td>
 </tr><tr class="source-neutral">
   <td>151</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
+  <td><pre>	State.bStartNotified = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>152</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
+  <td><pre>	DelayCurrentDuration = 0.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>153</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	EventStatus = ETweenEvent::InitProcess;</pre></td>
+</tr><tr class="source-uncovered">
   <td>154</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	Resume();</pre></td>
+</tr><tr class="source-uncovered">
   <td>155</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetScaleFromToEvent::TweenStart()</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>156</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>157</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::StopChannel()</pre></td>
+</tr><tr class="source-uncovered">
   <td>158</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>159</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	AHorizonTweenSystem* Manager = FindCurrentChannelManager();</pre></td>
 </tr><tr class="source-neutral">
   <td>160</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	if (!Manager || ChannelState-&gt;bReservedForceFinish || ChannelState-&gt;bNotifyingStart</pre></td>
+</tr><tr class="source-uncovered">
   <td>161</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (!DefaultValue.IsSet()) {</pre></td>
+  <td><pre>		|| !ValidateChannelPlayback(*Manager))</pre></td>
 </tr><tr class="source-neutral">
   <td>162</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		DefaultValue = GetWidgetScale(paramImpl);</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>163</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>164</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>165</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const TStrongObjectPtr&lt;UHorizonTweenEvent&gt; Retained(this);</pre></td>
+</tr><tr class="source-uncovered">
   <td>166</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetScaleFromToEvent::TweenUpdate()</pre></td>
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
 </tr><tr class="source-neutral">
   <td>167</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	const int64 LifecycleId = State.LifecycleId;</pre></td>
 </tr><tr class="source-neutral">
   <td>168</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
+  <td><pre>	const uint64 Revision = ++State.Revision;</pre></td>
 </tr><tr class="source-neutral">
   <td>169</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
+  <td><pre>	State.bStartNotified = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>170</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
+  <td><pre>	DelayCurrentDuration = 0.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>171</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto newScale = GetCurrentLerp();</pre></td>
+  <td><pre>	EventStatus = ETweenEvent::InitProcess;</pre></td>
 </tr><tr class="source-neutral">
   <td>172</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>173</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetWidgetScale(paramImpl, newScale);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		TGuardValue&lt;bool&gt; StartGuard(State.bNotifyingStart, true);</pre></td>
+</tr><tr class="source-uncovered">
   <td>174</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		UHorizonTweenEvent::TweenStart();</pre></td>
+</tr><tr class="source-uncovered">
   <td>175</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>176</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	if (IsCurrentChannelRevision(LifecycleId, Revision) &amp;&amp; ValidateChannelPlayback(*Manager)</pre></td>
+</tr><tr class="source-uncovered">
   <td>177</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		&amp;&amp; PublishChannelValue(State.Target.Get(), State.Start) &amp;&amp; IsCurrentChannelRevision(LifecycleId, Revision))</pre></td>
 </tr><tr class="source-neutral">
   <td>178</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>179</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		Pause();</pre></td>
 </tr><tr class="source-neutral">
   <td>180</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>181</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>182</td>
   <td class="blame-cell no-blame"></td>
@@ -1236,1512 +1236,272 @@ tbody tr:hover td {
   <td>183</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//============================UHorizonTweenWidgetSheerFromToEvent==================</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::FinishChannel(bool bTweenToEnd)</pre></td>
+</tr><tr class="source-uncovered">
   <td>184</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>185</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (bFinishTransitionInProgress)</pre></td>
 </tr><tr class="source-neutral">
   <td>186</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>FVector2D UHorizonTweenWidgetSheerFromToEvent::GetCurrentLerp()</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>187</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>188</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>189</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto getDefaultValue = [this, &amp;paramImpl]() -&gt; FVector2D {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	AHorizonTweenSystem* Manager = FindCurrentChannelManager();</pre></td>
+</tr><tr class="source-uncovered">
   <td>190</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return DefaultValue.GetValue();</pre></td>
+  <td><pre>	if (!Manager || !ValidateChannelPlayback(*Manager))</pre></td>
 </tr><tr class="source-neutral">
   <td>191</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	};</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>192</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto result = GetTweenLerpValue&lt;decltype(paramImpl), FVector2D&gt;(paramImpl, getDefaultValue);</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>193</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	UHorizonTweenFunctionLibrary::ConstrainsVector2D(paramImpl.ConstraintType, GetWidgetSheer(paramImpl), result);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>194</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const TStrongObjectPtr&lt;UHorizonTweenEvent&gt; Retained(this);</pre></td>
+</tr><tr class="source-uncovered">
   <td>195</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	TGuardValue&lt;bool&gt; FinishGuard(bFinishTransitionInProgress, true);</pre></td>
+</tr><tr class="source-uncovered">
   <td>196</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
 </tr><tr class="source-neutral">
   <td>197</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetSheerFromToEvent::TweenStart()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const int64 LifecycleId = State.LifecycleId;</pre></td>
+</tr><tr class="source-uncovered">
   <td>198</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const uint64 Revision = ++State.Revision;</pre></td>
+</tr><tr class="source-uncovered">
   <td>199</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const bool bAlreadyEnded = State.bEnded;</pre></td>
+</tr><tr class="source-uncovered">
   <td>200</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	State.bReservedForceFinish = !bAlreadyEnded;</pre></td>
+</tr><tr class="source-uncovered">
   <td>201</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	FVector2D Value = State.Committed;</pre></td>
+</tr><tr class="source-uncovered">
   <td>202</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (bTweenToEnd)</pre></td>
 </tr><tr class="source-neutral">
   <td>203</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (!DefaultValue.IsSet()) {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>204</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		DefaultValue = GetWidgetSheer(paramImpl);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		CurrentDuration = State.Segment.Transition.Duration;</pre></td>
+</tr><tr class="source-uncovered">
   <td>205</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		CurrentAlpha = 1.0f;</pre></td>
+</tr><tr class="source-uncovered">
   <td>206</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		UObject* Target = State.Target.Get();</pre></td>
+</tr><tr class="source-uncovered">
   <td>207</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		if (PublishChannelValue(Target, State.Goal))</pre></td>
 </tr><tr class="source-neutral">
   <td>208</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetSheerFromToEvent::TweenUpdate()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-uncovered">
   <td>209</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>			Value = State.bScalar ? FVector2D(float(State.Goal.X), 0) : State.Goal;</pre></td>
 </tr><tr class="source-neutral">
   <td>210</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>211</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>212</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	EndChannel(LifecycleId, Revision, EHorizonTweenChannelOutcome::ForcedFinished, Value, bAlreadyEnded);</pre></td>
+</tr><tr class="source-uncovered">
   <td>213</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto newSheer = GetCurrentLerp();</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>214</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetWidgetSheer(paramImpl, newSheer);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>215</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>void UHorizonTweenEvent::EndChannel(int64 LifecycleId, uint64 Revision, EHorizonTweenChannelOutcome Outcome,</pre></td>
 </tr><tr class="source-neutral">
   <td>216</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	FVector2D Value, bool bAlreadyEnded)</pre></td>
+</tr><tr class="source-covered">
   <td>217</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>218</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	FHorizonTweenChannelRuntime&amp; State = *ChannelState;</pre></td>
+</tr><tr class="source-covered">
   <td>219</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (IsCurrentChannelRevision(LifecycleId, Revision))</pre></td>
 </tr><tr class="source-neutral">
   <td>220</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>221</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//============================UHorizonTweenWidgetColorFromToEvent==================</pre></td>
+  <td><pre>		State.bEnded = true;</pre></td>
 </tr><tr class="source-neutral">
   <td>222</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		State.bReservedForceFinish = false;</pre></td>
+</tr><tr class="source-covered">
   <td>223</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>FLinearColor UHorizonTweenWidgetColorFromToEvent::GetCurrentLerp()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		EventStatus = ETweenEvent::Finished;</pre></td>
+</tr><tr class="source-covered">
   <td>224</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		GetTweenSystem()-&gt;ScheduleChannelRemoval(*this);</pre></td>
+</tr><tr class="source-covered">
   <td>225</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		OnTweenFinishedNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
   <td>226</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	FLinearColor result;</pre></td>
+  <td><pre>		OnTweenFinished.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>227</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.bUseCustomCurve)</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>228</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>	else</pre></td>
 </tr><tr class="source-neutral">
   <td>229</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		result = paramImpl.CustomTweenCurve.GetLinearColorValue(GetCurrentAlpha());</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>230</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		State.bReservedForceFinish = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>231</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	else {</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>232</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (!bAlreadyEnded)</pre></td>
 </tr><tr class="source-neutral">
   <td>233</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>234</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto getDefaultValue = [this, &amp;paramImpl]() -&gt; FLinearColor {</pre></td>
+  <td><pre>		BroadcastChannelEnded(LifecycleId, Outcome, Value);</pre></td>
 </tr><tr class="source-neutral">
   <td>235</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>236</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			return DefaultValue.GetValue();</pre></td>
-</tr><tr class="source-neutral">
-  <td>237</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		};</pre></td>
-</tr><tr class="source-neutral">
-  <td>238</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		result = GetTweenLerpValue&lt;decltype(paramImpl), FLinearColor&gt;(paramImpl, getDefaultValue);</pre></td>
-</tr><tr class="source-neutral">
-  <td>239</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>240</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>241</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>242</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>243</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>244</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetColorFromToEvent::TweenStart()</pre></td>
-</tr><tr class="source-neutral">
-  <td>245</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>246</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
-</tr><tr class="source-neutral">
-  <td>247</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>248</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>249</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>250</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (!DefaultValue.IsSet()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>251</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>252</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (paramImpl.TweenTargetWeakPtr.IsValid()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>253</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>254</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			do </pre></td>
-</tr><tr class="source-neutral">
-  <td>255</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>256</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto pUserWidget = Cast&lt;UUserWidget&gt;(paramImpl.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>257</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pUserWidget)</pre></td>
-</tr><tr class="source-neutral">
-  <td>258</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
-</tr><tr class="source-neutral">
-  <td>259</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>260</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pUserWidget-&gt;ColorAndOpacity;</pre></td>
-</tr><tr class="source-neutral">
-  <td>261</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>262</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pUserWidget-&gt;GetColorAndOpacity();</pre></td>
-</tr><tr class="source-neutral">
-  <td>263</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
-</tr><tr class="source-neutral">
-  <td>264</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>265</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>266</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto pTextBlock = Cast&lt;UTextBlock&gt;(paramImpl.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>267</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pTextBlock)</pre></td>
-</tr><tr class="source-neutral">
-  <td>268</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
-</tr><tr class="source-neutral">
-  <td>269</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>270</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pTextBlock-&gt;ColorAndOpacity.GetSpecifiedColor();</pre></td>
-</tr><tr class="source-neutral">
-  <td>271</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>272</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pTextBlock-&gt;GetColorAndOpacity().GetSpecifiedColor();</pre></td>
-</tr><tr class="source-neutral">
-  <td>273</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>274</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>275</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>276</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto pImage = Cast&lt;UImage&gt;(paramImpl.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>277</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pImage)</pre></td>
-</tr><tr class="source-neutral">
-  <td>278</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
-</tr><tr class="source-neutral">
-  <td>279</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>280</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pImage-&gt;ColorAndOpacity;</pre></td>
-</tr><tr class="source-neutral">
-  <td>281</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>282</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pImage-&gt;GetColorAndOpacity();</pre></td>
-</tr><tr class="source-neutral">
-  <td>283</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif				</pre></td>
-</tr><tr class="source-neutral">
-  <td>284</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>285</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>286</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>287</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto pButton = Cast&lt;UButton&gt;(paramImpl.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>288</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pButton)</pre></td>
-</tr><tr class="source-neutral">
-  <td>289</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
-</tr><tr class="source-neutral">
-  <td>290</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>291</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pButton-&gt;ColorAndOpacity;</pre></td>
-</tr><tr class="source-neutral">
-  <td>292</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>293</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					DefaultValue = pButton-&gt;GetColorAndOpacity();</pre></td>
-</tr><tr class="source-neutral">
-  <td>294</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif		</pre></td>
-</tr><tr class="source-neutral">
-  <td>295</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				</pre></td>
-</tr><tr class="source-neutral">
-  <td>296</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>297</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>298</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			} while (0);</pre></td>
-</tr><tr class="source-neutral">
-  <td>299</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		</pre></td>
-</tr><tr class="source-neutral">
-  <td>300</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>301</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>302</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>303</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>304</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetColorFromToEvent::TweenUpdate()</pre></td>
-</tr><tr class="source-neutral">
-  <td>305</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>306</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
-</tr><tr class="source-neutral">
-  <td>307</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; param = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>308</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (param.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>309</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TrySetCurrentColor&lt;UUserWidget&gt;(param.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>310</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TrySetCurrentColor&lt;UTextBlock&gt;(param.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>311</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TrySetCurrentColor&lt;UImage&gt;(param.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>312</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TrySetCurrentColor&lt;UButton&gt;(param.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>313</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		auto pTextBlock = Cast&lt;UTextBlock&gt;(param.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>314</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if(pTextBlock)</pre></td>
-</tr><tr class="source-neutral">
-  <td>315</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>316</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			auto currentLerp = GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>317</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>318</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			pTextBlock-&gt;Font.OutlineSettings.OutlineColor.A = currentLerp.A;</pre></td>
-</tr><tr class="source-neutral">
-  <td>319</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>320</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			FSlateFontInfo* pFont = const_cast&lt;FSlateFontInfo*&gt;(&amp;pTextBlock-&gt;GetFont());</pre></td>
-</tr><tr class="source-neutral">
-  <td>321</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			pFont-&gt;OutlineSettings.OutlineColor.A = currentLerp.A;</pre></td>
-</tr><tr class="source-neutral">
-  <td>322</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>323</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			pTextBlock-&gt;SynchronizeProperties();</pre></td>
-</tr><tr class="source-neutral">
-  <td>324</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>325</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>326</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>327</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>328</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>//==========================================</pre></td>
-</tr><tr class="source-neutral">
-  <td>329</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>330</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>331</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>float UHorizonTweenWidgetMoveSplinePathEvent::GetCurrentLerp()</pre></td>
-</tr><tr class="source-neutral">
-  <td>332</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>333</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; tweenParam = GetTweenEventParam();</pre></td>
-</tr><tr class="source-neutral">
-  <td>334</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>335</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	float currentAlpha = GetCurrentAlpha();</pre></td>
-</tr><tr class="source-neutral">
-  <td>336</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.bUseCustomCurve)</pre></td>
-</tr><tr class="source-neutral">
-  <td>337</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>338</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		currentAlpha = paramImpl.CustomTweenCurve.Eval(GetCurrentAlpha());</pre></td>
-</tr><tr class="source-neutral">
-  <td>339</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>340</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	float result = UHorizonTweenFunctionLibrary::FloatLerp(tweenParam.LerpMode,</pre></td>
-</tr><tr class="source-neutral">
-  <td>341</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		0.0f, 1.0f, currentAlpha, tweenParam.LerpModeExtraParameterList);</pre></td>
-</tr><tr class="source-neutral">
-  <td>342</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>343</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	return result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>344</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>345</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetMoveSplinePathEvent::TweenStart()</pre></td>
-</tr><tr class="source-neutral">
-  <td>346</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>347</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenStart();</pre></td>
-</tr><tr class="source-neutral">
-  <td>348</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>349</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid())</pre></td>
-</tr><tr class="source-neutral">
-  <td>350</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>351</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-neutral">
-  <td>352</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (paramImpl.SplineComponent)</pre></td>
-</tr><tr class="source-neutral">
-  <td>353</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>354</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			paramImpl.SplineComponent-&gt;Duration = GetTweenEventParam().Duration;</pre></td>
-</tr><tr class="source-neutral">
-  <td>355</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>356</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>357</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>358</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>359</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>360</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>361</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenWidgetMoveSplinePathEvent::TweenUpdate()</pre></td>
-</tr><tr class="source-neutral">
-  <td>362</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>363</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::TweenUpdate();</pre></td>
-</tr><tr class="source-neutral">
-  <td>364</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; paramImpl = GetEventParam_Implementation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>365</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (paramImpl.TweenTargetWeakPtr.IsValid()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>366</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>367</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (paramImpl.SplineComponent) </pre></td>
-</tr><tr class="source-neutral">
-  <td>368</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>369</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			float time = GetCurrentLerp() * GetTweenEventParam().Duration;</pre></td>
-</tr><tr class="source-neutral">
-  <td>370</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			ESplineCoordinateSpace::Type coordinateSpaceType;</pre></td>
-</tr><tr class="source-neutral">
-  <td>371</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (paramImpl.TransformParam.CoordinateSpaceType == EHorizonTweenCoordinateSpace::Local) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>372</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				coordinateSpaceType = ESplineCoordinateSpace::Local;</pre></td>
-</tr><tr class="source-neutral">
-  <td>373</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>374</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			else {</pre></td>
-</tr><tr class="source-neutral">
-  <td>375</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				coordinateSpaceType = ESplineCoordinateSpace::World;</pre></td>
-</tr><tr class="source-neutral">
-  <td>376</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>377</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			auto pPanelSlot = GetParentCanvasPanelSlot(paramImpl.TweenTargetWeakPtr.Get());</pre></td>
-</tr><tr class="source-neutral">
-  <td>378</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (paramImpl.bTweenLocation) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>379</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					</pre></td>
-</tr><tr class="source-neutral">
-  <td>380</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto newLocation = paramImpl.SplineComponent-&gt;GetLocationAtTime(time, coordinateSpaceType, paramImpl.bUseConstantVelocity);</pre></td>
-</tr><tr class="source-neutral">
-  <td>381</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
-</tr><tr class="source-neutral">
-  <td>382</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				int32 zOrder = 0;</pre></td>
-</tr><tr class="source-neutral">
-  <td>383</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pPanelSlot) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>384</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					zOrder = pPanelSlot-&gt;GetZOrder();</pre></td>
-</tr><tr class="source-neutral">
-  <td>385</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>386</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					</pre></td>
-</tr><tr class="source-neutral">
-  <td>387</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto newLocation2D = FVector2D(newLocation.X, -newLocation.Z);</pre></td>
-</tr><tr class="source-neutral">
-  <td>388</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>389</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				switch (paramImpl.TransformParam.CoordinateSpaceType) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>390</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>391</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
-</tr><tr class="source-neutral">
-  <td>392</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>393</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.LocationConstraintType,</pre></td>
-</tr><tr class="source-neutral">
-  <td>394</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>								FVector(paramImpl.TweenTargetWeakPtr-&gt;RenderTransform.Translation, zOrder), newLocation);</pre></td>
-</tr><tr class="source-neutral">
-  <td>395</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>396</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.LocationConstraintType,</pre></td>
-</tr><tr class="source-neutral">
-  <td>397</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>								FVector(paramImpl.TweenTargetWeakPtr-&gt;GetRenderTransform().Translation, zOrder), newLocation);</pre></td>
-</tr><tr class="source-neutral">
-  <td>398</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>399</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					</pre></td>
-</tr><tr class="source-neutral">
-  <td>400</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						paramImpl.TweenTargetWeakPtr-&gt;SetRenderTranslation(newLocation2D);</pre></td>
-</tr><tr class="source-neutral">
-  <td>401</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>402</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
-</tr><tr class="source-neutral">
-  <td>403</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>404</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>405</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
-</tr><tr class="source-neutral">
-  <td>406</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						if (pPanelSlot) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>407</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.LocationConstraintType, FVector(pPanelSlot-&gt;GetPosition(), zOrder), newLocation);</pre></td>
-</tr><tr class="source-neutral">
-  <td>408</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							pPanelSlot-&gt;SetPosition(newLocation2D);</pre></td>
-</tr><tr class="source-neutral">
-  <td>409</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						}</pre></td>
-</tr><tr class="source-neutral">
-  <td>410</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>411</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
-</tr><tr class="source-neutral">
-  <td>412</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>413</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>414</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				</pre></td>
-</tr><tr class="source-neutral">
-  <td>415</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (pPanelSlot) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>416</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					pPanelSlot-&gt;SetZOrder(newLocation.Y);</pre></td>
-</tr><tr class="source-neutral">
-  <td>417</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>418</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>419</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>420</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (paramImpl.bTweenRotation) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>421</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto newRotator = paramImpl.SplineComponent-&gt;GetRotationAtTime(time, coordinateSpaceType, paramImpl.bUseConstantVelocity);</pre></td>
-</tr><tr class="source-neutral">
-  <td>422</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>423</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				UHorizonTweenFunctionLibrary::ConstrainsRotator(paramImpl.RotatorConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>424</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					FRotator(0, paramImpl.TweenTargetWeakPtr-&gt;RenderTransform.Angle, 0), newRotator);</pre></td>
-</tr><tr class="source-neutral">
-  <td>425</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>426</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				UHorizonTweenFunctionLibrary::ConstrainsRotator(paramImpl.RotatorConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>427</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					FRotator(0, paramImpl.TweenTargetWeakPtr-&gt;GetRenderTransform().Angle, 0), newRotator);</pre></td>
-</tr><tr class="source-neutral">
-  <td>428</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>429</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					</pre></td>
-</tr><tr class="source-neutral">
-  <td>430</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				paramImpl.TweenTargetWeakPtr-&gt;SetRenderTransformAngle(newRotator.Pitch);</pre></td>
-</tr><tr class="source-neutral">
-  <td>431</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>432</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (paramImpl.bTweenSheer) </pre></td>
-</tr><tr class="source-neutral">
-  <td>433</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>434</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto newRotator = paramImpl.SplineComponent-&gt;GetRotationAtTime(time, coordinateSpaceType, paramImpl.bUseConstantVelocity);</pre></td>
-</tr><tr class="source-neutral">
-  <td>435</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>436</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				UHorizonTweenFunctionLibrary::ConstrainsRotator(paramImpl.RotatorConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>437</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						FRotator(0, paramImpl.TweenTargetWeakPtr-&gt;RenderTransform.Shear.Y, </pre></td>
-</tr><tr class="source-neutral">
-  <td>438</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							paramImpl.TweenTargetWeakPtr-&gt;RenderTransform.Shear.X), newRotator);</pre></td>
-</tr><tr class="source-neutral">
-  <td>439</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>440</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				UHorizonTweenFunctionLibrary::ConstrainsRotator(paramImpl.RotatorConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>441</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						FRotator(0, paramImpl.TweenTargetWeakPtr-&gt;GetRenderTransform().Shear.Y, </pre></td>
-</tr><tr class="source-neutral">
-  <td>442</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							paramImpl.TweenTargetWeakPtr-&gt;GetRenderTransform().Shear.X), newRotator);</pre></td>
-</tr><tr class="source-neutral">
-  <td>443</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>444</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
-</tr><tr class="source-neutral">
-  <td>445</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				paramImpl.TweenTargetWeakPtr-&gt;SetRenderShear(FVector2D(newRotator.Roll, newRotator.Yaw));</pre></td>
-</tr><tr class="source-neutral">
-  <td>446</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>447</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>448</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (paramImpl.bTweenScale) </pre></td>
-</tr><tr class="source-neutral">
-  <td>449</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>450</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				auto newScale = paramImpl.SplineComponent-&gt;GetScaleAtTime(time, paramImpl.bUseConstantVelocity);</pre></td>
-</tr><tr class="source-neutral">
-  <td>451</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					</pre></td>
-</tr><tr class="source-neutral">
-  <td>452</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				switch (paramImpl.TransformParam.CoordinateSpaceType) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>453</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>454</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
-</tr><tr class="source-neutral">
-  <td>455</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,1,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>456</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.ScaleConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>457</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							FVector(paramImpl.TweenTargetWeakPtr-&gt;RenderTransform.Scale, 0), newScale);</pre></td>
-</tr><tr class="source-neutral">
-  <td>458</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-neutral">
-  <td>459</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.ScaleConstraintType, </pre></td>
-</tr><tr class="source-neutral">
-  <td>460</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							FVector(paramImpl.TweenTargetWeakPtr-&gt;GetRenderTransform().Scale, 0), newScale);</pre></td>
-</tr><tr class="source-neutral">
-  <td>461</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif	</pre></td>
-</tr><tr class="source-neutral">
-  <td>462</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							</pre></td>
-</tr><tr class="source-neutral">
-  <td>463</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						paramImpl.TweenTargetWeakPtr-&gt;SetRenderScale(FVector2D(newScale.X, newScale.Z));</pre></td>
-</tr><tr class="source-neutral">
-  <td>464</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>465</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
-</tr><tr class="source-neutral">
-  <td>466</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>467</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>468</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
-</tr><tr class="source-neutral">
-  <td>469</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						if (pPanelSlot) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>470</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							UHorizonTweenFunctionLibrary::ConstrainsVector(paramImpl.ScaleConstraintType, FVector(pPanelSlot-&gt;GetSize(), 1), newScale);</pre></td>
-</tr><tr class="source-neutral">
-  <td>471</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>							pPanelSlot-&gt;SetSize(FVector2D(newScale.X, newScale.Z));</pre></td>
-</tr><tr class="source-neutral">
-  <td>472</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>						}</pre></td>
-</tr><tr class="source-neutral">
-  <td>473</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>474</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
-</tr><tr class="source-neutral">
-  <td>475</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>476</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>477</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>478</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
-</tr><tr class="source-neutral">
-  <td>479</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>480</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>481</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>482</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>483</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>484</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
 </tr></tbody>
   </table>
 </section>
@@ -2749,8 +1509,8 @@ tbody tr:hover td {
 <section class="section">
   <h2>Source lookup</h2>
   <p>Status: <strong>embedded</strong></p>
-  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Event\HorizonTweenWidgetEvent.cpp</code></p>
-  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Event\HorizonTweenWidgetEvent.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\Event\HorizonTweenWidgetEvent.cpp</code></li></ul></details>
+  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Event\HorizonTweenChannelLifecycle.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Event\HorizonTweenChannelLifecycle.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\Event\HorizonTweenChannelLifecycle.cpp</code></li></ul></details>
 </section>
 <p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Back to module</a></p>
 

@@ -15,26 +15,116 @@
 			"appInstanceLog": ""
 		}
 	],
-	"reportCreatedOn": "2026.12.12-08.05.15",
-	"succeeded": 39,
+	"reportCreatedOn": "2026.12.16-21.07.46",
+	"succeeded": 49,
 	"succeededWithWarnings": 0,
 	"failed": 0,
 	"notRun": 0,
 	"inProcess": 0,
-	"totalDuration": 12.456982612609863,
+	"totalDuration": 21.45895767211914,
 	"comparisonExported": false,
 	"comparisonExportDirectory": "[redacted-path]",
 	"tests": [
+		{
+			"testDisplayName": "FinalUpdatePrecedence",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0098425149917603,
+			"dateTime": "2026.12.16-21.07.24",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatLifecycle",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0142509937286377,
+			"dateTime": "2026.12.16-21.07.25",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Reentry",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.Reentry",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0156515836715698,
+			"dateTime": "2026.12.16-21.07.26",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Teardown",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.Teardown",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0198200941085815,
+			"dateTime": "2026.12.16-21.07.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "WidgetControls",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.WidgetControls",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0139435529708862,
+			"dateTime": "2026.12.16-21.07.28",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "WidgetTranslation",
+			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0188498497009277,
+			"dateTime": "2026.12.16-21.07.29",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
 		{
 			"testDisplayName": "Accessor",
 			"fullTestPath": "Plugin.SmokeTest.HorizonTween.Module.Accessor",
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.001663602888584137,
-			"dateTime": "2026.12.12-08.05.02",
+			"duration": 0.004759099334478378,
+			"dateTime": "2026.12.16-21.07.30",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -46,10 +136,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0114829540252686,
-			"dateTime": "2026.12.12-08.05.02",
+			"duration": 1.0175349712371826,
+			"dateTime": "2026.12.16-21.07.30",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -61,10 +151,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0024101994931697845,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.003368701785802841,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -76,10 +166,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0017115995287895203,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004178699105978012,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -91,10 +181,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0021913014352321625,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004493199288845062,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -106,10 +196,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0027156025171279907,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.005298197269439697,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -121,10 +211,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0016244985163211823,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.0060079991817474365,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -136,10 +226,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0019600987434387207,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004308201372623444,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -151,10 +241,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.002010200172662735,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.005160696804523468,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -166,10 +256,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0028195008635520935,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.005169600248336792,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -181,10 +271,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0017343014478683472,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.005254700779914856,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -196,10 +286,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.003852400928735733,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.002066299319267273,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -211,10 +301,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0029877983033657074,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.0020646005868911743,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -226,10 +316,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0017820000648498535,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.0020749010145664215,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -241,10 +331,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0021681971848011017,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.00571339949965477,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -256,10 +346,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0017541013658046722,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.006075400859117508,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -271,21 +361,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.015950098633766174,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.006525497883558273,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836F8000 index=38992 serial=2827 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66FEA000 index=42158 serial=2962 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -296,7 +386,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -309,21 +399,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.00534839928150177,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.006447300314903259,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED83871900 index=39061 serial=2853 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66FEA480 index=42229 serial=2988 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -334,7 +424,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -347,21 +437,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.00425579771399498,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.006187897175550461,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836DDD80 index=39130 serial=2879 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66E5AB40 index=42300 serial=3014 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -372,7 +462,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -385,32 +475,32 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.005618501454591751,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.005191899836063385,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66E496C0 index=42371 serial=3040 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66E496C0 index=42371 serial=3040 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -421,7 +511,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -434,21 +524,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.032192397862672806,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004984501749277115,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836D0240 index=39268 serial=2931 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1",
+						"message": "Preserved: address=00007FED66E42000 index=42442 serial=3066 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -459,7 +549,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -472,21 +562,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.004910897463560104,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.00639139860868454,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836DD6C0 index=39337 serial=2957 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66E58000 index=42513 serial=3092 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -497,7 +587,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -510,21 +600,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.010144799947738647,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004653800278902054,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836DD480 index=39408 serial=2983 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FED66E396C0 index=42584 serial=3118 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				},
 				{
 					"event": {
@@ -535,7 +625,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.03"
+					"timestamp": "2026.12.16-21.07.31"
 				}
 			],
 			"warnings": 0,
@@ -548,21 +638,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.004487399011850357,
-			"dateTime": "2026.12.12-08.05.03",
+			"duration": 0.004500601440668106,
+			"dateTime": "2026.12.16-21.07.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E5480 index=39477 serial=3009 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66FF2000 index=42655 serial=3144 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -573,7 +663,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				}
 			],
 			"warnings": 0,
@@ -586,32 +676,32 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.0297015979886055,
-			"dateTime": "2026.12.12-08.05.04",
+			"duration": 0.004124399274587631,
+			"dateTime": "2026.12.16-21.07.32",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -622,29 +712,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
-				},
-				{
-					"event": {
-						"type": "Info",
-						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
-						"context": "",
-						"artifact": "00000000000000000000000000000000"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -655,7 +734,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -666,7 +745,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -677,7 +756,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -688,7 +767,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.16-21.07.32"
 				}
 			],
 			"warnings": 0,
@@ -701,21 +791,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.004651300609111786,
-			"dateTime": "2026.12.12-08.05.04",
+			"duration": 0.004522301256656647,
+			"dateTime": "2026.12.16-21.07.32",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FED836F0B40 index=39645 serial=3091 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FED66E49D80 index=42827 serial=3226 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -726,7 +816,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				}
 			],
 			"warnings": 0,
@@ -739,10 +829,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.005537301301956177,
-			"dateTime": "2026.12.12-08.05.04",
+			"duration": 0.004875298589468002,
+			"dateTime": "2026.12.16-21.07.32",
 			"entries": [
 				{
 					"event": {
@@ -753,18 +843,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DE3990 index=42905 serial=3258 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -775,18 +865,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DE3990 index=42905 serial=3258 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -797,18 +887,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DDE330 index=42906 serial=3263 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -819,18 +909,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DDE330 index=42906 serial=3263 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -841,18 +931,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DE0990 index=42907 serial=3268 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -863,18 +953,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE26DE0990 index=42907 serial=3268 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -885,18 +975,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE66F0B000 index=42908 serial=3273 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -907,29 +997,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
+						"message": "Preserved: address=00007FEE66F0B000 index=42908 serial=3273 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
-				},
-				{
-					"event": {
-						"type": "Info",
-						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
-						"context": "",
-						"artifact": "00000000000000000000000000000000"
-					},
-					"filename": "",
-					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -940,7 +1019,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -951,7 +1030,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -962,7 +1041,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.16-21.07.32"
 				}
 			],
 			"warnings": 0,
@@ -975,32 +1065,32 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 0.004715699702501297,
-			"dateTime": "2026.12.12-08.05.04",
+			"duration": 0.0036940984427928925,
+			"dateTime": "2026.12.16-21.07.32",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FEDA6FCCA80 index=42993 serial=3300 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
+						"message": "Preserved: address=00007FEDA6FCCA80 index=42993 serial=3300 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				},
 				{
 					"event": {
@@ -1011,7 +1101,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.04"
+					"timestamp": "2026.12.16-21.07.32"
 				}
 			],
 			"warnings": 0,
@@ -1024,10 +1114,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0337212085723877,
-			"dateTime": "2026.12.12-08.05.04",
+			"duration": 1.0241920948028564,
+			"dateTime": "2026.12.16-21.07.32",
 			"entries": [
 				{
 					"event": {
@@ -1038,7 +1128,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.05"
+					"timestamp": "2026.12.16-21.07.33"
 				},
 				{
 					"event": {
@@ -1049,7 +1139,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.05"
+					"timestamp": "2026.12.16-21.07.33"
 				},
 				{
 					"event": {
@@ -1060,7 +1150,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.05"
+					"timestamp": "2026.12.16-21.07.33"
 				},
 				{
 					"event": {
@@ -1071,7 +1161,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.05"
+					"timestamp": "2026.12.16-21.07.33"
 				},
 				{
 					"event": {
@@ -1082,7 +1172,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.05"
+					"timestamp": "2026.12.16-21.07.33"
 				}
 			],
 			"warnings": 0,
@@ -1095,10 +1185,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.034423589706421,
-			"dateTime": "2026.12.12-08.05.05",
+			"duration": 1.015223741531372,
+			"dateTime": "2026.12.16-21.07.33",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1110,10 +1200,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0486985445022583,
-			"dateTime": "2026.12.12-08.05.06",
+			"duration": 1.0149282217025757,
+			"dateTime": "2026.12.16-21.07.34",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1125,10 +1215,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.024821400642395,
-			"dateTime": "2026.12.12-08.05.07",
+			"duration": 1.013981580734253,
+			"dateTime": "2026.12.16-21.07.35",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1140,10 +1230,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0134596824645996,
-			"dateTime": "2026.12.12-08.05.08",
+			"duration": 1.0175740718841553,
+			"dateTime": "2026.12.16-21.07.36",
 			"entries": [
 				{
 					"event": {
@@ -1154,7 +1244,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				},
 				{
 					"event": {
@@ -1165,7 +1255,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				},
 				{
 					"event": {
@@ -1176,18 +1266,18 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				},
 				{
 					"event": {
 						"type": "Info",
-						"message": "Generic accepted distinct B: A=00007FEC8377D5C0 weakHash=38754 name=HorizonTweenEvent_2147481258 B=00007FEC837508A0 weakHash=38754 name=HorizonTweenEvent_2147481256",
+						"message": "Generic accepted distinct B: A=00007FECA6DF1320 weakHash=43883 name=HorizonTweenEvent_2147481059 B=00007FECA6DE5000 weakHash=43883 name=HorizonTweenEvent_2147481057",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				},
 				{
 					"event": {
@@ -1198,7 +1288,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				},
 				{
 					"event": {
@@ -1209,7 +1299,7 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.09"
+					"timestamp": "2026.12.16-21.07.37"
 				}
 			],
 			"warnings": 0,
@@ -1222,10 +1312,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0101126432418823,
-			"dateTime": "2026.12.12-08.05.09",
+			"duration": 1.0147827863693237,
+			"dateTime": "2026.12.16-21.07.37",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1237,10 +1327,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0127358436584473,
-			"dateTime": "2026.12.12-08.05.10",
+			"duration": 1.013708233833313,
+			"dateTime": "2026.12.16-21.07.38",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1252,10 +1342,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0081833600997925,
-			"dateTime": "2026.12.12-08.05.11",
+			"duration": 1.0140964984893799,
+			"dateTime": "2026.12.16-21.07.39",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1267,21 +1357,21 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0095144510269165,
-			"dateTime": "2026.12.12-08.05.12",
+			"duration": 1.015146255493164,
+			"dateTime": "2026.12.16-21.07.40",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Before: A=00007FED836236C0 index=39584 serial=3194 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1",
+						"message": "Before: A=00007FED66E4FD80 index=42802 serial=3329 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1",
 						"context": "",
 						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.13"
+					"timestamp": "2026.12.16-21.07.41"
 				},
 				{
 					"event": {
@@ -1292,9 +1382,69 @@
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.12-08.05.13"
+					"timestamp": "2026.12.16-21.07.41"
 				}
 			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Admission",
+			"fullTestPath": "Plugin.UnitTests.HorizonTween.Channel.Admission",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0135301351547241,
+			"dateTime": "2026.12.16-21.07.41",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Easing",
+			"fullTestPath": "Plugin.UnitTests.HorizonTween.Channel.Easing",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.0154211521148682,
+			"dateTime": "2026.12.16-21.07.42",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FloatTiming",
+			"fullTestPath": "Plugin.UnitTests.HorizonTween.Channel.FloatTiming",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 1.01595938205719,
+			"dateTime": "2026.12.16-21.07.43",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReflectedSurface",
+			"fullTestPath": "Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"6035EB2846E1D21DCD443DB6E2508F08"
+			],
+			"duration": 0.004905499517917633,
+			"dateTime": "2026.12.16-21.07.44",
+			"entries": [],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": []
@@ -1305,10 +1455,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.072258710861206,
-			"dateTime": "2026.12.12-08.05.13",
+			"duration": 1.0158512592315674,
+			"dateTime": "2026.12.16-21.07.44",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1320,10 +1470,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"19C6593A4075A29285893485372BBC8E"
+				"6035EB2846E1D21DCD443DB6E2508F08"
 			],
-			"duration": 1.0166703462600708,
-			"dateTime": "2026.12.12-08.05.14",
+			"duration": 1.011671781539917,
+			"dateTime": "2026.12.16-21.07.45",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,

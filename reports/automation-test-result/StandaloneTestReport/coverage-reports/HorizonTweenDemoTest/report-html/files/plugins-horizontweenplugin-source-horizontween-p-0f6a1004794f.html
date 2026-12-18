@@ -304,7 +304,7 @@ tbody tr:hover td {
         <h1>UHorizonTweenEvent</h1>
         <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Event/HorizonTweenEvent.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 72.53%</span></div>
+      <div class="chip-row"><span class="chip">Line: 68.97%</span></div>
     </header>
     
 <nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>UHorizonTweenEvent</span></nav>
@@ -313,7 +313,7 @@ tbody tr:hover td {
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonTweenPlugin/Source/HorizonTween</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-warn">72.53%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">68.97%</div></div>
     
   </div>
 </section>
@@ -401,122 +401,122 @@ tbody tr:hover td {
   <td>16</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TweenSystemWeakPtr = InTweenSystem;</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	if (ChannelState)</pre></td>
+</tr><tr class="source-neutral">
   <td>17</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>18</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>19</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>20</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TweenSystemWeakPtr = InTweenSystem;</pre></td>
+</tr><tr class="source-covered">
+  <td>21</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>22</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>21</td>
+  <td>23</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::SetEventStatus(ETweenEvent InEventStatus)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>22</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>23</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>24</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	EventStatus = InEventStatus;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>25</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::SetEventStatus(ETweenEvent InEventStatus)</pre></td>
+</tr><tr class="source-uncovered">
   <td>26</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-uncovered">
-  <td>27</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (EventStatus == ETweenEvent::InitProcess)</pre></td>
-</tr><tr class="source-neutral">
-  <td>28</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>29</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		DelayCurrentDuration = 0.0f;</pre></td>
-</tr><tr class="source-neutral">
-  <td>30</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
-  <td>31</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (EventStatus == ETweenEvent::Finished)</pre></td>
-</tr><tr class="source-neutral">
-  <td>32</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>33</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TweenFinished();</pre></td>
-</tr><tr class="source-neutral">
-  <td>34</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
-  <td>35</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>36</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>37</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>bool UHorizonTweenEvent::CompleteCurrentIteration()</pre></td>
-</tr><tr class="source-uncovered">
-  <td>38</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
 </tr><tr class="source-uncovered">
+  <td>27</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>28</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (ChannelState)</pre></td>
+</tr><tr class="source-neutral">
+  <td>29</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>30</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>31</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
+  <td>32</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EventStatus = InEventStatus;</pre></td>
+</tr><tr class="source-neutral">
+  <td>33</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
+  <td>35</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (EventStatus == ETweenEvent::InitProcess)</pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>37</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		DelayCurrentDuration = 0.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>38</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>39</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (CurrentNumOfLoop &lt; TNumericLimits&lt;int32&gt;::Max())</pre></td>
+  <td><pre>	if (EventStatus == ETweenEvent::Finished)</pre></td>
 </tr><tr class="source-neutral">
   <td>40</td>
   <td class="blame-cell no-blame"></td>
@@ -526,47 +526,47 @@ tbody tr:hover td {
   <td>41</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentNumOfLoop += 1;</pre></td>
+  <td><pre>		TweenFinished();</pre></td>
 </tr><tr class="source-neutral">
   <td>42</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-uncovered">
   <td>43</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>44</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	// Zero and negative loop counts intentionally repeat forever.</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>bool UHorizonTweenEvent::CompleteCurrentIteration()</pre></td>
+</tr><tr class="source-uncovered">
+  <td>46</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (TweenEventParam.NumOfLoop &lt;= 0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>46</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>47</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		bTweenLoopNotificationPending = true;</pre></td>
+  <td><pre>	if (CurrentNumOfLoop &lt; TNumericLimits&lt;int32&gt;::Max())</pre></td>
 </tr><tr class="source-neutral">
   <td>48</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetEventStatus(ETweenEvent::InitProcess);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>49</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return false;</pre></td>
+  <td><pre>		CurrentNumOfLoop += 1;</pre></td>
 </tr><tr class="source-neutral">
   <td>50</td>
   <td class="blame-cell no-blame"></td>
@@ -577,341 +577,341 @@ tbody tr:hover td {
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-neutral">
   <td>52</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	// Zero and negative loop counts intentionally repeat forever.</pre></td>
+</tr><tr class="source-uncovered">
+  <td>53</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (CurrentNumOfLoop &gt;= TweenEventParam.NumOfLoop)</pre></td>
+  <td><pre>	if (TweenEventParam.NumOfLoop &lt;= 0)</pre></td>
 </tr><tr class="source-neutral">
-  <td>53</td>
+  <td>54</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>54</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentNumOfLoop = TweenEventParam.NumOfLoop;</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-neutral">
   <td>55</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetEventStatus(ETweenEvent::Finished);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		bTweenLoopNotificationPending = true;</pre></td>
+</tr><tr class="source-neutral">
   <td>56</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return true;</pre></td>
+  <td><pre>		SetEventStatus(ETweenEvent::InitProcess);</pre></td>
 </tr><tr class="source-neutral">
   <td>57</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		return false;</pre></td>
 </tr><tr class="source-neutral">
   <td>58</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>59</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ensureMsgf(CurrentNumOfLoop &lt; TweenEventParam.NumOfLoop, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>60</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bTweenLoopNotificationPending = true;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-uncovered">
-  <td>61</td>
+  <td>60</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
+  <td><pre>	if (CurrentNumOfLoop &gt;= TweenEventParam.NumOfLoop)</pre></td>
 </tr><tr class="source-neutral">
-  <td>62</td>
+  <td>61</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return false;</pre></td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>62</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentNumOfLoop = TweenEventParam.NumOfLoop;</pre></td>
 </tr><tr class="source-uncovered">
   <td>63</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		SetEventStatus(ETweenEvent::Finished);</pre></td>
+</tr><tr class="source-uncovered">
   <td>64</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return true;</pre></td>
 </tr><tr class="source-neutral">
   <td>65</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Play()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
   <td>66</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>67</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	ensureMsgf(CurrentNumOfLoop &lt; TweenEventParam.NumOfLoop, TEXT(&quot;oops! something error&quot;));</pre></td>
+</tr><tr class="source-neutral">
   <td>68</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (EventStatus == ETweenEvent::Finished)</pre></td>
+  <td><pre>	bTweenLoopNotificationPending = true;</pre></td>
 </tr><tr class="source-neutral">
   <td>69</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
+</tr><tr class="source-uncovered">
   <td>70</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (!TweenSystemWeakPtr.IsExplicitlyNull())</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return false;</pre></td>
+</tr><tr class="source-uncovered">
   <td>71</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>72</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			auto pTweenSystem = TweenSystemWeakPtr.Get();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>73</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (!pTweenSystem || !pTweenSystem-&gt;TryPrepareFinishedReplay(this))</pre></td>
+  <td><pre>void UHorizonTweenEvent::Play()</pre></td>
 </tr><tr class="source-neutral">
   <td>74</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>75</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				return;</pre></td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
 </tr><tr class="source-neutral">
   <td>76</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>	if (ChannelState)</pre></td>
 </tr><tr class="source-neutral">
   <td>77</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>78</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		PlayChannel();</pre></td>
+</tr><tr class="source-neutral">
   <td>79</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentAlpha = 0.0f;</pre></td>
-</tr><tr class="source-neutral">
-  <td>80</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentDuration = 0.0f;</pre></td>
-</tr><tr class="source-covered">
-  <td>81</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentNumOfLoop = 0;</pre></td>
-</tr><tr class="source-covered">
-  <td>82</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		bTweenLoopNotificationPending = false;</pre></td>
-</tr><tr class="source-neutral">
-  <td>83</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
-  <td>84</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
-</tr><tr class="source-covered">
-  <td>85</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Resume();</pre></td>
-</tr><tr class="source-covered">
-  <td>86</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>87</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Stop()</pre></td>
-</tr><tr class="source-neutral">
-  <td>88</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>89</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-neutral">
-  <td>90</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
-</tr><tr class="source-neutral">
-  <td>91</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TweenStart();</pre></td>
-</tr><tr class="source-neutral">
-  <td>92</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TweenUpdate();</pre></td>
-</tr><tr class="source-neutral">
-  <td>93</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Pause();</pre></td>
-</tr><tr class="source-neutral">
-  <td>94</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>95</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>96</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>97</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Pause()</pre></td>
-</tr><tr class="source-covered">
-  <td>98</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
-  <td>99</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-neutral">
-  <td>100</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bPause = true;</pre></td>
-</tr><tr class="source-covered">
-  <td>101</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>102</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Resume()</pre></td>
-</tr><tr class="source-covered">
-  <td>103</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
-  <td>104</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-neutral">
-  <td>105</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bPause = false;</pre></td>
-</tr><tr class="source-covered">
-  <td>106</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>107</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>108</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Finish(bool bTweenToEnd)</pre></td>
-</tr><tr class="source-covered">
-  <td>109</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
-  <td>110</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-covered">
-  <td>111</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (bFinishTransitionInProgress)</pre></td>
-</tr><tr class="source-neutral">
-  <td>112</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>113</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
-  <td>114</td>
+  <td>80</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
-  <td>115</td>
+  <td>81</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (EventStatus == ETweenEvent::Finished)</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!TweenSystemWeakPtr.IsExplicitlyNull())</pre></td>
+</tr><tr class="source-neutral">
+  <td>84</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			auto pTweenSystem = TweenSystemWeakPtr.Get();</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			if (!pTweenSystem || !pTweenSystem-&gt;TryPrepareFinishedReplay(this))</pre></td>
+</tr><tr class="source-neutral">
+  <td>87</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>88</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>89</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>90</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>91</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentAlpha = 0.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentDuration = 0.0f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentNumOfLoop = 0;</pre></td>
+</tr><tr class="source-neutral">
+  <td>95</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bTweenLoopNotificationPending = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>96</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>97</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
+</tr><tr class="source-neutral">
+  <td>98</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	Resume();</pre></td>
+</tr><tr class="source-neutral">
+  <td>99</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>100</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::Stop()</pre></td>
+</tr><tr class="source-neutral">
+  <td>101</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>102</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-neutral">
+  <td>103</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (ChannelState)</pre></td>
+</tr><tr class="source-neutral">
+  <td>104</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>105</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		StopChannel();</pre></td>
+</tr><tr class="source-neutral">
+  <td>106</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>107</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>108</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	SetEventStatus(ETweenEvent::InitProcess);</pre></td>
+</tr><tr class="source-neutral">
+  <td>109</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TweenStart();</pre></td>
+</tr><tr class="source-neutral">
+  <td>110</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	TweenUpdate();</pre></td>
+</tr><tr class="source-neutral">
+  <td>111</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	Pause();</pre></td>
+</tr><tr class="source-neutral">
+  <td>112</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>113</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>114</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>115</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::Pause()</pre></td>
 </tr><tr class="source-covered">
   <td>116</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TGuardValue&lt;bool&gt; FinishTransitionGuard(bFinishTransitionInProgress, true);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>117</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
 </tr><tr class="source-covered">
   <td>118</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (bTweenToEnd) </pre></td>
+  <td><pre>	if (!ChannelState || FindCurrentChannelManager())</pre></td>
 </tr><tr class="source-neutral">
   <td>119</td>
   <td class="blame-cell no-blame"></td>
@@ -921,337 +921,337 @@ tbody tr:hover td {
   <td>120</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentDuration = TweenEventParam.Duration;</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		bPause = true;</pre></td>
+</tr><tr class="source-neutral">
   <td>121</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (TweenEventParam.PlayMode == EHorizonTweenPlayMode::Forward)</pre></td>
-</tr><tr class="source-neutral">
-  <td>122</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>123</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			CurrentAlpha = 1.0f;</pre></td>
-</tr><tr class="source-neutral">
-  <td>124</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
-</tr><tr class="source-covered">
-  <td>125</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>126</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		else</pre></td>
-</tr><tr class="source-neutral">
-  <td>127</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>128</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			CurrentAlpha = 0.0f;</pre></td>
-</tr><tr class="source-neutral">
-  <td>129</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-covered">
-  <td>130</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		TweenUpdate();</pre></td>
-</tr><tr class="source-neutral">
-  <td>131</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
 </tr><tr class="source-covered">
-  <td>132</td>
+  <td>122</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	SetEventStatus(ETweenEvent::Finished);</pre></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>123</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::Resume()</pre></td>
+</tr><tr class="source-covered">
+  <td>124</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>125</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-covered">
+  <td>126</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (!ChannelState || FindCurrentChannelManager())</pre></td>
+</tr><tr class="source-neutral">
+  <td>127</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>128</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		bPause = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>129</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>130</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>131</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>132</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::Finish(bool bTweenToEnd)</pre></td>
 </tr><tr class="source-covered">
   <td>133</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>134</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>135</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>float UHorizonTweenEvent::GetCurrentAlpha() </pre></td>
-</tr><tr class="source-uncovered">
-  <td>136</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
+  <td>134</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-covered">
+  <td>135</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (ChannelState)</pre></td>
+</tr><tr class="source-neutral">
+  <td>136</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>137</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return FMath::Clamp(CurrentAlpha, 0.0f, 1.0f);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		FinishChannel(bTweenToEnd);</pre></td>
+</tr><tr class="source-neutral">
   <td>138</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>139</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>140</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (bFinishTransitionInProgress)</pre></td>
 </tr><tr class="source-neutral">
   <td>141</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::SetCurrentAlpha(float InNewAlpha)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
   <td>142</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
   <td>143</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
   <td>144</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentAlpha = FMath::Clamp(InNewAlpha, 0.0f, 1.0f);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>145</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	TGuardValue&lt;bool&gt; FinishTransitionGuard(bFinishTransitionInProgress, true);</pre></td>
 </tr><tr class="source-neutral">
   <td>146</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>147</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::Processing(float InDeltaTime)</pre></td>
+  <td><pre>	if (bTweenToEnd) </pre></td>
 </tr><tr class="source-neutral">
   <td>148</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>149</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		CurrentDuration = TweenEventParam.Duration;</pre></td>
+</tr><tr class="source-covered">
   <td>150</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (bPause) {return;}</pre></td>
+  <td><pre>		if (TweenEventParam.PlayMode == EHorizonTweenPlayMode::Forward)</pre></td>
 </tr><tr class="source-neutral">
   <td>151</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>152</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (bFreeze)</pre></td>
+  <td><pre>			CurrentAlpha = 1.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>153</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>			</pre></td>
+</tr><tr class="source-covered">
   <td>154</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		TweenUpdate(); </pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>155</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return;</pre></td>
+  <td><pre>		else</pre></td>
 </tr><tr class="source-neutral">
   <td>156</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>157</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>			CurrentAlpha = 0.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>158</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto eventStatus = GetEventStatus();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-covered">
   <td>159</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (eventStatus == ETweenEvent::InitProcess) </pre></td>
+  <td><pre>		TweenUpdate();</pre></td>
 </tr><tr class="source-neutral">
   <td>160</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>161</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	SetEventStatus(ETweenEvent::Finished);</pre></td>
+</tr><tr class="source-covered">
   <td>162</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		DelayCurrentDuration += InDeltaTime;</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>163</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (CurrentNumOfLoop == 0)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>164</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>float UHorizonTweenEvent::GetCurrentAlpha() </pre></td>
+</tr><tr class="source-uncovered">
   <td>165</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (DelayCurrentDuration &gt;= TweenEventParam.DelayInit)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>166</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return FMath::Clamp(CurrentAlpha, 0.0f, 1.0f);</pre></td>
+</tr><tr class="source-uncovered">
   <td>167</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				TweenStart();</pre></td>
+  <td><pre>};</pre></td>
 </tr><tr class="source-neutral">
   <td>168</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				SetEventStatus(ETweenEvent::Processing);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>169</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>170</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::SetCurrentAlpha(float InNewAlpha)</pre></td>
+</tr><tr class="source-uncovered">
   <td>171</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		else </pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>172</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-uncovered">
   <td>173</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (DelayCurrentDuration &gt;= TweenEventParam.DelayLoop)</pre></td>
+  <td><pre>	if (ChannelState)</pre></td>
 </tr><tr class="source-neutral">
   <td>174</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>175</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				TweenStart();</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>176</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				SetEventStatus(ETweenEvent::Processing);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
   <td>177</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	CurrentAlpha = FMath::Clamp(InNewAlpha, 0.0f, 1.0f);</pre></td>
+</tr><tr class="source-uncovered">
   <td>178</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (bTweenLoopNotificationPending)</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>179</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>180</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				bTweenLoopNotificationPending = false;</pre></td>
+  <td><pre>void UHorizonTweenEvent::Processing(float InDeltaTime)</pre></td>
 </tr><tr class="source-neutral">
   <td>181</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				TweenLoop();</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>182</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
 </tr><tr class="source-neutral">
   <td>183</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>	if (ChannelState)</pre></td>
 </tr><tr class="source-neutral">
   <td>184</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>185</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
+  <td><pre>		ProcessChannel(InDeltaTime);</pre></td>
 </tr><tr class="source-neutral">
   <td>186</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>187</td>
   <td class="blame-cell no-blame"></td>
@@ -1261,237 +1261,237 @@ tbody tr:hover td {
   <td>188</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	else if (eventStatus == ETweenEvent::Processing)</pre></td>
+  <td><pre>	if (bPause) {return;}</pre></td>
 </tr><tr class="source-neutral">
   <td>189</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>190</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		do {</pre></td>
+  <td><pre>	if (bFreeze)</pre></td>
 </tr><tr class="source-neutral">
   <td>191</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			TweenUpdate();</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>192</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (GetEventStatus() != ETweenEvent::Processing)</pre></td>
+  <td><pre>		TweenUpdate(); </pre></td>
 </tr><tr class="source-neutral">
   <td>193</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>194</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				// A synchronous update callback can explicitly finish the event.</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>195</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				// That request must win over automatic iteration completion.</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>196</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
+  <td><pre>	auto eventStatus = GetEventStatus();</pre></td>
 </tr><tr class="source-neutral">
   <td>197</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>	if (eventStatus == ETweenEvent::InitProcess) </pre></td>
 </tr><tr class="source-neutral">
   <td>198</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>199</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (CurrentAlpha &gt; 1.0f || CurrentAlpha &lt; 0) {</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>200</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				if (CompleteCurrentIteration())</pre></td>
+  <td><pre>		DelayCurrentDuration += InDeltaTime;</pre></td>
 </tr><tr class="source-neutral">
   <td>201</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
+  <td><pre>		if (CurrentNumOfLoop == 0)</pre></td>
 </tr><tr class="source-neutral">
   <td>202</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>203</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
+  <td><pre>			if (DelayCurrentDuration &gt;= TweenEventParam.DelayInit)</pre></td>
 </tr><tr class="source-neutral">
   <td>204</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>205</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				TweenStart();</pre></td>
 </tr><tr class="source-neutral">
   <td>206</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				SetEventStatus(ETweenEvent::Processing);</pre></td>
 </tr><tr class="source-neutral">
   <td>207</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			CurrentDuration += InDeltaTime;</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>208</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>209</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (TweenEventParam.Duration &gt; KINDA_SMALL_NUMBER)</pre></td>
+  <td><pre>		else </pre></td>
 </tr><tr class="source-neutral">
   <td>210</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>211</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				switch (TweenEventParam.PlayMode) {</pre></td>
+  <td><pre>			if (DelayCurrentDuration &gt;= TweenEventParam.DelayLoop)</pre></td>
 </tr><tr class="source-neutral">
   <td>212</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenPlayMode::Forward:</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>213</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
+  <td><pre>				TweenStart();</pre></td>
 </tr><tr class="source-neutral">
   <td>214</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						CurrentAlpha = CurrentDuration / TweenEventParam.Duration;</pre></td>
+  <td><pre>				SetEventStatus(ETweenEvent::Processing);</pre></td>
 </tr><tr class="source-neutral">
   <td>215</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>216</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
+  <td><pre>			if (bTweenLoopNotificationPending)</pre></td>
 </tr><tr class="source-neutral">
   <td>217</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenPlayMode::Reverse:</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>218</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
+  <td><pre>				bTweenLoopNotificationPending = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>219</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						CurrentAlpha = 1 - (CurrentDuration / TweenEventParam.Duration);</pre></td>
+  <td><pre>				TweenLoop();</pre></td>
 </tr><tr class="source-neutral">
   <td>220</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>221</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>222</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					case EHorizonTweenPlayMode::PingPong:</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>223</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					{</pre></td>
+  <td><pre>	</pre></td>
 </tr><tr class="source-neutral">
   <td>224</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						float halfAlpha = CurrentDuration / TweenEventParam.Duration;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>225</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						if (halfAlpha &lt;= 0.5f) {</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>226</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>							CurrentAlpha = halfAlpha / 0.5f; //normalize to 1</pre></td>
+  <td><pre>	else if (eventStatus == ETweenEvent::Processing)</pre></td>
 </tr><tr class="source-neutral">
   <td>227</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						}</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>228</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						else {</pre></td>
+  <td><pre>		do {</pre></td>
 </tr><tr class="source-neutral">
   <td>229</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>							CurrentAlpha = 1 - ((halfAlpha - 0.5f) / 0.5f); //reverse action</pre></td>
+  <td><pre>			TweenUpdate();</pre></td>
 </tr><tr class="source-neutral">
   <td>230</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>						}</pre></td>
+  <td><pre>			if (GetEventStatus() != ETweenEvent::Processing)</pre></td>
 </tr><tr class="source-neutral">
   <td>231</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					}</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>232</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					break;</pre></td>
+  <td><pre>				// A synchronous update callback can explicitly finish the event.</pre></td>
 </tr><tr class="source-neutral">
   <td>233</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				// That request must win over automatic iteration completion.</pre></td>
 </tr><tr class="source-neutral">
   <td>234</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
+  <td><pre>				break;</pre></td>
 </tr><tr class="source-neutral">
   <td>235</td>
   <td class="blame-cell no-blame"></td>
@@ -1501,242 +1501,242 @@ tbody tr:hover td {
   <td>236</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			else</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>237</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>			if (CurrentAlpha &gt; 1.0f || CurrentAlpha &lt; 0) {</pre></td>
 </tr><tr class="source-neutral">
   <td>238</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				// Advance beyond the terminal boundary without dividing by zero.</pre></td>
+  <td><pre>				if (CompleteCurrentIteration())</pre></td>
 </tr><tr class="source-neutral">
   <td>239</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				// GetCurrentAlpha clamps the public value, and the next Processing</pre></td>
+  <td><pre>				{</pre></td>
 </tr><tr class="source-neutral">
   <td>240</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				// call uses the existing completion transition exactly once.</pre></td>
+  <td><pre>					break;</pre></td>
 </tr><tr class="source-neutral">
   <td>241</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				CurrentAlpha = TweenEventParam.PlayMode == EHorizonTweenPlayMode::Forward</pre></td>
+  <td><pre>				}</pre></td>
 </tr><tr class="source-neutral">
   <td>242</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					? 1.0f + KINDA_SMALL_NUMBER</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>243</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					: -KINDA_SMALL_NUMBER;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>244</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>245</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		} while(0);</pre></td>
+  <td><pre>			CurrentDuration += InDeltaTime;</pre></td>
 </tr><tr class="source-neutral">
   <td>246</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>247</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>			if (TweenEventParam.Duration &gt; KINDA_SMALL_NUMBER)</pre></td>
 </tr><tr class="source-neutral">
   <td>248</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>249</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				switch (TweenEventParam.PlayMode) {</pre></td>
 </tr><tr class="source-neutral">
   <td>250</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>					case EHorizonTweenPlayMode::Forward:</pre></td>
 </tr><tr class="source-neutral">
   <td>251</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::TweenStart()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					{</pre></td>
+</tr><tr class="source-neutral">
   <td>252</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>						CurrentAlpha = CurrentDuration / TweenEventParam.Duration;</pre></td>
+</tr><tr class="source-neutral">
   <td>253</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					}</pre></td>
+</tr><tr class="source-neutral">
   <td>254</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenStart)</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					break;</pre></td>
+</tr><tr class="source-neutral">
   <td>255</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentDuration = 0.0f;</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					case EHorizonTweenPlayMode::Reverse:</pre></td>
+</tr><tr class="source-neutral">
   <td>256</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (TweenEventParam.PlayMode == EHorizonTweenPlayMode::Reverse) </pre></td>
+  <td><pre>					{</pre></td>
 </tr><tr class="source-neutral">
   <td>257</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>						CurrentAlpha = 1 - (CurrentDuration / TweenEventParam.Duration);</pre></td>
+</tr><tr class="source-neutral">
   <td>258</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentAlpha = 1.0f;</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					}</pre></td>
+</tr><tr class="source-neutral">
   <td>259</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>					break;</pre></td>
 </tr><tr class="source-neutral">
   <td>260</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	else</pre></td>
+  <td><pre>					case EHorizonTweenPlayMode::PingPong:</pre></td>
 </tr><tr class="source-neutral">
   <td>261</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>					{</pre></td>
 </tr><tr class="source-neutral">
   <td>262</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		CurrentAlpha = 0.0f;</pre></td>
+  <td><pre>						float halfAlpha = CurrentDuration / TweenEventParam.Duration;</pre></td>
 </tr><tr class="source-neutral">
   <td>263</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>						if (halfAlpha &lt;= 0.5f) {</pre></td>
+</tr><tr class="source-neutral">
   <td>264</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenStartNative.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>							CurrentAlpha = halfAlpha / 0.5f; //normalize to 1</pre></td>
+</tr><tr class="source-neutral">
   <td>265</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenStart.Broadcast(this);</pre></td>
+  <td><pre>						}</pre></td>
 </tr><tr class="source-neutral">
   <td>266</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>						else {</pre></td>
 </tr><tr class="source-neutral">
   <td>267</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
+  <td><pre>							CurrentAlpha = 1 - ((halfAlpha - 0.5f) / 0.5f); //reverse action</pre></td>
 </tr><tr class="source-neutral">
   <td>268</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>						}</pre></td>
+</tr><tr class="source-neutral">
   <td>269</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>					}</pre></td>
 </tr><tr class="source-neutral">
   <td>270</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::TweenUpdate()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					break;</pre></td>
+</tr><tr class="source-neutral">
   <td>271</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>272</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>				}</pre></td>
+</tr><tr class="source-neutral">
   <td>273</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenUpdate)</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
   <td>274</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenUpdateNative.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			else</pre></td>
+</tr><tr class="source-neutral">
   <td>275</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenUpdate.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
   <td>276</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>				// Advance beyond the terminal boundary without dividing by zero.</pre></td>
 </tr><tr class="source-neutral">
   <td>277</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::TweenLoop()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>				// GetCurrentAlpha clamps the public value, and the next Processing</pre></td>
+</tr><tr class="source-neutral">
   <td>278</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>				// call uses the existing completion transition exactly once.</pre></td>
+</tr><tr class="source-neutral">
   <td>279</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>				CurrentAlpha = TweenEventParam.PlayMode == EHorizonTweenPlayMode::Forward</pre></td>
+</tr><tr class="source-neutral">
   <td>280</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenLoop)</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>					? 1.0f + KINDA_SMALL_NUMBER</pre></td>
+</tr><tr class="source-neutral">
   <td>281</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (TweenEventParam.bPauseOnTweenLoop)</pre></td>
+  <td><pre>					: -KINDA_SMALL_NUMBER;</pre></td>
 </tr><tr class="source-neutral">
   <td>282</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
   <td>283</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		Pause();</pre></td>
+  <td><pre>		} while(0);</pre></td>
 </tr><tr class="source-neutral">
   <td>284</td>
   <td class="blame-cell no-blame"></td>
@@ -1747,16 +1747,16 @@ tbody tr:hover td {
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-covered">
+</tr><tr class="source-neutral">
   <td>286</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenLoopNative.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
   <td>287</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenLoop.Broadcast(this);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>288</td>
   <td class="blame-cell no-blame"></td>
@@ -1766,62 +1766,62 @@ tbody tr:hover td {
   <td>289</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTweenEvent::TweenStart()</pre></td>
+</tr><tr class="source-covered">
   <td>290</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>291</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>292</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTweenEvent::TweenFinished()</pre></td>
-</tr><tr class="source-covered">
-  <td>293</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
 </tr><tr class="source-covered">
-  <td>294</td>
+  <td>291</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
 </tr><tr class="source-covered">
-  <td>295</td>
+  <td>292</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenFinished)</pre></td>
+  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenStart)</pre></td>
+</tr><tr class="source-covered">
+  <td>293</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	CurrentDuration = 0.0f;</pre></td>
+</tr><tr class="source-covered">
+  <td>294</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (TweenEventParam.PlayMode == EHorizonTweenPlayMode::Reverse) </pre></td>
+</tr><tr class="source-neutral">
+  <td>295</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-covered">
   <td>296</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenFinishedNative.Broadcast(this);</pre></td>
+  <td><pre>		CurrentAlpha = 1.0f;</pre></td>
 </tr><tr class="source-covered">
   <td>297</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnTweenFinished.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
   <td>298</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (IsFinished() &amp;&amp; TweenSystemWeakPtr.IsValid())</pre></td>
+  <td><pre>	else</pre></td>
 </tr><tr class="source-neutral">
   <td>299</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+</tr><tr class="source-neutral">
   <td>300</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		TweenSystemWeakPtr-&gt;MarkAsPendingKill(this);</pre></td>
+  <td><pre>		CurrentAlpha = 0.0f;</pre></td>
 </tr><tr class="source-neutral">
   <td>301</td>
   <td class="blame-cell no-blame"></td>
@@ -1831,12 +1831,12 @@ tbody tr:hover td {
   <td>302</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	OnTweenStartNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
   <td>303</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	OnTweenStart.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>304</td>
   <td class="blame-cell no-blame"></td>
@@ -1846,9 +1846,199 @@ tbody tr:hover td {
   <td>305</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>//==========================================</pre></td>
+  <td><pre>	</pre></td>
 </tr><tr class="source-neutral">
   <td>306</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>307</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>308</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::TweenUpdate()</pre></td>
+</tr><tr class="source-covered">
+  <td>309</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>310</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-covered">
+  <td>311</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenUpdate)</pre></td>
+</tr><tr class="source-covered">
+  <td>312</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenUpdateNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>313</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenUpdate.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>314</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>315</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::TweenLoop()</pre></td>
+</tr><tr class="source-covered">
+  <td>316</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>317</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-covered">
+  <td>318</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenLoop)</pre></td>
+</tr><tr class="source-covered">
+  <td>319</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (TweenEventParam.bPauseOnTweenLoop)</pre></td>
+</tr><tr class="source-neutral">
+  <td>320</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>321</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Pause();</pre></td>
+</tr><tr class="source-neutral">
+  <td>322</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>323</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>324</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenLoopNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>325</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenLoop.Broadcast(this);</pre></td>
+</tr><tr class="source-neutral">
+  <td>326</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>327</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>328</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>329</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>330</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTweenEvent::TweenFinished()</pre></td>
+</tr><tr class="source-covered">
+  <td>331</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>332</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	HORIZONTWEEN_CHECK_GAME_THREAD();</pre></td>
+</tr><tr class="source-covered">
+  <td>333</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	DECLARE_HORIZONTWEEN_QUICK_SCOPE_CYCLE_COUNTER(UHorizonTweenEvent, TweenFinished)</pre></td>
+</tr><tr class="source-covered">
+  <td>334</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenFinishedNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>335</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnTweenFinished.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>336</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (IsFinished() &amp;&amp; TweenSystemWeakPtr.IsValid())</pre></td>
+</tr><tr class="source-neutral">
+  <td>337</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>338</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		TweenSystemWeakPtr-&gt;MarkAsPendingKill(this);</pre></td>
+</tr><tr class="source-neutral">
+  <td>339</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>340</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>341</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>342</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>343</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>//==========================================</pre></td>
+</tr><tr class="source-neutral">
+  <td>344</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>

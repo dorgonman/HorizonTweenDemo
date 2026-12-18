@@ -7,6 +7,12 @@
     <EndTestTime>0</EndTestTime>
     <ElapsedMinutes>0.00</ElapsedMinutes>
     <TestList>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence</Test>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle</Test>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.Reentry</Test>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.Teardown</Test>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.WidgetControls</Test>
+      <Test>Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation</Test>
       <Test>Plugin.SmokeTest.HorizonTween.Module.Accessor</Test>
       <Test>Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle</Test>
       <Test>Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy</Test>
@@ -44,16 +50,20 @@
       <Test>Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval</Test>
       <Test>Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained</Test>
       <Test>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected</Test>
+      <Test>Plugin.UnitTests.HorizonTween.Channel.Admission</Test>
+      <Test>Plugin.UnitTests.HorizonTween.Channel.Easing</Test>
+      <Test>Plugin.UnitTests.HorizonTween.Channel.FloatTiming</Test>
+      <Test>Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface</Test>
       <Test>Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult</Test>
       <Test>Plugin.UnitTests.HorizonTween.TweenFloatEvent.CheckAlphaResult</Test>
     </TestList>
     <Test Status="passed">
-      <Name>Plugin.SmokeTest.HorizonTween.Module.Accessor</Name>
-      <Path>Accessor</Path>
-      <FullName>Plugin.SmokeTest.HorizonTween.Module.Accessor</FullName>
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence</Name>
+      <Path>FinalUpdatePrecedence</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001663602888584137</Value>
+          <Value>1.0098425149917603</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -71,10 +81,184 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001663602888584137</ExecutionTime>
+      <ExecutionTime>1.0098425149917603</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle</Name>
+      <Path>FloatLifecycle</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0142509937286377</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0142509937286377</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.Reentry</Name>
+      <Path>Reentry</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.Reentry</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0156515836715698</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0156515836715698</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.Teardown</Name>
+      <Path>Teardown</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.Teardown</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0198200941085815</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0198200941085815</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.WidgetControls</Name>
+      <Path>WidgetControls</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.WidgetControls</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0139435529708862</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0139435529708862</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation</Name>
+      <Path>WidgetTranslation</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0188498497009277</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0188498497009277</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.SmokeTest.HorizonTween.Module.Accessor</Name>
+      <Path>Accessor</Path>
+      <FullName>Plugin.SmokeTest.HorizonTween.Module.Accessor</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.004759099334478378</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.004759099334478378</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle</Name>
@@ -82,7 +266,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0114829540252686</Value>
+          <Value>1.0175349712371826</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -100,10 +284,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0114829540252686</ExecutionTime>
+      <ExecutionTime>1.0175349712371826</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy</Name>
@@ -111,7 +295,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0024101994931697845</Value>
+          <Value>0.003368701785802841</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -129,10 +313,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0024101994931697845</ExecutionTime>
+      <ExecutionTime>0.003368701785802841</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedCallbackPlayAcrossModes</Name>
@@ -140,7 +324,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedCallbackPlayAcrossModes</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017115995287895203</Value>
+          <Value>0.004178699105978012</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -158,10 +342,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017115995287895203</ExecutionTime>
+      <ExecutionTime>0.004178699105978012</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedPlayFreshReplay</Name>
@@ -169,7 +353,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedPlayFreshReplay</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0021913014352321625</Value>
+          <Value>0.004493199288845062</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -187,10 +371,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0021913014352321625</ExecutionTime>
+      <ExecutionTime>0.004493199288845062</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishReentrancy</Name>
@@ -198,7 +382,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.FinishReentrancy</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0027156025171279907</Value>
+          <Value>0.005298197269439697</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -216,10 +400,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0027156025171279907</ExecutionTime>
+      <ExecutionTime>0.005298197269439697</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.InfiniteFinishedReplayResetsLoopCount</Name>
@@ -227,7 +411,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.InfiniteFinishedReplayResetsLoopCount</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0016244985163211823</Value>
+          <Value>0.0060079991817474365</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -245,10 +429,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0016244985163211823</ExecutionTime>
+      <ExecutionTime>0.0060079991817474365</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationInfinite</Name>
@@ -256,7 +440,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationInfinite</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0019600987434387207</Value>
+          <Value>0.004308201372623444</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -274,10 +458,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0019600987434387207</ExecutionTime>
+      <ExecutionTime>0.004308201372623444</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationTiming</Name>
@@ -285,7 +469,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationTiming</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.002010200172662735</Value>
+          <Value>0.005160696804523468</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -303,10 +487,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.002010200172662735</ExecutionTime>
+      <ExecutionTime>0.005160696804523468</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopPauseResume</Name>
@@ -314,7 +498,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.LoopPauseResume</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0028195008635520935</Value>
+          <Value>0.005169600248336792</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -332,10 +516,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0028195008635520935</ExecutionTime>
+      <ExecutionTime>0.005169600248336792</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.NonFinishedPlayRearms</Name>
@@ -343,7 +527,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.NonFinishedPlayRearms</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017343014478683472</Value>
+          <Value>0.005254700779914856</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -361,10 +545,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017343014478683472</ExecutionTime>
+      <ExecutionTime>0.005254700779914856</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationFiniteCompletes</Name>
@@ -372,7 +556,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationFiniteCompletes</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.003852400928735733</Value>
+          <Value>0.002066299319267273</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -390,10 +574,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.003852400928735733</ExecutionTime>
+      <ExecutionTime>0.002066299319267273</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationInfiniteAdvances</Name>
@@ -401,7 +585,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationInfiniteAdvances</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0029877983033657074</Value>
+          <Value>0.0020646005868911743</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -419,10 +603,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0029877983033657074</ExecutionTime>
+      <ExecutionTime>0.0020646005868911743</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveDurationLifecycleControl</Name>
@@ -430,7 +614,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveDurationLifecycleControl</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017820000648498535</Value>
+          <Value>0.0020749010145664215</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -448,10 +632,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017820000648498535</ExecutionTime>
+      <ExecutionTime>0.0020749010145664215</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveFiniteReachOrExceedCompletes</Name>
@@ -459,7 +643,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveFiniteReachOrExceedCompletes</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0021681971848011017</Value>
+          <Value>0.00571339949965477</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -477,10 +661,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0021681971848011017</ExecutionTime>
+      <ExecutionTime>0.00571339949965477</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenEvent.UpdateFinishWins</Name>
@@ -488,7 +672,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenEvent.UpdateFinishWins</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017541013658046722</Value>
+          <Value>0.006075400859117508</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -506,10 +690,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017541013658046722</ExecutionTime>
+      <ExecutionTime>0.006075400859117508</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FactoryNullForwarding</Name>
@@ -517,7 +701,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FactoryNullForwarding</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.015950098633766174</Value>
+          <Value>0.006525497883558273</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -529,17 +713,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836F8000 index=38992 serial=2827 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+          <Value>[Info] Preserved: address=00007FED66FEA000 index=42158 serial=2962 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.015950098633766174</ExecutionTime>
+      <ExecutionTime>0.006525497883558273</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatActive</Name>
@@ -547,7 +731,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatActive</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.00534839928150177</Value>
+          <Value>0.006447300314903259</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -559,17 +743,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED83871900 index=39061 serial=2853 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66FEA480 index=42229 serial=2988 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.00534839928150177</ExecutionTime>
+      <ExecutionTime>0.006447300314903259</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDelayed</Name>
@@ -577,7 +761,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDelayed</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.00425579771399498</Value>
+          <Value>0.006187897175550461</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -589,17 +773,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836DDD80 index=39130 serial=2879 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66E5AB40 index=42300 serial=3014 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.00425579771399498</ExecutionTime>
+      <ExecutionTime>0.006187897175550461</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDrainedLive</Name>
@@ -607,7 +791,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDrainedLive</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.005618501454591751</Value>
+          <Value>0.005191899836063385</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -619,18 +803,18 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
-[Info] Preserved: address=00007FED836E7000 index=39199 serial=2905 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66E496C0 index=42371 serial=3040 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
+[Info] Preserved: address=00007FED66E496C0 index=42371 serial=3040 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=1/1 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.005618501454591751</ExecutionTime>
+      <ExecutionTime>0.005191899836063385</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFinishedRetained</Name>
@@ -638,7 +822,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFinishedRetained</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.032192397862672806</Value>
+          <Value>0.004984501749277115</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -650,17 +834,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836D0240 index=39268 serial=2931 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66E42000 index=42442 serial=3066 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1
 [Info] Callbacks: Start=2/2 Update=5/5 Loop=0/0 Finished=2/2</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.032192397862672806</ExecutionTime>
+      <ExecutionTime>0.004984501749277115</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFrozen</Name>
@@ -668,7 +852,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFrozen</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.004910897463560104</Value>
+          <Value>0.00639139860868454</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -680,17 +864,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836DD6C0 index=39337 serial=2957 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66E58000 index=42513 serial=3092 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=6/6 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.004910897463560104</ExecutionTime>
+      <ExecutionTime>0.00639139860868454</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPaused</Name>
@@ -698,7 +882,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPaused</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.010144799947738647</Value>
+          <Value>0.004653800278902054</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -710,17 +894,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836DD480 index=39408 serial=2983 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FED66E396C0 index=42584 serial=3118 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.010144799947738647</ExecutionTime>
+      <ExecutionTime>0.004653800278902054</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPendingAdd</Name>
@@ -728,7 +912,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPendingAdd</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.004487399011850357</Value>
+          <Value>0.004500601440668106</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -740,17 +924,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836E5480 index=39477 serial=3009 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+          <Value>[Info] Preserved: address=00007FED66FF2000 index=42655 serial=3144 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.004487399011850357</ExecutionTime>
+      <ExecutionTime>0.004500601440668106</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.NamespaceControls</Name>
@@ -758,7 +942,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.NamespaceControls</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0297015979886055</Value>
+          <Value>0.004124399274587631</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -770,10 +954,10 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
-[Info] Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+          <Value>[Info] Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=2/2 Loop=0/0 Finished=1/1
-[Info] Preserved: address=00007FED836E6D80 index=39548 serial=3037 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FED66E50B40 index=42728 serial=3172 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
@@ -784,10 +968,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0297015979886055</ExecutionTime>
+      <ExecutionTime>0.004124399274587631</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.ReentrantSetterPreservesIncumbent</Name>
@@ -795,7 +979,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.ReentrantSetterPreservesIncumbent</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.004651300609111786</Value>
+          <Value>0.004522301256656647</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -807,17 +991,17 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FED836F0B40 index=39645 serial=3091 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+          <Value>[Info] Preserved: address=00007FED66E49D80 index=42827 serial=3226 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.004651300609111786</ExecutionTime>
+      <ExecutionTime>0.004522301256656647</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.SplineAdapterAliases</Name>
@@ -825,7 +1009,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.SplineAdapterAliases</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.005537301301956177</Value>
+          <Value>0.004875298589468002</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -838,21 +1022,21 @@
         </NamedMeasurement>
         <Measurement>
           <Value>[Info] Spline adapter: Base/Actor
-[Info] Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DE3990 index=42905 serial=3258 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Base/Component
-[Info] Preserved: address=00007FEE436C5660 index=39721 serial=3123 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DE3990 index=42905 serial=3258 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Actor/Actor
-[Info] Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DDE330 index=42906 serial=3263 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Actor/Component
-[Info] Preserved: address=00007FEE436C5990 index=39722 serial=3128 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DDE330 index=42906 serial=3263 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Scene/Actor
-[Info] Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DE0990 index=42907 serial=3268 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Scene/Component
-[Info] Preserved: address=00007FEE436C5CC0 index=39723 serial=3133 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE26DE0990 index=42907 serial=3268 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Widget/Actor
-[Info] Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE66F0B000 index=42908 serial=3273 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Widget/Component
-[Info] Preserved: address=00007FEE436C6000 index=39724 serial=3138 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE66F0B000 index=42908 serial=3273 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
@@ -862,10 +1046,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.005537301301956177</ExecutionTime>
+      <ExecutionTime>0.004875298589468002</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.WidgetInputAndOutput</Name>
@@ -873,7 +1057,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.WidgetInputAndOutput</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.004715699702501297</Value>
+          <Value>0.0036940984427928925</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -885,18 +1069,18 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
-[Info] Preserved: address=00007FEDC389ED20 index=39807 serial=3165 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+          <Value>[Info] Preserved: address=00007FEDA6FCCA80 index=42993 serial=3300 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+[Info] Preserved: address=00007FEDA6FCCA80 index=42993 serial=3300 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.004715699702501297</ExecutionTime>
+      <ExecutionTime>0.0036940984427928925</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.CollectedManagerFinishedReplayIsNoOp</Name>
@@ -904,7 +1088,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.CollectedManagerFinishedReplayIsNoOp</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0337212085723877</Value>
+          <Value>1.0241920948028564</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -926,10 +1110,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0337212085723877</ExecutionTime>
+      <ExecutionTime>1.0241920948028564</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished</Name>
@@ -937,7 +1121,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.034423589706421</Value>
+          <Value>1.015223741531372</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -955,10 +1139,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.034423589706421</ExecutionTime>
+      <ExecutionTime>1.015223741531372</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick</Name>
@@ -966,7 +1150,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0486985445022583</Value>
+          <Value>1.0149282217025757</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -984,10 +1168,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0486985445022583</ExecutionTime>
+      <ExecutionTime>1.0149282217025757</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp</Name>
@@ -995,7 +1179,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.024821400642395</Value>
+          <Value>1.013981580734253</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1013,10 +1197,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.024821400642395</ExecutionTime>
+      <ExecutionTime>1.013981580734253</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.GenericSameLogicalNamePendingRemoval</Name>
@@ -1024,7 +1208,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.GenericSameLogicalNamePendingRemoval</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0134596824645996</Value>
+          <Value>1.0175740718841553</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1039,7 +1223,7 @@
           <Value>[Info] Pending snapshot: PendingKillTweenEvenList count=1
 [Info] Pending snapshot: PendingAddTweenEvenList count=1
 [Info] Pending snapshot: PendingKillTweenEvenList count=1
-[Info] Generic accepted distinct B: A=00007FEC8377D5C0 weakHash=38754 name=HorizonTweenEvent_2147481258 B=00007FEC837508A0 weakHash=38754 name=HorizonTweenEvent_2147481256
+[Info] Generic accepted distinct B: A=00007FECA6DF1320 weakHash=43883 name=HorizonTweenEvent_2147481059 B=00007FECA6DE5000 weakHash=43883 name=HorizonTweenEvent_2147481057
 [Info] Pending snapshot: PendingAddTweenEvenList count=0
 [Info] Pending snapshot: PendingKillTweenEvenList count=0</Value>
         </Measurement>
@@ -1047,10 +1231,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0134596824645996</ExecutionTime>
+      <ExecutionTime>1.0175740718841553</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained</Name>
@@ -1058,7 +1242,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0101126432418823</Value>
+          <Value>1.0147827863693237</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1076,10 +1260,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0101126432418823</ExecutionTime>
+      <ExecutionTime>1.0147827863693237</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval</Name>
@@ -1087,7 +1271,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0127358436584473</Value>
+          <Value>1.013708233833313</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1105,10 +1289,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0127358436584473</ExecutionTime>
+      <ExecutionTime>1.013708233833313</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained</Name>
@@ -1116,7 +1300,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0081833600997925</Value>
+          <Value>1.0140964984893799</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1134,10 +1318,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0081833600997925</ExecutionTime>
+      <ExecutionTime>1.0140964984893799</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected</Name>
@@ -1145,7 +1329,7 @@
       <FullName>Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0095144510269165</Value>
+          <Value>1.015146255493164</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1157,17 +1341,133 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Before: A=00007FED836236C0 index=39584 serial=3194 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1
+          <Value>[Info] Before: A=00007FED66E4FD80 index=42802 serial=3329 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1
 [Info] After: returned=0000000000000000 A Start=1 Update=0 Loop=0 nativeFinished=1 dynamicFinished=1; B Start=0 Update=0 Loop=0 Finished=0; Add=1/1 active=0</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0095144510269165</ExecutionTime>
+      <ExecutionTime>1.015146255493164</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonTween.Channel.Admission</Name>
+      <Path>Admission</Path>
+      <FullName>Plugin.UnitTests.HorizonTween.Channel.Admission</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0135301351547241</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0135301351547241</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonTween.Channel.Easing</Name>
+      <Path>Easing</Path>
+      <FullName>Plugin.UnitTests.HorizonTween.Channel.Easing</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.0154211521148682</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.0154211521148682</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonTween.Channel.FloatTiming</Name>
+      <Path>FloatTiming</Path>
+      <FullName>Plugin.UnitTests.HorizonTween.Channel.FloatTiming</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>1.01595938205719</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>1.01595938205719</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface</Name>
+      <Path>ReflectedSurface</Path>
+      <FullName>Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.004905499517917633</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.004905499517917633</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult</Name>
@@ -1175,7 +1475,7 @@
       <FullName>Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.072258710861206</Value>
+          <Value>1.0158512592315674</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1193,10 +1493,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.072258710861206</ExecutionTime>
+      <ExecutionTime>1.0158512592315674</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonTween.TweenFloatEvent.CheckAlphaResult</Name>
@@ -1204,7 +1504,7 @@
       <FullName>Plugin.UnitTests.HorizonTween.TweenFloatEvent.CheckAlphaResult</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0166703462600708</Value>
+          <Value>1.011671781539917</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1222,10 +1522,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0166703462600708</ExecutionTime>
+      <ExecutionTime>1.011671781539917</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-12T08:05:53Z</StartTime>
-      <EndTime>2026-12-12T08:05:53Z</EndTime>
+      <StartTime>2026-12-16T21:08:25Z</StartTime>
+      <EndTime>2026-12-16T21:08:25Z</EndTime>
     </Test>
   </Testing>
 </Site>

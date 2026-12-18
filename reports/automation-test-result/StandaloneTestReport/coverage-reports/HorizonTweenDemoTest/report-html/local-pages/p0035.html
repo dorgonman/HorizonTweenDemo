@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UHorizonTweenSceneComponentColorFromToEvent Coverage</title>
+  <title>FHorizonTweenModuleAccessorTest Coverage</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -301,13 +301,13 @@ tbody tr:hover td {
     <header class="hero">
       <div>
         <p class="eyebrow">Kano C++ Test Reports</p>
-        <h1>UHorizonTweenSceneComponentColorFromToEvent</h1>
-        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Public/Event/HorizonTweenSceneComponentEvent.h · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+        <h1>FHorizonTweenModuleAccessorTest</h1>
+        <p>Plugins/HorizonTweenPlugin/Source/HorizonTween/Private/Tests/SmokeTests.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
       <div class="chip-row"><span class="chip">Line: 100.00%</span></div>
     </header>
     
-<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>UHorizonTweenSceneComponentColorFromToEvent</span></nav>
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Plugins/HorizonTweenPlugin/Source/HorizonTween</a><span class="sep">/</span><span>FHorizonTweenModuleAccessorTest</span></nav>
 
 <section class="section">
   <h2>File overview</h2>
@@ -326,87 +326,87 @@ tbody tr:hover td {
   <td>1</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Created by dorgon, All Rights Reserved.</pre></td>
+  <td><pre>#include &quot;Tests/HorizonTweenAutomationCommon.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>2</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// Date of intended publication: 2019/08/01</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>3</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// email: dorgonman@hotmail.com</pre></td>
+  <td><pre>#if WITH_DEV_AUTOMATION_TESTS</pre></td>
 </tr><tr class="source-neutral">
   <td>4</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>// blog: dorgon.horizon-studio.net</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>5</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;HorizonTweenModule.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>6</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#pragma once</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>7</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,5,0)</pre></td>
 </tr><tr class="source-neutral">
   <td>8</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;Event/HorizonTweenEvent.h&quot;</pre></td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
 </tr><tr class="source-neutral">
   <td>9</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;Param/Implement/HorizonTweenEventImplementSceneComponentParam.h&quot;</pre></td>
+  <td><pre>	FHorizonTweenModuleAccessorTest,</pre></td>
 </tr><tr class="source-neutral">
   <td>10</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#include &quot;HorizonTweenSceneComponentEvent.generated.h&quot;</pre></td>
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.Module.Accessor&quot;,</pre></td>
 </tr><tr class="source-neutral">
   <td>11</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::SmokeFilter)</pre></td>
 </tr><tr class="source-neutral">
   <td>12</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>#else</pre></td>
+</tr><tr class="source-covered">
   <td>13</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
 </tr><tr class="source-neutral">
   <td>14</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentEvent : public UHorizonTweenEvent</pre></td>
+  <td><pre>	FHorizonTweenModuleAccessorTest,</pre></td>
 </tr><tr class="source-neutral">
   <td>15</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	&quot;Plugin.SmokeTest.HorizonTween.Module.Accessor&quot;,</pre></td>
+</tr><tr class="source-covered">
   <td>16</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
+  <td><pre>	EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::SmokeFilter)</pre></td>
 </tr><tr class="source-neutral">
   <td>17</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
+  <td><pre>#endif</pre></td>
 </tr><tr class="source-neutral">
   <td>18</td>
   <td class="blame-cell no-blame"></td>
@@ -416,1597 +416,77 @@ tbody tr:hover td {
   <td>19</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>bool FHorizonTweenModuleAccessorTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-covered">
   <td>20</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	void SetSceneComponentMovable(const THorizonTweenEventParameter&amp; InParamImpl)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>21</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>	TestTrue(TEXT(&quot;Registered HorizonTween module is available&quot;), IHorizonTweenModule::IsAvailable());</pre></td>
 </tr><tr class="source-neutral">
   <td>22</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid())</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>23</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
+  <td><pre>	IHorizonTweenModule* RegisteredModule =</pre></td>
 </tr><tr class="source-neutral">
   <td>24</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		FModuleManager::GetModulePtr&lt;IHorizonTweenModule&gt;(TEXT(&quot;HorizonTween&quot;));</pre></td>
+</tr><tr class="source-covered">
   <td>25</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			InParamImpl.TweenTargetWeakPtr-&gt;Mobility = EComponentMobility::Movable;</pre></td>
+  <td><pre>	TestNotNull(TEXT(&quot;Registered HorizonTween module can be resolved&quot;), RegisteredModule);</pre></td>
 </tr><tr class="source-neutral">
   <td>26</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>27</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	IHorizonTweenModule&amp; AccessorModule = IHorizonTweenModule::Get();</pre></td>
+</tr><tr class="source-covered">
   <td>28</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>	TestTrue(TEXT(&quot;Public accessor returns the registered module&quot;), &amp;AccessorModule == RegisteredModule);</pre></td>
 </tr><tr class="source-neutral">
   <td>29</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>30</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	FVector GetSceneComponentLocation(const THorizonTweenEventParameter&amp; InParamImpl)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return true;</pre></td>
+</tr><tr class="source-covered">
   <td>31</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>32</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		FVector result;</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>33</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>34</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>35</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType)</pre></td>
-</tr><tr class="source-neutral">
-  <td>36</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>37</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>38</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>39</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetRelativeTransform().GetTranslation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>40</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>41</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>42</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>43</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>44</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetComponentLocation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>45</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>46</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>47</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>48</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>49</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>50</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>51</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>52</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		return result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>53</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>54</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>55</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>56</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>57</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
-  <td>58</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetSceneComponentLocation(THorizonTweenEventParameter&amp; InParamImpl, const FVector&amp; InNewLocation)</pre></td>
-</tr><tr class="source-neutral">
-  <td>59</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>60</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>61</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>62</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			ETeleportType teleportType = InParamImpl.TransformParam.bTeleport ?</pre></td>
-</tr><tr class="source-neutral">
-  <td>63</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ETeleportType::TeleportPhysics : ETeleportType::None;</pre></td>
-</tr><tr class="source-neutral">
-  <td>64</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType)</pre></td>
-</tr><tr class="source-neutral">
-  <td>65</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>66</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>67</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>68</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetRelativeLocation(InNewLocation,</pre></td>
-</tr><tr class="source-neutral">
-  <td>69</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					InParamImpl.TransformParam.bSweep,</pre></td>
-</tr><tr class="source-neutral">
-  <td>70</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					&amp;InParamImpl.TransformParam.SweepHitResult, teleportType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>71</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>72</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>73</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>74</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>75</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>76</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetWorldLocation(InNewLocation,</pre></td>
-</tr><tr class="source-neutral">
-  <td>77</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					InParamImpl.TransformParam.bSweep,</pre></td>
-</tr><tr class="source-neutral">
-  <td>78</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					&amp;InParamImpl.TransformParam.SweepHitResult, teleportType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>79</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>80</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>81</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>82</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>83</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>84</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>85</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>86</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			UHorizonTweenFunctionLibrary::ProcessCollision(this, InParamImpl.TransformParam);</pre></td>
-</tr><tr class="source-neutral">
-  <td>87</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>88</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>89</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>90</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>91</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>92</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>93</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
-  <td>94</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FRotator GetSceneComponentRotation(THorizonTweenEventParameter&amp; InParamImpl)</pre></td>
-</tr><tr class="source-neutral">
-  <td>95</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>96</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		FRotator result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>97</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid())</pre></td>
-</tr><tr class="source-neutral">
-  <td>98</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>99</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType)</pre></td>
-</tr><tr class="source-neutral">
-  <td>100</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>101</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>102</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>103</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetRelativeTransform().GetRotation().Rotator();</pre></td>
-</tr><tr class="source-neutral">
-  <td>104</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>105</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>106</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>107</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>108</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetComponentRotation();</pre></td>
-</tr><tr class="source-neutral">
-  <td>109</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>110</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>111</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>112</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>113</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>114</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>115</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>116</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		return result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>117</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>118</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>119</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>120</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
-  <td>121</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetSceneComponentRotation(THorizonTweenEventParameter&amp; InParamImpl, FRotator&amp; InNewRotator)</pre></td>
-</tr><tr class="source-neutral">
-  <td>122</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>123</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid())</pre></td>
-</tr><tr class="source-neutral">
-  <td>124</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>125</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			ETeleportType teleportType = InParamImpl.TransformParam.bTeleport ?</pre></td>
-</tr><tr class="source-neutral">
-  <td>126</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ETeleportType::TeleportPhysics : ETeleportType::None;</pre></td>
-</tr><tr class="source-neutral">
-  <td>127</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType)</pre></td>
-</tr><tr class="source-neutral">
-  <td>128</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>129</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>130</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>131</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetRelativeRotation(InNewRotator,</pre></td>
-</tr><tr class="source-neutral">
-  <td>132</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					InParamImpl.TransformParam.bSweep,</pre></td>
-</tr><tr class="source-neutral">
-  <td>133</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					&amp;InParamImpl.TransformParam.SweepHitResult, teleportType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>134</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>135</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>136</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>137</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>138</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetWorldRotation(InNewRotator,</pre></td>
-</tr><tr class="source-neutral">
-  <td>139</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					InParamImpl.TransformParam.bSweep,</pre></td>
-</tr><tr class="source-neutral">
-  <td>140</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					&amp;InParamImpl.TransformParam.SweepHitResult, teleportType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>141</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>142</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>143</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>144</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>145</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>146</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>147</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>148</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			UHorizonTweenFunctionLibrary::ProcessCollision(this, InParamImpl.TransformParam);</pre></td>
-</tr><tr class="source-neutral">
-  <td>149</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>150</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>151</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>152</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
-  <td>153</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FVector GetSceneComponentScale(const THorizonTweenEventParameter&amp; InParamImpl) </pre></td>
-</tr><tr class="source-neutral">
-  <td>154</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>155</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		FVector result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>156</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>157</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>158</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>159</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>160</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetRelativeTransform().GetScale3D();</pre></td>
-</tr><tr class="source-neutral">
-  <td>161</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>162</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>163</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>164</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>165</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				result = InParamImpl.TweenTargetWeakPtr-&gt;GetComponentScale();</pre></td>
-</tr><tr class="source-neutral">
-  <td>166</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>167</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>168</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>169</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! something error&quot;));</pre></td>
-</tr><tr class="source-neutral">
-  <td>170</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>171</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>172</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>173</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		return result;</pre></td>
-</tr><tr class="source-neutral">
-  <td>174</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>175</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>176</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	template &lt;typename THorizonTweenEventParameter&gt;</pre></td>
-</tr><tr class="source-neutral">
-  <td>177</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetSceneComponentScale(THorizonTweenEventParameter&amp; InParamImpl, const FVector&amp; InNewScale) </pre></td>
-</tr><tr class="source-neutral">
-  <td>178</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>179</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (InParamImpl.TweenTargetWeakPtr.IsValid()) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>180</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			switch (InParamImpl.TransformParam.CoordinateSpaceType) {</pre></td>
-</tr><tr class="source-neutral">
-  <td>181</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::Local:</pre></td>
-</tr><tr class="source-neutral">
-  <td>182</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>183</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetRelativeScale3D(InNewScale);</pre></td>
-</tr><tr class="source-neutral">
-  <td>184</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>185</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>186</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			case EHorizonTweenCoordinateSpace::World:</pre></td>
-</tr><tr class="source-neutral">
-  <td>187</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>188</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				InParamImpl.TweenTargetWeakPtr-&gt;SetWorldScale3D(InNewScale);</pre></td>
-</tr><tr class="source-neutral">
-  <td>189</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>190</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>191</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>192</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>193</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>194</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>195</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
-  <td>196</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>197</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>198</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>199</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
-</tr><tr class="source-neutral">
-  <td>200</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentMoveFromToEvent : public UHorizonTweenSceneComponentEvent</pre></td>
-</tr><tr class="source-neutral">
-  <td>201</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>202</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>203</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
-</tr><tr class="source-neutral">
-  <td>204</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		HORIZON_TWEEN_EVENT_GENERATED_BODY(</pre></td>
-</tr><tr class="source-neutral">
-  <td>205</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			UHorizonTweenSceneComponentMoveFromToEvent, </pre></td>
-</tr><tr class="source-neutral">
-  <td>206</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			FHorizonTweenEventSceneComponentMoveFromToParameters)</pre></td>
-</tr><tr class="source-neutral">
-  <td>207</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>208</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
-  <td>209</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>210</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FVector GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>211</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>212</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// for Blueprint</pre></td>
-</tr><tr class="source-neutral">
-  <td>213</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>214</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentMoveFromToParameters&amp; GetEventParamImpl(){return EventParamImpl;};</pre></td>
-</tr><tr class="source-neutral">
-  <td>215</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
-</tr><tr class="source-neutral">
-  <td>216</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenStart() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>217</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenUpdate() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>218</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>219</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>private:</pre></td>
-</tr><tr class="source-neutral">
-  <td>220</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TOptional&lt;FVector&gt; DefaultValue;</pre></td>
-</tr><tr class="source-neutral">
-  <td>221</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
-  <td>222</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>223</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
-</tr><tr class="source-neutral">
-  <td>224</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentRotatorFromToEvent : </pre></td>
-</tr><tr class="source-neutral">
-  <td>225</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	public UHorizonTweenSceneComponentEvent</pre></td>
-</tr><tr class="source-neutral">
-  <td>226</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>227</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>228</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
-</tr><tr class="source-neutral">
-  <td>229</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZON_TWEEN_EVENT_GENERATED_BODY(UHorizonTweenSceneComponentRotatorFromToEvent,</pre></td>
-</tr><tr class="source-neutral">
-  <td>230</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		FHorizonTweenEventSceneComponentRotatorFromToParameters)</pre></td>
-</tr><tr class="source-neutral">
-  <td>231</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>232</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>233</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
-  <td>234</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>235</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FRotator GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>236</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>237</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// for Blueprint</pre></td>
-</tr><tr class="source-neutral">
-  <td>238</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>239</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentRotatorFromToParameters&amp; GetEventParamImpl(){return EventParamImpl;};</pre></td>
-</tr><tr class="source-neutral">
-  <td>240</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
-</tr><tr class="source-neutral">
-  <td>241</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenStart() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>242</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenUpdate() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>243</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>244</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>private:</pre></td>
-</tr><tr class="source-neutral">
-  <td>245</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TOptional&lt;FRotator&gt; DefaultValue;</pre></td>
-</tr><tr class="source-neutral">
-  <td>246</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
-  <td>247</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>248</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>249</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>250</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>251</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>252</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
-</tr><tr class="source-neutral">
-  <td>253</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentScaleFromToEvent :</pre></td>
-</tr><tr class="source-neutral">
-  <td>254</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	public UHorizonTweenSceneComponentEvent</pre></td>
-</tr><tr class="source-neutral">
-  <td>255</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>256</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>257</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
-</tr><tr class="source-neutral">
-  <td>258</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZON_TWEEN_EVENT_GENERATED_BODY(</pre></td>
-</tr><tr class="source-neutral">
-  <td>259</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UHorizonTweenSceneComponentScaleFromToEvent, </pre></td>
-</tr><tr class="source-neutral">
-  <td>260</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentScaleFromToParameters)</pre></td>
-</tr><tr class="source-neutral">
-  <td>261</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>262</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
-  <td>263</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>264</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FVector GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>265</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// for Blueprint</pre></td>
-</tr><tr class="source-neutral">
-  <td>266</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>267</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentScaleFromToParameters&amp; GetEventParamImpl(){return EventParamImpl;};</pre></td>
-</tr><tr class="source-neutral">
-  <td>268</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
-</tr><tr class="source-neutral">
-  <td>269</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenStart() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>270</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenUpdate() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>271</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>272</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>private:</pre></td>
-</tr><tr class="source-neutral">
-  <td>273</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TOptional&lt;FVector&gt; DefaultValue;</pre></td>
-</tr><tr class="source-neutral">
-  <td>274</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
-  <td>275</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>276</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>277</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>278</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>279</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>280</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>281</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>282</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
-</tr><tr class="source-neutral">
-  <td>283</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentColorFromToEvent :</pre></td>
-</tr><tr class="source-neutral">
-  <td>284</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	public UHorizonTweenSceneComponentEvent</pre></td>
-</tr><tr class="source-neutral">
-  <td>285</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>286</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>287</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
-</tr><tr class="source-covered">
-  <td>288</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZON_TWEEN_EVENT_GENERATED_BODY(</pre></td>
-</tr><tr class="source-neutral">
-  <td>289</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		UHorizonTweenSceneComponentColorFromToEvent,</pre></td>
-</tr><tr class="source-neutral">
-  <td>290</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		FHorizonTweenEventSceneComponentColorFromToParameters)</pre></td>
-</tr><tr class="source-neutral">
-  <td>291</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>292</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>293</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
-  <td>294</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>295</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FLinearColor GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>296</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// for Blueprint</pre></td>
-</tr><tr class="source-neutral">
-  <td>297</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>298</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentColorFromToParameters&amp; GetEventParamImpl(){return EventParamImpl;};</pre></td>
-</tr><tr class="source-neutral">
-  <td>299</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
-</tr><tr class="source-neutral">
-  <td>300</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenStart() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>301</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenUpdate() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>302</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>303</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>private:</pre></td>
-</tr><tr class="source-neutral">
-  <td>304</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	TOptional&lt;FLinearColor&gt; DefaultValue;</pre></td>
-</tr><tr class="source-neutral">
-  <td>305</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
-</tr><tr class="source-neutral">
-  <td>306</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>307</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>308</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>309</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>310</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>311</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UCLASS()</pre></td>
-</tr><tr class="source-neutral">
-  <td>312</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>class HORIZONTWEEN_API UHorizonTweenSceneComponentMoveSplinePathEvent :</pre></td>
-</tr><tr class="source-neutral">
-  <td>313</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	public UHorizonTweenSceneComponentEvent</pre></td>
-</tr><tr class="source-neutral">
-  <td>314</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>315</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>316</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	GENERATED_BODY()</pre></td>
-</tr><tr class="source-neutral">
-  <td>317</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	HORIZON_TWEEN_EVENT_GENERATED_BODY(</pre></td>
-</tr><tr class="source-neutral">
-  <td>318</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		UHorizonTweenSceneComponentMoveSplinePathEvent,</pre></td>
-</tr><tr class="source-neutral">
-  <td>319</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		FHorizonTweenEventSceneComponentMoveSplinePathParameters)</pre></td>
-</tr><tr class="source-neutral">
-  <td>320</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>public:</pre></td>
-</tr><tr class="source-neutral">
-  <td>321</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>322</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	float GetCurrentLerp();</pre></td>
-</tr><tr class="source-neutral">
-  <td>323</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>324</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// for Blueprint</pre></td>
-</tr><tr class="source-neutral">
-  <td>325</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	UFUNCTION(BlueprintPure, Category = &quot;HorizonPlugin|Tween|Event&quot;)</pre></td>
-</tr><tr class="source-neutral">
-  <td>326</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	FHorizonTweenEventSceneComponentMoveSplinePathParameters&amp; GetEventParamImpl(){return EventParamImpl;};</pre></td>
-</tr><tr class="source-neutral">
-  <td>327</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>protected:</pre></td>
-</tr><tr class="source-neutral">
-  <td>328</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenStart() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>329</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	virtual void TweenUpdate() override;</pre></td>
-</tr><tr class="source-neutral">
-  <td>330</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>331</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>private:</pre></td>
-</tr><tr class="source-neutral">
-  <td>332</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetTranslation(float InTime, USplineComponent* InSplineComponent,</pre></td>
-</tr><tr class="source-neutral">
-  <td>333</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ESplineCoordinateSpace::Type InSplineCoordinateSpaceType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>334</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetRotation(float InTime, USplineComponent* InSplineComponent,</pre></td>
-</tr><tr class="source-neutral">
-  <td>335</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ESplineCoordinateSpace::Type InSplineCoordinateSpaceType);</pre></td>
-</tr><tr class="source-neutral">
-  <td>336</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	void SetScale(float InTime, USplineComponent* InSplineComponent);</pre></td>
-</tr><tr class="source-neutral">
-  <td>337</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>};</pre></td>
+  <td><pre>#endif // WITH_DEV_AUTOMATION_TESTS</pre></td>
 </tr></tbody>
   </table>
 </section>
@@ -2014,8 +494,8 @@ tbody tr:hover td {
 <section class="section">
   <h2>Source lookup</h2>
   <p>Status: <strong>embedded</strong></p>
-  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Public\Event\HorizonTweenSceneComponentEvent.h</code></p>
-  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Public\Event\HorizonTweenSceneComponentEvent.h</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Public\Event\HorizonTweenSceneComponentEvent.h</code></li></ul></details>
+  <p>Resolved path hint: <code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Tests\SmokeTests.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Plugins\HorizonTweenPlugin\Source\HorizonTween\Private\Tests\SmokeTests.cpp</code></li><li><code>C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package\Source\HorizonTween\Private\Tests\SmokeTests.cpp</code></li></ul></details>
 </section>
 <p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/plugins-horizontweenplugin-source-horizontween-867da80f2b0e.html">Back to module</a></p>
 
