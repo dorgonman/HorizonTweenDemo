@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<coverage line-rate="0.5424" branch-rate="0.0000" complexity="118128" version="1.9" timestamp="1797455273" lines-covered="2464" lines-valid="4543" branches-covered="0" branches-valid="0">
+<coverage line-rate="0.5424" branch-rate="0.0000" complexity="117963" version="1.9" timestamp="1798097999" lines-covered="2464" lines-valid="4543" branches-covered="0" branches-valid="0">
   <packages><package line-rate="0.8846" branch-rate="0.0000" complexity="13" name="HorizonTweenDemo.Automation" lines-covered="23" lines-valid="26" branches-covered="0" branches-valid="0">
       <classes><class line-rate="1.0000" branch-rate="0.0000" complexity="1" name="UnrealGame.HorizonTweenDemoTestConfig" filename="Build/Script/HorizonTweenDemo.Automation/HorizonTweenDemoTest.cs" lines-covered="7" lines-valid="7" branches-covered="0" branches-valid="0">
           <methods>

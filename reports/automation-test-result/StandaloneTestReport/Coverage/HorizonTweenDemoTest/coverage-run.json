@@ -1,15 +1,15 @@
 {
   "outputs": {
-    "cobertura.xml": "dc3ea1e0e954615f479ef11ffa20d4ba2266862411f89c5c9f3928814b88764e",
-    "coverage-usability.txt": "b55a2c888b81a50fbd1214ba709b5ce46e1e1cfe1f04888c79fb261767969f5a",
-    "report-html/index.html": "529c62b407fe18cb68d46823a59dded5b1b8b93e8238c0f9841c0a3e54e7a271",
+    "cobertura.xml": "ea585bb3eb390974da48a17eb813e0d3f8cb178e65b03f1064c1f4c6ed666890",
+    "coverage-usability.txt": "d04dc27cb8fee72160dfdf10d4ec19cb0689f553175c8f94bf2e1616805f1177",
+    "report-html/index.html": "729ac08b993ba164cc9e9172033b5884fe1776327d2a2290b18b91bc56a91d37",
     "summary.txt": "83f8d8bf7a20bdfb3db52014d8c3024430bf89a447c085c36b0ed8ba7cdebf2e"
   },
   "product": "HorizonTweenDemo",
   "reason": "expected-coverage-present",
-  "revision": "451:86f8b03",
-  "run_id": "4317a18efddb4f6c825f47335086283e",
+  "revision": "457:1dd3e0b",
+  "run_id": "3d31cced0478496d95a685b221aec284",
   "schema": "kanobuild.coverage-run.v1",
-  "started_ns": 1797455223746920100,
+  "started_ns": 1798097951434536400,
   "status": "usable"
 }
