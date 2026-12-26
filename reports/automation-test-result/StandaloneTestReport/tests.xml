@@ -1,131 +1,131 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="Unreal Automation" tests="49" failures="0" errors="0" skipped="0" time="21.281950">
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence" time="1.009598" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle" time="1.009623" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.Reentry" time="1.012114" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.Teardown" time="1.011165" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.WidgetControls" time="1.009343" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation" time="1.012271" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.Module" name="Plugin.SmokeTest.HorizonTween.Module.Accessor" time="0.001643" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.ThreadContract" name="Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle" time="1.007812" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy" time="0.001905" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedCallbackPlayAcrossModes" time="0.001657" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedPlayFreshReplay" time="0.001905" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishReentrancy" time="0.001731" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.InfiniteFinishedReplayResetsLoopCount" time="0.001598" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationInfinite" time="0.001904" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationTiming" time="0.001743" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopPauseResume" time="0.001968" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonFinishedPlayRearms" time="0.001734" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationFiniteCompletes" time="0.001954" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationInfiniteAdvances" time="0.002846" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveDurationLifecycleControl" time="0.001845" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveFiniteReachOrExceedCompletes" time="0.002719" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.UpdateFinishWins" time="0.002197" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FactoryNullForwarding" time="0.005430">
-    <system-out>[Info] Preserved: address=00007FED6D9AF000 index=42257 serial=2964 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+<testsuite name="Unreal Automation" tests="49" failures="0" errors="0" skipped="0" time="21.413152">
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.FinalUpdatePrecedence" time="1.010227" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.FloatLifecycle" time="1.014661" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.Reentry" time="1.016884" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.Teardown" time="1.012195" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.WidgetControls" time="1.013777" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Channel" name="Plugin.SmokeTest.HorizonTween.Channel.WidgetTranslation" time="1.013112" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.Module" name="Plugin.SmokeTest.HorizonTween.Module.Accessor" time="0.002726" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.ThreadContract" name="Plugin.SmokeTest.HorizonTween.ThreadContract.GameThreadLifecycle" time="1.011764" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.CollisionFinishReentrancy" time="0.002242" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedCallbackPlayAcrossModes" time="0.002978" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishedPlayFreshReplay" time="0.002659" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.FinishReentrancy" time="0.003160" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.InfiniteFinishedReplayResetsLoopCount" time="0.002914" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationInfinite" time="0.002915" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopNotificationTiming" time="0.002357" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.LoopPauseResume" time="0.003201" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonFinishedPlayRearms" time="0.002644" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationFiniteCompletes" time="0.003235" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.NonpositiveDurationInfiniteAdvances" time="0.002715" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveDurationLifecycleControl" time="0.003222" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.PositiveFiniteReachOrExceedCompletes" time="0.002354" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenEvent" name="Plugin.SmokeTest.HorizonTween.TweenEvent.UpdateFinishWins" time="0.002620" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FactoryNullForwarding" time="0.004289">
+    <system-out>[Info] Preserved: address=00007FED7E4C5D80 index=42190 serial=2965 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatActive" time="0.005137">
-    <system-out>[Info] Preserved: address=00007FED6D9AF480 index=42328 serial=2990 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatActive" time="0.004538">
+    <system-out>[Info] Preserved: address=00007FED7E3256C0 index=42261 serial=2991 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDelayed" time="0.005841">
-    <system-out>[Info] Preserved: address=00007FED6D7EBB40 index=42401 serial=3016 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDelayed" time="0.004969">
+    <system-out>[Info] Preserved: address=00007FED7E307240 index=42332 serial=3017 state=0 duration=0.000000 alpha=0.000000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDrainedLive" time="0.003697">
-    <system-out>[Info] Preserved: address=00007FED6D9B3900 index=42472 serial=3042 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
-[Info] Preserved: address=00007FED6D9B3900 index=42472 serial=3042 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatDrainedLive" time="0.004690">
+    <system-out>[Info] Preserved: address=00007FED7E4C9240 index=42403 serial=3043 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
+[Info] Preserved: address=00007FED7E4C9240 index=42403 serial=3043 state=2 duration=0.050000 alpha=0.200000 active=0 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=1/1 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFinishedRetained" time="0.003578">
-    <system-out>[Info] Preserved: address=00007FED6D9B6900 index=42543 serial=3068 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFinishedRetained" time="0.004864">
+    <system-out>[Info] Preserved: address=00007FED7E4CB000 index=42474 serial=3069 state=2 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=1 Add=1/1
 [Info] Callbacks: Start=2/2 Update=5/5 Loop=0/0 Finished=2/2</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFrozen" time="0.003755">
-    <system-out>[Info] Preserved: address=00007FED6D814240 index=42614 serial=3094 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatFrozen" time="0.005946">
+    <system-out>[Info] Preserved: address=00007FED7E4D2B40 index=42545 serial=3095 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=6/6 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPaused" time="0.003648">
-    <system-out>[Info] Preserved: address=00007FED6D821900 index=42685 serial=3120 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPaused" time="0.005087">
+    <system-out>[Info] Preserved: address=00007FED7E2FE6C0 index=42616 serial=3121 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPendingAdd" time="0.004494">
-    <system-out>[Info] Preserved: address=00007FED6D818240 index=42756 serial=3146 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.FloatPendingAdd" time="0.007234">
+    <system-out>[Info] Preserved: address=00007FED7E4D3240 index=42688 serial=3147 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.NamespaceControls" time="0.004626">
-    <system-out>[Info] Preserved: address=00007FED6D9B2900 index=42829 serial=3174 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
-[Info] Preserved: address=00007FED6D9B2900 index=42829 serial=3174 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.NamespaceControls" time="0.004834">
+    <system-out>[Info] Preserved: address=00007FED7E4D6000 index=42762 serial=3175 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FED7E4D6000 index=42762 serial=3175 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=2/2 Loop=0/0 Finished=1/1
-[Info] Preserved: address=00007FED6D9B2900 index=42829 serial=3174 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FED7E4D6000 index=42762 serial=3175 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.ReentrantSetterPreservesIncumbent" time="0.004028">
-    <system-out>[Info] Preserved: address=00007FED6D7FC6C0 index=42928 serial=3228 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.ReentrantSetterPreservesIncumbent" time="0.004781">
+    <system-out>[Info] Preserved: address=00007FED7E4DA6C0 index=42861 serial=3229 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=1 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.SplineAdapterAliases" time="0.005629">
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.SplineAdapterAliases" time="0.005685">
     <system-out>[Info] Spline adapter: Base/Actor
-[Info] Preserved: address=00007FEE2D7E7CC0 index=43006 serial=3260 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF330 index=42939 serial=3261 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Base/Component
-[Info] Preserved: address=00007FEE2D7E7CC0 index=43006 serial=3260 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF330 index=42939 serial=3261 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Actor/Actor
-[Info] Preserved: address=00007FEE2D7E9000 index=43007 serial=3265 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF660 index=42940 serial=3266 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Actor/Component
-[Info] Preserved: address=00007FEE2D7E9000 index=43007 serial=3265 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF660 index=42940 serial=3266 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Scene/Actor
-[Info] Preserved: address=00007FEE2D7E9330 index=43008 serial=3270 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF990 index=42941 serial=3271 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Scene/Component
-[Info] Preserved: address=00007FEE2D7E9330 index=43008 serial=3270 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE3E2DF990 index=42941 serial=3271 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Widget/Actor
-[Info] Preserved: address=00007FEE6D893400 index=43009 serial=3275 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE7E383800 index=42942 serial=3276 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Spline adapter: Widget/Component
-[Info] Preserved: address=00007FEE6D893400 index=43009 serial=3275 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
+[Info] Preserved: address=00007FEE7E383800 index=42942 serial=3276 state=0 duration=0.000000 alpha=0.000000 active=0 pendingAdd=4 pendingKill=0 Add=0/0
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1
 [Info] Callbacks: Start=1/1 Update=4/4 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.WidgetInputAndOutput" time="0.003861">
-    <system-out>[Info] Preserved: address=00007FEDADA06A80 index=43094 serial=3302 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
-[Info] Preserved: address=00007FEDADA06A80 index=43094 serial=3302 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedNameMatrix.WidgetInputAndOutput" time="0.005534">
+    <system-out>[Info] Preserved: address=00007FEDBE5B0D20 index=43027 serial=3303 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
+[Info] Preserved: address=00007FEDBE5B0D20 index=43027 serial=3303 state=1 duration=0.050000 alpha=0.200000 active=1 pendingAdd=0 pendingKill=0 Add=1/1
 [Info] Callbacks: Start=1/1 Update=5/5 Loop=0/0 Finished=1/1</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.CollectedManagerFinishedReplayIsNoOp" time="1.021582">
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.CollectedManagerFinishedReplayIsNoOp" time="1.038707">
     <system-out>[Info] Pending snapshot: PendingAddTweenEvenList count=0
 [Info] Pending snapshot: PendingKillTweenEvenList count=0
 [Info] After Destroy, before GC: weakValid=0 collectedIdentity=0
 [Info] Pending snapshot: PendingAddTweenEvenList count=0
 [Info] Pending snapshot: PendingKillTweenEvenList count=0</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished" time="1.008980" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick" time="1.006857" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp" time="1.008872" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.GenericSameLogicalNamePendingRemoval" time="1.007745">
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.EndPlayDoesNotSynthesizeFinished" time="1.013744" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.FinishedCallbackCreatedEventStartsNextTick" time="1.013629" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.FormerlyManagedReplayIsNoOp" time="1.014996" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.GenericSameLogicalNamePendingRemoval" time="1.014214">
     <system-out>[Info] Pending snapshot: PendingKillTweenEvenList count=1
 [Info] Pending snapshot: PendingAddTweenEvenList count=1
 [Info] Pending snapshot: PendingKillTweenEvenList count=1
-[Info] Generic accepted distinct B: A=00007FECAD7AE7D0 weakHash=43862 name=HorizonTweenEvent_2147480851 B=00007FECAD7AE320 weakHash=43862 name=HorizonTweenEvent_2147480849
+[Info] Generic accepted distinct B: A=00007FECBE28E320 weakHash=43886 name=HorizonTweenEvent_2147481014 B=00007FECBE2D87D0 weakHash=43886 name=HorizonTweenEvent_2147481012
 [Info] Pending snapshot: PendingAddTweenEvenList count=0
 [Info] Pending snapshot: PendingKillTweenEvenList count=0</system-out>
   </testcase>
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained" time="1.008147" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval" time="1.008253" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained" time="1.008100" />
-  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected" time="1.009473">
-    <system-out>[Info] Before: A=00007FED6D7E3480 index=43065 serial=3331 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedFinishedCallbackReplayRetained" time="1.014691" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.ManagedPreDrainReplayCancelsRemoval" time="1.012165" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.PendingAddFinishedReplayRetained" time="1.012697" />
+  <testcase classname="Plugin.SmokeTest.HorizonTween.TweenSystem" name="Plugin.SmokeTest.HorizonTween.TweenSystem.TypedSameNameFinishedRemovalRejected" time="1.014335">
+    <system-out>[Info] Before: A=00007FED7E23AD80 index=42787 serial=3332 nativeAdd=1 dynamicAdd=1 active=1 pendingAdd=0 pendingKill=1
 [Info] After: returned=0000000000000000 A Start=1 Update=0 Loop=0 nativeFinished=1 dynamicFinished=1; B Start=0 Update=0 Loop=0 Finished=0; Add=1/1 active=0</system-out>
   </testcase>
-  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.Admission" time="1.008880" />
-  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.Easing" time="1.007093" />
-  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.FloatTiming" time="1.006439" />
-  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface" time="0.001861" />
-  <testcase classname="Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo" name="Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult" time="1.008262" />
-  <testcase classname="Plugin.UnitTests.HorizonTween.TweenFloatEvent" name="Plugin.UnitTests.HorizonTween.TweenFloatEvent.CheckAlphaResult" time="1.006408" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.Admission" time="1.013997" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.Easing" time="1.006740" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.FloatTiming" time="1.016330" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.Channel" name="Plugin.UnitTests.HorizonTween.Channel.ReflectedSurface" time="0.002324" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo" name="Plugin.UnitTests.HorizonTween.TweenActorEvent.MoveFromTo.CheckAlphaResult" time="1.015186" />
+  <testcase classname="Plugin.UnitTests.HorizonTween.TweenFloatEvent" name="Plugin.UnitTests.HorizonTween.TweenFloatEvent.CheckAlphaResult" time="1.012384" />
 </testsuite>
