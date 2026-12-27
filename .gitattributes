@@ -1,0 +1,2 @@
+/install_game_package_from_nuget_org.sh text eol=lf
+/.nuget/install_game_package*.sh text eol=lf

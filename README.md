@@ -20,8 +20,17 @@ The Unreal Engine 5.9 upgrade uses the `dev/5.9` branch. Release evidence is rec
 
 ----------------------------------------------  
 How to run the packaged demo before purchase (Win64 Editor, no source code):
-1. Run `install_game_package_from_nuget_org.cmd` and verify that the current Unreal Editor binaries are installed under `Binaries\Win64` and `Plugins\HorizonTweenPlugin\Binaries\Win64`.
-2. Open `HorizonTweenDemo.uproject`.
+1. Close the Editor. From a clean Demo ZIP or clone, run `install_game_package_from_nuget_org.cmd`
+   on Windows with PowerShell 5.1. The script downloads the pinned HorizonTweenDemo 5.9.1.457
+   archive, checks SHA-256 and installs the Win64 modules for UE 5.9 build 61469031. No elevation,
+   Git tags, Git client or global package manager is required. For offline use, pass
+   `-Package "D:\Downloads\HorizonTweenDemo.5.9.1.457.nupkg"` to the same command.
+2. Verify `UnrealEditor-HorizonTweenDemo.dll` in `Binaries\Win64` and
+   `UnrealEditor-HorizonTween.dll` in `Plugins\HorizonTweenPlugin\Binaries\Win64`.
+   A missing plugin descriptor is generated for binary-only ZIPs. Existing descriptors are preserved.
+   If verification fails, check the archive version and your engine build. Use a fresh copy for a
+   different plugin version. The installer never selects the newest cached package.
+3. Open `HorizonTweenDemo.uproject`.
 
 Legacy `UE4Editor-*` filenames are not valid UE 5.9 installation evidence.
 
