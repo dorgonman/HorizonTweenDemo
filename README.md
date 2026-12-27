@@ -15,6 +15,8 @@ public feed: nuget.org
 
 ## Repository and release status
 
+Start with the [5.9.1 Blueprint channel guide](docs/blueprint-channels-5.9.1.md) for a progress bar, an interruptible panel and callback diagnostics.
+
 The Unreal Engine 5.9 upgrade uses the `dev/5.9` branch. Release evidence is recorded under [`docs/releases/`](docs/releases/); use a published package or tag only when its artifact is explicitly available.
 
 
