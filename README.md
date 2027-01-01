@@ -23,7 +23,7 @@ The Unreal Engine 5.9 upgrade uses the `dev/5.9` branch. Release evidence is rec
 ----------------------------------------------  
 How to run the packaged demo before purchase (Win64 Editor, no source code):
 1. Close the Editor. From a clean Demo ZIP or clone, run `install_game_package_from_nuget_org.cmd`
-   on Windows with PowerShell 5.1. The script downloads the pinned HorizonTweenDemo 5.9.1.457
+   on Windows with Windows PowerShell. The script downloads the pinned HorizonTweenDemo 5.9.1.457
    archive, checks SHA-256 and installs the Win64 modules for UE 5.9 build 61469031. No elevation,
    Git tags, Git client or global package manager is required. For offline use, pass
    `-Package "D:\Downloads\HorizonTweenDemo.5.9.1.457.nupkg"` to the same command.
