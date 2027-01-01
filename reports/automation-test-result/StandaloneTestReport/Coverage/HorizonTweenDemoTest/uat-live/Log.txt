@@ -1,4 +1,4 @@
-Log started at 12/26/2026 3:36:41 PM (2026-12-26T07:36:41Z)
+Log started at 1/1/2027 12:31:01 PM (2027-01-01T04:31:01Z)
 Starting AutomationTool...
 Parsing command line: -NoP4 -NoSubmit RunUnreal -ScriptsForProject=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\HorizonTweenDemo.uproject -project=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\HorizonTweenDemo.uproject -platform=Win64 -configuration=Development -test=HorizonTweenDemoTest -build=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildUpstreamInput\GauntletBuildRoot -AdditionalCommandLine="-ReportExportPath=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport -ReportURL=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport -nopause -UTF8Output -Deterministic -fps=60 -nohmd -p:UnrealEngineRoot=H:\EpicGames\Installed\UE_5.9 -RetainDeviceArtifacts -UDPMESSAGING_TRANSPORT_ENABLE=false -InjectionSandbox=../../../HorizonTweenDemo;C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package" -ArtifactName=HorizonTweenDemoTest_Win64_Development_standalone-client0 -TempDir=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0 -verbose -ExecCmds="Automation RunTests Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween; Quit" -logdir=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\Logs -ClientPlatform=Win64
 Found project file: H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\HorizonTweenDemo.uproject
@@ -8,8 +8,8 @@ Running on Windows as a 64-bit process.
 CWD=H:\EpicGames\Installed\UE_5.9
 UnrealEngine ver. 5.8.0.0
 Initializing script modules...
-Find 2 directories time: 0.01 s
-Find 25 projects time: 0.24 s
+Find 2 directories time: 0.00 s
+Find 25 projects time: 2.00 s
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermediate\ScriptModules\Android.Automation.json
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermediate\ScriptModules\Apple.Automation.json
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermediate\ScriptModules\AutomatedPerfTesting.Automation.json
@@ -101,7 +101,14 @@ Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermedi
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermediate\ScriptModules\Win.Automation.json
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\Engine\Intermediate\ScriptModules\XLocLocalization.Automation.json
 Loaded script module build record H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\ScriptModules\HorizonTweenDemo.Automation.json
-Total script module initialization time: 0.77 s.
+[..\HorizonTweenDemo\Build\Script\HorizonTweenDemo.Automation\HorizonTweenDemo.Automation.csproj] recorded target build time (12/27/2026 3:42:48 PM) does not match ..\..\..\..\Engine\Binaries\DotNET\AutomationTool\AutomationScripts\HorizonTweenDemo.Automation.dll (1/1/2027 12:30:40 PM)
+Deleting invalid build record "H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\ScriptModules\HorizonTweenDemo.Automation.json"
+Setup 1 projects time: 0.21 s
+Load 1 projects time: 2.46 s
+Generate 1 projects build records time: 0.07 s
+Validate 1 projects time: 0.03 s
+Wrote script module build record to H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\ScriptModules\HorizonTweenDemo.Automation.json
+Total script module initialization time: 6.41 s.
 IsBuildMachine=False
 ShouldKillProcesses=True
 Setting up command environment.
@@ -111,9 +118,9 @@ GetEnvironmentVariable uebp_EngineSavedFolder=
 SetEnvVar uebp_EngineSavedFolder=[redacted-path]
 GetEnvironmentVariable uebp_EngineSavedFolder=[redacted-path]
 GetEnvironmentVariable uebp_CSVFile=
-GetEnvironmentVariable uebp_LogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.457\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
-DeleteDirectoryContents(H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.457\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live)
-GetEnvironmentVariable uebp_FinalLogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.457\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
+GetEnvironmentVariable uebp_LogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.469\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
+DeleteDirectoryContents(H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.469\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live)
+GetEnvironmentVariable uebp_FinalLogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.469\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
 SetEnvVar MallocNanoZone=0
 GetEnvironmentVariable uebp_UATChildInstance=0
 Found VisualStudio2026 installation: C:\Program Files\Microsoft Visual Studio\18\Community (Product=Microsoft.VisualStudio.Product.Community, Version=18.13.12514.329)
@@ -126,12 +133,12 @@ CmdExe=C:\WINDOWS\system32\cmd.exe
 EngineSavedFolder=[redacted-path]
 HasCapabilityToCompile=True
 LocalRoot=[redacted-path]
-LogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.457\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
+LogFolder=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.1.469\Development\StandaloneTestReport\Coverage\HorizonTweenDemoTest\uat-live
 MountExe=C:\WINDOWS\system32\mount.exe
 FrameworkMsbuildExe=C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\MSBuild.exe
 DotnetMsbuildExe=H:\EpicGames\Installed\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe
 RobocopyExe=C:\WINDOWS\system32\robocopy.exe
-TimestampAsString=2026-12-26_15.36.44
+TimestampAsString=2027-01-01_12.31.09
 AutomationToolDll=H:\EpicGames\Installed\UE_5.9\Engine\Binaries\DotNET\AutomationTool\AutomationTool.dll
 
 No project directory provided for project scope BuildConfiguration.xml resolution.
@@ -338,13 +345,13 @@ Launching Gauntlet.WindowsAppInstall on LocalDevice0
 Launching GauntletBuildRoot on LocalDevice0
 	 -ExecCmds="Automation RunTests Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween; Quit"  -gauntlet  -windowed  -log  -unattended  -nosplash  -stdout  -FullStdOutLogOutput  -gauntlet.heartbeatperiod=30  -FORCELOGFLUSH  -ReportExportPath=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -ReportURL=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -nopause  -UTF8Output  -Deterministic  -fps=60  -nohmd  -p:UnrealEngineRoot=H:\EpicGames\Installed\UE_5.9  -RetainDeviceArtifacts  -UDPMESSAGING_TRANSPORT_ENABLE=false  -InjectionSandbox=../../../HorizonTweenDemo;C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package  -d3d12  -DeviceTag=LocalDevice0  -userdir="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir" -abslog="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir\Saved\Logs\HorizonTweenDemo_Client.log"
 Running: HorizonTweenDemo.exe  -ExecCmds="Automation RunTests Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween; Quit"  -gauntlet  -windowed  -log  -unattended  -nosplash  -stdout  -FullStdOutLogOutput  -gauntlet.heartbeatperiod=30  -FORCELOGFLUSH  -ReportExportPath=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -ReportURL=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -nopause  -UTF8Output  -Deterministic  -fps=60  -nohmd  -p:UnrealEngineRoot=H:\EpicGames\Installed\UE_5.9  -RetainDeviceArtifacts  -UDPMESSAGING_TRANSPORT_ENABLE=false  -InjectionSandbox=../../../HorizonTweenDemo;C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package  -d3d12  -DeviceTag=LocalDevice0  -userdir="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir" -abslog="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir\Saved\Logs\HorizonTweenDemo_Client.log"
-Launched test UnrealGame.HorizonTweenDemoTest at 3:36:50
-Test UnrealGame.HorizonTweenDemoTest (Win64 Development Client) is still running. 58 seconds elapsed, will timeout in 542 seconds
+Launched test UnrealGame.HorizonTweenDemoTest at 12:31:16
+Test UnrealGame.HorizonTweenDemoTest (Win64 Development Client) is still running. 57 seconds elapsed, will timeout in 543 seconds
 Test UnrealGame.HorizonTweenDemoTest (Win64 Development Client) is still running. 58 seconds elapsed, will timeout in 542 seconds
 Status: Completed:0, Running:1, Starting: 0, Waiting:0
 *
 ****************************************************************
-Finished Test: UnrealGame.HorizonTweenDemoTest (Win64 Development Client) in 01:24
+Finished Test: UnrealGame.HorizonTweenDemoTest (Win64 Development Client) in 01:17
 Saving artifacts to H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\Logs\HorizonTweenDemoTest_Win64_Development_standalone-client0
 Did not find child directory named "Screenshots" within H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir\Saved. Searching next level down.
 Did not find child directory named "Screenshots" one level below H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir\Saved. Searching recursively through all subdirectories.
@@ -358,7 +365,7 @@ UnrealGame.HorizonTweenDemoTest (Win64 Development Client) result=Passed
 ****************************************************************
 *
 Test UnrealGame.HorizonTweenDemoTest (Win64 Development Client) Passed
-Test Time: 01:30 (Waited:00:00, Setup:00:00)
+Test Time: 01:23 (Waited:00:00, Setup:00:00)
  --------------------------------------------------------------------------------
  # Test Summary: UnrealGame.HorizonTweenDemoTest
  --------------------------------------------------------------------------------
@@ -367,6 +374,7 @@ Test Time: 01:30 (Waited:00:00, Setup:00:00)
  Client Role: Tests exited with error code 0 (ExitOk, ExitCode=0)
 
  * Main Context: Win64 Development Client
+ * Log Errors: 1
  * Log Warnings: 4
  * Result: Passed
 
@@ -380,6 +388,7 @@ Test Time: 01:30 (Waited:00:00, Setup:00:00)
  * CommandLine:  -ExecCmds="Automation RunTests Plugin.SmokeTest.HorizonTween+Plugin.UnitTests.HorizonTween; Quit"  -gauntlet  -windowed  -log  -unattended  -nosplash  -stdout  -FullStdOutLogOutput  -gauntlet.heartbeatperiod=30  -FORCELOGFLUSH  -ReportExportPath=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -ReportURL=H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTestReports\HorizonTweenDemoTest_Win64_Development_standalone-client0\AutomationReport  -nopause  -UTF8Output  -Deterministic  -fps=60  -nohmd  -p:UnrealEngineRoot=H:\EpicGames\Installed\UE_5.9  -RetainDeviceArtifacts  -UDPMESSAGING_TRANSPORT_ENABLE=false  -InjectionSandbox=../../../HorizonTweenDemo;C:\_agent\jenkins_ws\HorizonPlugin\HorizonTweenDemo\Package  -d3d12  -DeviceTag=LocalDevice0  -userdir="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir" -abslog="H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\DeviceCache\Win64\LocalDevice0\UserDir\Saved\Logs\HorizonTweenDemo_Client.log"
  * Log: H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\Logs\HorizonTweenDemoTest_Win64_Development_standalone-client0\Client\ClientOutput.log
  * SavedDir: H:\EpicGames\Installed\UE_5.9\HorizonTweenDemo\Intermediate\BuildGauntletTemp\HorizonTweenDemoTest_Win64_Development_standalone-client0\Logs\HorizonTweenDemoTest_Win64_Development_standalone-client0\Client
+ * Log Errors: 1
  * Log Warnings: 4
 
  --------------------------------------------------------------------------------
